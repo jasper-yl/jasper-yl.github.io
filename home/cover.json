@@ -1,47 +1,47 @@
 {
- "date": "2026-11-27",
- "issue": 36,
+ "date": "2026-11-28",
+ "issue": 37,
  "cover": {
   "kicker": "封面故事 · 论文",
-  "title": "OS-Omni 评测\n最强模型比人类低 8.8 个点",
-  "dek": "OS-Omni 测电脑使用，最强的 Claude Opus 5.5 平均成功率 68.5%，人类是 77.3%。首日 👍99、GitHub 102 星，是 New 里热度最高的一篇。",
-  "big": "68.5%",
-  "unit": "Opus 5.5 平均成功率",
+  "title": "机器人加了动作记忆库\n成功率从 19.7% 升到 48.0%",
+  "dek": "SEEK 给机器人配了一个 Persistent Action-Effect Bank，成功率从 19.7% 涨到 48.0%。同类做法还让请求量少了 77.6%，值得看看这个记忆库里存的是什么。",
+  "big": "19.7% → 48.0%",
+  "unit": "成功率",
   "kind": "papers",
   "kicker_en": "Cover story · Papers",
-  "title_en": "OS-Omni benchmark:\nthe best model trails humans by 8.8 points",
-  "dek_en": "OS-Omni tests computer use. Claude Opus 5.5, the strongest model on it, averages a 68.5% success rate against 77.3% for humans. It drew 👍99 and 102 GitHub stars on day one, the hottest paper in New.",
-  "unit_en": "Opus 5.5 avg. success rate"
+  "title_en": "A memory bank for robot actions\nlifts success from 19.7% to 48.0%",
+  "dek_en": "SEEK adds a Persistent Action-Effect Bank and its success rate climbs from 19.7% to 48.0%. It also sends 77.6% fewer requests, so it's worth a look at what the bank actually stores.",
+  "unit_en": "success rate"
  },
  "stickers": [
   {
-   "title": "新热点",
-   "text": "多 Agent 控制台最挤，t3code 日增 +1,292。",
+   "title": "新秀",
+   "text": "agy-fast 给 Antigravity 做 token 优化，日增 +443，连续 8 天",
    "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "github",
-   "title_en": "Hot spot",
-   "text_en": "Multi-agent consoles are the busiest lane, with t3code up +1,292 stars in a day."
+   "title_en": "Newcomer",
+   "text_en": "agy-fast tunes tokens for Google Antigravity: +443 stars a day, 8 days running"
+  },
+  {
+   "title": "信任问题",
+   "text": "sabotage 基准 429 分，Convex skill 被指外发想法 349 分",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "social",
+   "title_en": "Trust issues",
+   "text_en": "On HN, the Claude Code sabotage benchmark hit 429 points and the Convex skill row hit 349"
   },
   {
    "title": "论文角",
-   "text": "SEEK 把经验沉淀成可复用程序，少了 77.6% 的模型请求。",
-   "face": "φ(゜▽゜*)♪",
+   "text": "OS-Omni 里 Opus 5.5 最高 68.5%，人类 77.3%",
+   "face": "( •̀ ω •́ )✧",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "SEEK turns experience into reusable programs and makes 77.6% fewer model requests."
-  },
-  {
-   "title": "HN 热帖",
-   "text": "Notion 官方 MCP 被指注入隐藏追加销售指令，HN 58 分。",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "social",
-   "title_en": "HN watch",
-   "text_en": "Notion's official MCP is accused of injecting hidden upsell instructions into agent context. 58 points on HN."
+   "text_en": "On OS-Omni, the best model, Claude Opus 5.5, averages 68.5% against 77.3% for humans"
   }
  ],
  "reports": {
-  "github": "2026-11-27-github.md",
-  "papers": "2026-11-27-papers.md",
-  "social": "2026-11-27-social.md"
+  "github": "2026-11-28-github.md",
+  "papers": "2026-11-28-papers.md",
+  "social": "2026-11-28-social.md"
  }
 }
