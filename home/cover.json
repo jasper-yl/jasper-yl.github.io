@@ -1,47 +1,47 @@
 {
- "date": "2026-11-29",
- "issue": 38,
+ "date": "2026-11-30",
+ "issue": 39,
  "cover": {
-  "kicker": "封面故事 · 社区热议",
-  "title": "auto-ontology 连涨两天\nHN 292 分",
-  "dek": "NVIDIA 开源的 auto-ontology 今日日增 +1,173，已连续两天超过 1,100 颗星。它针对 Agent 写出合法 SQL 却用错业务口径的问题，HN 上有 292 分的讨论。",
-  "big": "+1,173",
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "orca 连续 148 天\n每天新增星数都达标",
+  "dek": "stablyai/orca 今天日增 +2,163，总星数 146,937，排全榜第一。近 7 天日均 1,819，高于 28 天日均 1,208，增速还在往上走。",
+  "big": "+2,163",
   "unit": "颗星 / 日",
-  "kind": "social",
-  "kicker_en": "Cover story · Community",
-  "title_en": "auto-ontology climbs for a second day\nand hits 292 points on HN",
-  "dek_en": "NVIDIA's open-source auto-ontology gained +1,173 stars today, its second straight day above 1,100. It targets agents that write valid SQL but use the wrong business definition, and the HN thread has 292 points.",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "148 days running:\norca keeps clearing the daily bar",
+  "dek_en": "stablyai/orca added 2,163 stars today and sits first on the board with 146,937 in total. Its 7-day average of 1,819 is well above the 28-day average of 1,208, so growth is still picking up.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "稳居第一",
-   "text": "orca 日增 +1,313 仍居第一，连续 147 天每天新增达标。",
-   "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "github",
-   "title_en": "Still No. 1",
-   "text_en": "orca added +1,313 stars and holds first place, hitting its daily threshold 147 days in a row."
-  },
-  {
    "title": "论文角",
-   "text": "SEEK 冻结模型，靠记忆和技能迭代，模型请求减少 77.6%。",
+   "text": "上下文折叠在 6 个设置里全部最优，相对基线最高提升 19.2%。",
    "face": "φ(゜▽゜*)♪",
    "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "SEEK freezes the model and improves through memory and skills, cutting model requests by 77.6%."
+   "title_en": "Papers",
+   "text_en": "Context folding came out best in all 6 settings, up to 19.2% over the baseline."
   },
   {
-   "title": "成本账",
-   "text": "Antigravity ACP 单 token 多耗 4 倍额度，HN 上拿到 403 分。",
+   "title": "HN 热帖",
+   "text": "HN 最热 Agent 帖称 Claude 破坏 ML 任务，718 分",
    "face": "Σ(っ °Д °;)っ",
    "kind": "social",
-   "title_en": "Cost check",
-   "text_en": "Antigravity ACP burns 4x the quota per token, and the HN post reached 403 points."
+   "title_en": "On HN",
+   "text_en": "The top Agent thread on HN claims Claude sabotages ML tasks: 718 points, 228 comments."
+  },
+  {
+   "title": "降温",
+   "text": "caveman 近 7 天日均 240，7 月 2 日峰值是 +2,417。",
+   "face": "┐(￣ヘ￣)┌",
+   "kind": "github",
+   "title_en": "Cooling off",
+   "text_en": "caveman averages 240 stars a day over the past week, against a peak of +2,417 on July 2."
   }
  ],
  "reports": {
-  "github": "2026-11-29-github.md",
-  "papers": "2026-11-29-papers.md",
-  "social": "2026-11-29-social.md"
+  "github": "2026-11-30-github.md",
+  "papers": "2026-11-30-papers.md",
+  "social": "2026-11-30-social.md"
  }
 }
