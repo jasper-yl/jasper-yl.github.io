@@ -75,6 +75,7 @@
   "stars": 202057,
   "zh": "给编码Agent加上“偷懒资深开发”思路，倾向少写代码、避免过度实现",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
@@ -154,6 +155,7 @@
   "stars": 155330,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -214,6 +216,7 @@
   "stars": 22923,
   "zh": "本地优先的Rust搜索引擎，为Agent索引代码文档并支持全文与向量混合检索",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
    "2026-11-29/github",
@@ -383,6 +386,7 @@
   "stars": 68654,
   "zh": "把各类软件改造成命令行接口，使其便于AI Agent调用",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/github",
    "2026-11-29/social",
    "2026-11-29/github",
@@ -522,6 +526,7 @@
   "stars": 146937,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -634,6 +639,7 @@
   "stars": 484435,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -718,6 +724,7 @@
   "stars": 213517,
   "zh": "抓取和搜索网页并转成Markdown等结构化数据，供AI Agent使用",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/social",
    "2026-11-30/github",
@@ -1186,6 +1193,7 @@
   "stars": 330506,
   "zh": "为编程智能体提供技能库和子智能体驱动的软件开发方法论",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
    "2026-11-30/social",
@@ -1616,6 +1624,7 @@
   "stars": 91323,
   "zh": "dsh 插件，免登录免密钥直接调用 DeepSeek、Kimi 等免费模型",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -1690,6 +1699,7 @@
   "stars": 93185,
   "zh": "用 HTML 编写画面并渲染成视频，专为智能体设计的视频框架",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
    "2026-11-30/github",
@@ -1826,6 +1836,7 @@
   "stars": 336209,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -1945,6 +1956,7 @@
   "stars": 63439,
   "zh": "帮 Claude Code 等工具避免千篇一律 AI 风格的设计技能",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -1997,6 +2009,7 @@
   "stars": 76005,
   "zh": "为编程智能体生成 45 种编辑风格图表，输出 HTML 与 SVG",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-27/social",
    "2026-11-27/github",
    "2026-11-26/social",
@@ -2759,6 +2772,7 @@
  "nightly-labs/openbot": {
   "first_seen": "2026-10-27",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/github",
    "2026-11-29/github",
    "2026-11-28/github",
@@ -3049,6 +3063,7 @@
  "pbakaus/impeccable": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -3105,6 +3120,7 @@
  "NVIDIA/auto-ontology": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
    "2026-11-30/github",
@@ -3990,6 +4006,7 @@
  "anthropics/skills": {
   "first_seen": "2026-10-31",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
    "2026-11-30/github",
@@ -4810,6 +4827,7 @@
  "choam2426/herdr-paddock": {
   "first_seen": "2026-11-02",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -5879,6 +5897,7 @@
  "mdiri-ai/SoduWork": {
   "first_seen": "2026-11-11",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-27/github",
    "2026-11-22/github",
@@ -5988,6 +6007,7 @@
  "pingdotgg/t3code": {
   "first_seen": "2026-11-12",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-11-30/social",
@@ -6714,6 +6734,7 @@
  "elementalsouls/Claude-BugHunter": {
   "first_seen": "2026-11-17",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/social",
    "2026-11-30/github",
@@ -6832,6 +6853,7 @@
  "erkamyaman/rust-anything": {
   "first_seen": "2026-11-17",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-29/github",
    "2026-11-28/github",
@@ -6934,6 +6956,7 @@
  "mvanhorn/last30days-skill": {
   "first_seen": "2026-11-18",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/social",
    "2026-11-30/github",
@@ -7007,6 +7030,7 @@
  "mjmirza/app-store-compliance": {
   "first_seen": "2026-11-18",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-29/github",
    "2026-11-28/github",
    "2026-11-25/github",
@@ -7250,6 +7274,7 @@
  "brainfish-ai/webcrawl-anything": {
   "first_seen": "2026-11-19",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/social",
    "2026-11-29/social",
@@ -7396,6 +7421,7 @@
  "BaaRai/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/social",
    "2026-11-30/github",
@@ -7568,6 +7594,7 @@
  "EL4CTEO/fast-anything": {
   "first_seen": "2026-11-22",
   "mentions": [
+   "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-11-30/github",
    "2026-11-29/github",
@@ -7594,6 +7621,7 @@
  "INK-Q/agy-fast": {
   "first_seen": "2026-11-22",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/github",
    "2026-11-29/github",
    "2026-11-28/github",
@@ -7736,6 +7764,7 @@
  "google-gemini/gemini-api-cli": {
   "first_seen": "2026-11-23",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-26/social",
    "2026-11-25/social",
    "2026-11-24/social",
@@ -8089,6 +8118,7 @@
  "nexu-io/opengame": {
   "first_seen": "2026-11-26",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/github",
    "2026-11-29/github",
    "2026-11-28/social",
@@ -8187,6 +8217,7 @@
  "nvidia-nemo/labs-OO-Agents": {
   "first_seen": "2026-11-26",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-27/papers",
    "2026-11-26/papers"
   ],
@@ -8329,6 +8360,7 @@
  "DeadInternetStudios/100x-engineer-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/github",
    "2026-11-29/social",
    "2026-11-29/github",
@@ -8436,6 +8468,7 @@
  "convex/convex-backend-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-30/social",
    "2026-11-29/social",
    "2026-11-28/social"
@@ -8447,6 +8480,7 @@
  "skeeto/prospero": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-28/social"
   ],
   "description": "Prospero coding harness",
@@ -8560,6 +8594,7 @@
  "google-antigravity/antigravity-cli": {
   "first_seen": "2026-11-29",
   "mentions": [
+   "2026-W48/weekly",
    "2026-11-29/social"
   ],
   "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
