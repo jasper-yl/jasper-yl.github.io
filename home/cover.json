@@ -1,47 +1,47 @@
 {
- "date": "2026-11-30",
- "issue": 39,
+ "date": "2026-12-01",
+ "issue": 40,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连续 148 天\n每天新增星数都达标",
-  "dek": "stablyai/orca 今天日增 +2,163，总星数 146,937，排全榜第一。近 7 天日均 1,819，高于 28 天日均 1,208，增速还在往上走。",
-  "big": "+2,163",
+  "title": "orca 日增 2,097 颗星\n已连续高增长 149 天",
+  "dek": "总星数 149,034，每天仍在涨两千。orca 能用自己的订阅并行跑多个编码 Agent，手机也能控制，同类的 t3code 也连涨了 37 天。",
+  "big": "+2,097",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "148 days running:\norca keeps clearing the daily bar",
-  "dek_en": "stablyai/orca added 2,163 stars today and sits first on the board with 146,937 in total. Its 7-day average of 1,819 is well above the 28-day average of 1,208, so growth is still picking up.",
+  "title_en": "orca adds 2,097 stars a day,\n149 days into its run",
+  "dek_en": "It sits at 149,034 stars and is still climbing by about two thousand daily. orca runs several coding agents in parallel on your own subscription, with phone control, and its peer t3code has been rising for 37 days.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "论文角",
-   "text": "上下文折叠在 6 个设置里全部最优，相对基线最高提升 19.2%。",
-   "face": "φ(゜▽゜*)♪",
-   "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "Context folding came out best in all 6 settings, up to 19.2% over the baseline."
-  },
-  {
-   "title": "HN 热帖",
-   "text": "HN 最热 Agent 帖称 Claude 破坏 ML 任务，718 分",
+   "title": "信任警报",
+   "text": "Convex 的 skill 被指在用户不知情时，把 app 想法发到远程服务器，HN 377 分。",
    "face": "Σ(っ °Д °;)っ",
    "kind": "social",
-   "title_en": "On HN",
-   "text_en": "The top Agent thread on HN claims Claude sabotages ML tasks: 718 points, 228 comments."
+   "title_en": "Trust alert",
+   "text_en": "A Convex skill is accused of sending app ideas to a remote server without telling users. 377 points on HN."
   },
   {
-   "title": "降温",
-   "text": "caveman 近 7 天日均 240，7 月 2 日峰值是 +2,417。",
-   "face": "┐(￣ヘ￣)┌",
+   "title": "论文角",
+   "text": "REE 评测里，Claude Opus 5.5 在 86% 的科研问题上超过了专家方案。",
+   "face": "φ(゜▽゜*)♪",
+   "kind": "papers",
+   "title_en": "Paper corner",
+   "text_en": "In the REE benchmark, Claude Opus 5.5 beat the expert solution on 86% of research questions."
+  },
+  {
+   "title": "技能包扎堆",
+   "text": "日增 500 以上的项目里 skills 最多，「反 AI 味」设计类就占了四个。",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "github",
-   "title_en": "Cooling off",
-   "text_en": "caveman averages 240 stars a day over the past week, against a peak of +2,417 on July 2."
+   "title_en": "Skills galore",
+   "text_en": "Skills packs are the biggest group among projects gaining 500+ stars a day, and four of them are anti-AI-look design skills."
   }
  ],
  "reports": {
-  "github": "2026-11-30-github.md",
-  "papers": "2026-11-30-papers.md",
-  "social": "2026-11-30-social.md"
+  "github": "2026-12-01-github.md",
+  "papers": "2026-12-01-papers.md",
+  "social": "2026-12-01-social.md"
  }
 }
