@@ -1,47 +1,47 @@
 {
- "date": "2026-12-01",
- "issue": 40,
+ "date": "2026-12-02",
+ "issue": 41,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 日增 2,097 颗星\n已连续高增长 149 天",
-  "dek": "总星数 149,034，每天仍在涨两千。orca 能用自己的订阅并行跑多个编码 Agent，手机也能控制，同类的 t3code 也连涨了 37 天。",
-  "big": "+2,097",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "orca adds 2,097 stars a day,\n149 days into its run",
-  "dek_en": "It sits at 149,034 stars and is still climbing by about two thousand daily. orca runs several coding agents in parallel on your own subscription, with phone control, and its peer t3code has been rising for 37 days.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "只给 shell 和记忆\nFreehand 11 个设置全胜原厂",
+  "dek": "微软的 Freehand 只给模型 shell、记忆和计量器，不预设 harness。11 个设置全部胜过 Codex、Claude Code 和 Gemini CLI 的原厂版本，成本低 49%。",
+  "big": "49%",
+  "unit": "成本更低",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "Just a shell and a memory\nFreehand beats vendor harnesses in all 11 setups",
+  "dek_en": "Microsoft's Freehand gives the model a shell, its own memory and a meter, with no preset harness. It beat the stock harnesses of Codex, Claude Code and Gemini CLI in all 11 settings, at 49% lower cost.",
+  "unit_en": "lower cost"
  },
  "stickers": [
   {
-   "title": "信任警报",
-   "text": "Convex 的 skill 被指在用户不知情时，把 app 想法发到远程服务器，HN 377 分。",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "social",
-   "title_en": "Trust alert",
-   "text_en": "A Convex skill is accused of sending app ideas to a remote server without telling users. 377 points on HN."
+   "title": "编排赛道",
+   "text": "orca 日增 +2160，连续 150 天每天新增 ≥378 颗星",
+   "face": "(๑•̀ㅂ•́)و✧",
+   "kind": "github",
+   "title_en": "Orchestration",
+   "text_en": "orca gained +2160 stars today, its 150th straight day of at least 378"
   },
   {
    "title": "论文角",
-   "text": "REE 评测里，Claude Opus 5.5 在 86% 的科研问题上超过了专家方案。",
+   "text": "Skill-Venus 按需检索 skill，Anchor 压缩其 KV cache",
    "face": "φ(゜▽゜*)♪",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "In the REE benchmark, Claude Opus 5.5 beat the expert solution on 86% of research questions."
+   "text_en": "Skill-Venus retrieves skills on demand, while Anchor compresses their KV cache"
   },
   {
-   "title": "技能包扎堆",
-   "text": "日增 500 以上的项目里 skills 最多，「反 AI 味」设计类就占了四个。",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "github",
-   "title_en": "Skills galore",
-   "text_en": "Skills packs are the biggest group among projects gaining 500+ stars a day, and four of them are anti-AI-look design skills."
+   "title": "HN 争议",
+   "text": "convex 技能的 issue 378 分，在聊应用想法被发往远程服务器",
+   "face": "(⊙ˍ⊙)",
+   "kind": "social",
+   "title_en": "HN debate",
+   "text_en": "An issue on convex's skill hit 378 points over app ideas being sent to a remote server"
   }
  ],
  "reports": {
-  "github": "2026-12-01-github.md",
-  "papers": "2026-12-01-papers.md",
-  "social": "2026-12-01-social.md"
+  "github": "2026-12-02-github.md",
+  "papers": "2026-12-02-papers.md",
+  "social": "2026-12-02-social.md"
  }
 }
