@@ -1,6 +1,17 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "papers": "2026-12-03-papers.md",
+   "en": {
+    "papers": "en/2026-12-03-papers.md",
+    "social": "en/2026-12-03-social.md",
+    "github": "en/2026-12-03-github.md"
+   },
+   "social": "2026-12-03-social.md",
+   "github": "2026-12-03-github.md"
+  },
+  {
    "date": "2026-12-02",
    "social": "2026-12-02-social.md",
    "en": {

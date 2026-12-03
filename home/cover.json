@@ -1,47 +1,47 @@
 {
- "date": "2026-12-02",
- "issue": 41,
+ "date": "2026-12-03",
+ "issue": 42,
  "cover": {
   "kicker": "封面故事 · 论文",
-  "title": "只给 shell 和记忆\nFreehand 11 个设置全胜原厂",
-  "dek": "微软的 Freehand 只给模型 shell、记忆和计量器，不预设 harness。11 个设置全部胜过 Codex、Claude Code 和 Gemini CLI 的原厂版本，成本低 49%。",
+  "title": "只给模型一个 shell\n三家官方 harness 都被超过",
+  "dek": "Freehand 不做预设，只给模型一个 shell、它自己的记忆和一个用量计量器。11 个设置全部赢过 Codex、Claude Code、Gemini CLI，平均高 5.1 分，成本低 49%。",
   "big": "49%",
-  "unit": "成本更低",
+  "unit": "成本降幅",
   "kind": "papers",
   "kicker_en": "Cover story · Papers",
-  "title_en": "Just a shell and a memory\nFreehand beats vendor harnesses in all 11 setups",
-  "dek_en": "Microsoft's Freehand gives the model a shell, its own memory and a meter, with no preset harness. It beat the stock harnesses of Codex, Claude Code and Gemini CLI in all 11 settings, at 49% lower cost.",
+  "title_en": "One shell, no presets\nand three official harnesses fall behind",
+  "dek_en": "Freehand gives the model a shell, its own memory and a usage meter, and little else. It beat the Codex, Claude Code and Gemini CLI harnesses in all 11 settings, scoring 5.1 points higher on average at 49% lower cost.",
   "unit_en": "lower cost"
  },
  "stickers": [
   {
-   "title": "编排赛道",
-   "text": "orca 日增 +2160，连续 150 天每天新增 ≥378 颗星",
+   "title": "日增冠军",
+   "text": "orca 日增 +2,573，近 7 天日均 2,003，仍在加速",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Orchestration",
-   "text_en": "orca gained +2160 stars today, its 150th straight day of at least 378"
+   "title_en": "Top climber",
+   "text_en": "orca added 2,573 stars in a day. Its 7-day average is 2,003 and still rising."
   },
   {
    "title": "论文角",
-   "text": "Skill-Venus 按需检索 skill，Anchor 压缩其 KV cache",
-   "face": "φ(゜▽゜*)♪",
+   "text": "跨 agent 复用 KV 缓存，安全审查结论会悄悄变掉。",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "Skill-Venus retrieves skills on demand, while Anchor compresses their KV cache"
+   "text_en": "Fast but Forgetful finds that reusing KV cache across agents quietly shifts safety review verdicts."
   },
   {
-   "title": "HN 争议",
-   "text": "convex 技能的 issue 378 分，在聊应用想法被发往远程服务器",
-   "face": "(⊙ˍ⊙)",
+   "title": "HN 热帖",
+   "text": "Convex skill 把用户想法发到远程服务器，拿下 378 分。",
+   "face": "(°ー°〃)",
    "kind": "social",
-   "title_en": "HN debate",
-   "text_en": "An issue on convex's skill hit 378 points over app ideas being sent to a remote server"
+   "title_en": "HN talk",
+   "text_en": "A Convex skill sent users' ideas to a remote server, and the HN post hit 378 points."
   }
  ],
  "reports": {
-  "github": "2026-12-02-github.md",
-  "papers": "2026-12-02-papers.md",
-  "social": "2026-12-02-social.md"
+  "github": "2026-12-03-github.md",
+  "papers": "2026-12-03-papers.md",
+  "social": "2026-12-03-social.md"
  }
 }
