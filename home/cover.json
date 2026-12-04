@@ -1,47 +1,47 @@
 {
- "date": "2026-12-03",
- "issue": 42,
+ "date": "2026-12-04",
+ "issue": 43,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "只给模型一个 shell\n三家官方 harness 都被超过",
-  "dek": "Freehand 不做预设，只给模型一个 shell、它自己的记忆和一个用量计量器。11 个设置全部赢过 Codex、Claude Code、Gemini CLI，平均高 5.1 分，成本低 49%。",
-  "big": "49%",
-  "unit": "成本降幅",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "One shell, no presets\nand three official harnesses fall behind",
-  "dek_en": "Freehand gives the model a shell, its own memory and a usage meter, and little else. It beat the Codex, Claude Code and Gemini CLI harnesses in all 11 settings, scoring 5.1 points higher on average at 49% lower cost.",
-  "unit_en": "lower cost"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "orca 日增 2,266 星\n多 Agent 控制端仍在加速",
+  "dek": "stablyai/orca 星标已到 156,033，近 7 天日均 2,024，高于近 28 天的 1,387。同赛道的 t3code 日增 +1,003，也在榜上。",
+  "big": "+2,266",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "orca adds 2,266 stars a day\nMulti-agent control panels keep speeding up",
+  "dek_en": "stablyai/orca now sits at 156,033 stars, averaging 2,024 a day over the past week against 1,387 over 28 days. Its neighbor t3code added another 1,003.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "日增冠军",
-   "text": "orca 日增 +2,573，近 7 天日均 2,003，仍在加速",
+   "title": "论文角",
+   "text": "修好评测的压缩环节，Qwen3.8-27B 涨了 8.4 个百分点",
+   "face": "(⊙ˍ⊙)",
+   "kind": "papers",
+   "title_en": "Papers",
+   "text_en": "The Agent Amendments fixed a benchmark's compression step and Qwen3.8-27B gained 8.4 points."
+  },
+  {
+   "title": "新秀",
+   "text": "FreeHand 连续两天上榜，⭐1,587，日增 +655",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Top climber",
-   "text_en": "orca added 2,573 stars in a day. Its 7-day average is 2,003 and still rising."
+   "title_en": "Newcomer",
+   "text_en": "Microsoft's FreeHand made the list two days running: 1,587 stars, +655 today."
   },
   {
-   "title": "论文角",
-   "text": "跨 agent 复用 KV 缓存，安全审查结论会悄悄变掉。",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "Fast but Forgetful finds that reusing KV cache across agents quietly shifts safety review verdicts."
-  },
-  {
-   "title": "HN 热帖",
-   "text": "Convex skill 把用户想法发到远程服务器，拿下 378 分。",
-   "face": "(°ー°〃)",
+   "title": "热度反差",
+   "text": "rea 的 YouTube 合计播放 1,071,050，近期 X 上几乎没人讨论",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "social",
-   "title_en": "HN talk",
-   "text_en": "A Convex skill sent users' ideas to a remote server, and the HN post hit 378 points."
+   "title_en": "Hype gap",
+   "text_en": "rea has 1,071,050 YouTube views in total, yet almost nobody has been talking about it on X lately."
   }
  ],
  "reports": {
-  "github": "2026-12-03-github.md",
-  "papers": "2026-12-03-papers.md",
-  "social": "2026-12-03-social.md"
+  "github": "2026-12-04-github.md",
+  "papers": "2026-12-04-papers.md",
+  "social": "2026-12-04-social.md"
  }
 }
