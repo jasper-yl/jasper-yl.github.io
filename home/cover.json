@@ -1,47 +1,47 @@
 {
- "date": "2026-12-04",
- "issue": 43,
+ "date": "2026-12-05",
+ "issue": 44,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 日增 2,266 星\n多 Agent 控制端仍在加速",
-  "dek": "stablyai/orca 星标已到 156,033，近 7 天日均 2,024，高于近 28 天的 1,387。同赛道的 t3code 日增 +1,003，也在榜上。",
-  "big": "+2,266",
+  "title": "orca 连续 146 天达标\n7 日均值 2,058",
+  "dek": "stablyai/orca 已有 157,867 颗星，今天又新增 1,834。近 7 天日均 2,058，高于近 28 天的 1,422，这个体量还在提速。",
+  "big": "+1,834",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "orca adds 2,266 stars a day\nMulti-agent control panels keep speeding up",
-  "dek_en": "stablyai/orca now sits at 156,033 stars, averaging 2,024 a day over the past week against 1,387 over 28 days. Its neighbor t3code added another 1,003.",
+  "title_en": "orca clears its daily star bar\n146 days in a row",
+  "dek_en": "stablyai/orca sits at 157,867 stars and added another 1,834 today. Its 7-day average of 2,058 is above the 28-day figure of 1,422, so a repo this big is still speeding up.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "论文角",
-   "text": "修好评测的压缩环节，Qwen3.8-27B 涨了 8.4 个百分点",
-   "face": "(⊙ˍ⊙)",
-   "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "The Agent Amendments fixed a benchmark's compression step and Qwen3.8-27B gained 8.4 points."
+   "title": "HN 之选",
+   "text": "FreeHand 用 200 词提示词加一个 bash 工具，HN 拿下 224 分",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+   "kind": "social",
+   "title_en": "HN pick",
+   "text_en": "FreeHand runs on a ~200-word prompt and one bash tool, and drew 224 points on HN."
   },
   {
-   "title": "新秀",
-   "text": "FreeHand 连续两天上榜，⭐1,587，日增 +655",
+   "title": "论文角",
+   "text": "CoordMem 只呈现相关记忆，逃脱率 +4.2%，全量倾倒增益为零",
+   "face": "φ(゜▽゜*)♪",
+   "kind": "papers",
+   "title_en": "Paper corner",
+   "text_en": "CoordMem surfaces only relevant memory and lifts escape rate 4.2%; dumping everything gains nothing."
+  },
+  {
+   "title": "设计热",
+   "text": "awesome-design-md 日增 +1,635，设计类 skill 集体上榜",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Newcomer",
-   "text_en": "Microsoft's FreeHand made the list two days running: 1,587 stars, +655 today."
-  },
-  {
-   "title": "热度反差",
-   "text": "rea 的 YouTube 合计播放 1,071,050，近期 X 上几乎没人讨论",
-   "face": "┐(￣ヘ￣)┌",
-   "kind": "social",
-   "title_en": "Hype gap",
-   "text_en": "rea has 1,071,050 YouTube views in total, yet almost nobody has been talking about it on X lately."
+   "title_en": "Design boom",
+   "text_en": "awesome-design-md gained 1,635 stars in a day, and design skills are charting together."
   }
  ],
  "reports": {
-  "github": "2026-12-04-github.md",
-  "papers": "2026-12-04-papers.md",
-  "social": "2026-12-04-social.md"
+  "github": "2026-12-05-github.md",
+  "papers": "2026-12-05-papers.md",
+  "social": "2026-12-05-social.md"
  }
 }
