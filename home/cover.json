@@ -1,47 +1,47 @@
 {
- "date": "2026-12-05",
- "issue": 44,
+ "date": "2026-12-06",
+ "issue": 45,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连续 146 天达标\n7 日均值 2,058",
-  "dek": "stablyai/orca 已有 157,867 颗星，今天又新增 1,834。近 7 天日均 2,058，高于近 28 天的 1,422，这个体量还在提速。",
-  "big": "+1,834",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "orca clears its daily star bar\n146 days in a row",
-  "dek_en": "stablyai/orca sits at 157,867 stars and added another 1,834 today. Its 7-day average of 2,058 is above the 28-day figure of 1,422, so a repo this big is still speeding up.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "Lumine 2 让游戏 Agent\n连续玩了 20 多小时",
+  "dek": "靠近期和多分钟 episodic 两层记忆，这个游戏 agent 一口气玩了 20 多小时。代码库 673 ⭐ 是今天论文里最高的，HF 点赞只有 5，作者说下一个瓶颈是多模态记忆。",
+  "big": "20+",
+  "unit": "小时连续游戏",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "Lumine 2 plays games\nfor 20-plus hours straight",
+  "dek_en": "Two memory timescales, a 24-second recent window and multi-minute episodic history, keep this game agent going past 20 hours. Its repo has 673 ⭐, the most of any paper today, against just 5 HF likes. The authors name multimodal memory as the next bottleneck.",
+  "unit_en": "hours of continuous play"
  },
  "stickers": [
   {
-   "title": "HN 之选",
-   "text": "FreeHand 用 200 词提示词加一个 bash 工具，HN 拿下 224 分",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "social",
-   "title_en": "HN pick",
-   "text_en": "FreeHand runs on a ~200-word prompt and one bash tool, and drew 224 points on HN."
-  },
-  {
-   "title": "论文角",
-   "text": "CoordMem 只呈现相关记忆，逃脱率 +4.2%，全量倾倒增益为零",
-   "face": "φ(゜▽゜*)♪",
-   "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "CoordMem surfaces only relevant memory and lifts escape rate 4.2%; dumping everything gains nothing."
-  },
-  {
-   "title": "设计热",
-   "text": "awesome-design-md 日增 +1,635，设计类 skill 集体上榜",
+   "title": "设计品味",
+   "text": "设计品味 Skill 日增 +1,226，此前每天只有 145–273 星",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Design boom",
-   "text_en": "awesome-design-md gained 1,635 stars in a day, and design skills are charting together."
+   "title_en": "Taste",
+   "text_en": "awesome-design-md gained +1,226 stars today, up from 145–273 a day before December."
+  },
+  {
+   "title": "HN 热帖",
+   "text": "agent memory 的 bitter lesson 帖 453 分、143 评论",
+   "face": "φ(゜▽゜*)♪",
+   "kind": "social",
+   "title_en": "HN thread",
+   "text_en": "\"The bitter lesson for agent memory\" hit 453 points and 143 comments on Hacker News."
+  },
+  {
+   "title": "账单",
+   "text": "Eureka 报告缓存上下文占 token 97%，成本占 20%",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "papers",
+   "title_en": "The bill",
+   "text_en": "Eureka reports cached context makes up 97% of tokens but 20% of cost."
   }
  ],
  "reports": {
-  "github": "2026-12-05-github.md",
-  "papers": "2026-12-05-papers.md",
-  "social": "2026-12-05-social.md"
+  "github": "2026-12-06-github.md",
+  "papers": "2026-12-06-papers.md",
+  "social": "2026-12-06-social.md"
  }
 }
