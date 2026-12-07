@@ -31,6 +31,7 @@
   "stars": 125396,
   "zh": "让编码Agent用简短的“原始人”口吻回答，从而减少token消耗",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W46/weekly",
    "2026-W43/weekly",
    "2026-12-04/github",
@@ -79,6 +80,7 @@
   "stars": 206435,
   "zh": "给编码Agent加上“偷懒资深开发”思路，倾向少写代码、避免过度实现",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
@@ -165,6 +167,7 @@
   "stars": 158086,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -233,6 +236,7 @@
   "stars": 25590,
   "zh": "本地优先的Rust搜索引擎，为Agent索引代码文档并支持全文与向量混合检索",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
@@ -561,6 +565,7 @@
   "stars": 162684,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -690,6 +695,7 @@
   "stars": 492249,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -781,6 +787,7 @@
   "stars": 217885,
   "zh": "抓取和搜索网页并转成Markdown等结构化数据，供AI Agent使用",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-12-06/github",
@@ -945,6 +952,7 @@
   "stars": 46542,
   "zh": "在菜单栏里为各编程智能体切换底层模型，如让 Codex 用 DeepSeek",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
    "2026-W44/weekly",
@@ -1229,6 +1237,7 @@
   "stars": 318107,
   "zh": "为 Claude Code、Codex 等智能体提供技能、记忆与安全的性能优化套件",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
@@ -1284,6 +1293,7 @@
   "stars": 334310,
   "zh": "为编程智能体提供技能库和子智能体驱动的软件开发方法论",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
@@ -1329,6 +1339,7 @@
   "stars": 126697,
   "zh": "让编程智能体借助参考图和浏览器检查做出有设计感的页面，避免千篇一律",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W44/weekly",
@@ -1457,6 +1468,7 @@
   "stars": 136595,
   "zh": "收集知名品牌设计系统的 DESIGN.md，供编程智能体生成风格一致的界面",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/social",
    "2026-12-07/github",
    "2026-12-06/social",
@@ -1749,6 +1761,7 @@
   "stars": 95609,
   "zh": "dsh 插件，免登录免密钥直接调用 DeepSeek、Kimi 等免费模型",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -1826,6 +1839,7 @@
   "stars": 96984,
   "zh": "用 HTML 编写画面并渲染成视频，专为智能体设计的视频框架",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
@@ -1942,6 +1956,7 @@
   "stars": 63213,
   "zh": "把数十家免费大模型接口聚合成统一 /v1 端点，支持自动路由与故障切换",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W45/weekly",
    "2026-W43/weekly",
    "2026-12-02/github",
@@ -1975,6 +1990,7 @@
   "stars": 341804,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -2109,6 +2125,7 @@
   "stars": 68160,
   "zh": "帮 Claude Code 等工具避免千篇一律 AI 风格的设计技能",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -2169,6 +2186,7 @@
   "stars": 80248,
   "zh": "为编程智能体生成 45 种编辑风格图表，输出 HTML 与 SVG",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-12-03/social",
    "2026-12-01/github",
@@ -2249,6 +2267,7 @@
   "stars": 26661,
   "zh": "让 Claude Code 用代码做短片的 59 种电影风格工具箱",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
    "2026-12-03/github",
@@ -3242,6 +3261,7 @@
  "pbakaus/impeccable": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -3306,6 +3326,7 @@
  "NVIDIA/auto-ontology": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -5999,6 +6020,7 @@
  "PeepSick/usbplus": {
   "first_seen": "2026-11-10",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-12-07/social",
@@ -6241,6 +6263,7 @@
  "pingdotgg/t3code": {
   "first_seen": "2026-11-12",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -6663,6 +6686,7 @@
  "Alishahryar1/free-claude-code": {
   "first_seen": "2026-11-13",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-06/social",
    "2026-12-01/social",
    "2026-11-13/social"
@@ -6713,6 +6737,7 @@
  "kajisho5/ffmpeg-skill": {
   "first_seen": "2026-11-15",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-03/github",
    "2026-12-02/github",
    "2026-12-01/github",
@@ -6788,6 +6813,7 @@
  "ersinkoc/phonebox": {
   "first_seen": "2026-11-15",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-04/social",
    "2026-12-04/github",
    "2026-11-16/github",
@@ -6998,6 +7024,7 @@
  "elementalsouls/Claude-BugHunter": {
   "first_seen": "2026-11-17",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-12-04/social",
@@ -7579,6 +7606,7 @@
  "jingyaogong/minimind": {
   "first_seen": "2026-11-20",
   "mentions": [
+   "2026-W49/weekly",
    "2026-11-20/github"
   ],
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -7710,6 +7738,7 @@
  "BaaRai/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-12-07/github",
@@ -8257,6 +8286,7 @@
  "OpenDCAI/GameFactory-3A": {
   "first_seen": "2026-11-24",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-04/papers",
    "2026-11-25/papers",
    "2026-11-24/papers"
@@ -8796,6 +8826,7 @@
  "convex/convex-backend-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-12-07/social",
    "2026-12-06/social",
@@ -9101,6 +9132,7 @@
  "inclusionAI/Skill-Venus": {
   "first_seen": "2026-12-01",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-02/papers",
    "2026-12-01/papers"
   ],
@@ -9296,6 +9328,7 @@
  "microsoft/FreeHand": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/social",
    "2026-12-07/github",
    "2026-12-06/social",
@@ -9315,6 +9348,7 @@
  "XMUDeepLIT/Self-Context": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/papers",
    "2026-12-06/papers",
    "2026-12-05/papers",
@@ -9358,6 +9392,7 @@
  "wrong-nebula/forma": {
   "first_seen": "2026-12-03",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-06/social",
    "2026-12-06/github",
    "2026-12-05/social",
@@ -9374,6 +9409,7 @@
  "thesysdev/openui": {
   "first_seen": "2026-12-03",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/social",
    "2026-12-07/github",
    "2026-12-06/social",
@@ -9492,6 +9528,7 @@
  "finiteloop/truss": {
   "first_seen": "2026-12-03",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-03/social"
   ],
   "description": "Truss is a programming language designed for agent-written software",
@@ -9612,6 +9649,7 @@
  "by-eureka/eureka": {
   "first_seen": "2026-12-04",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/papers",
    "2026-12-06/papers",
    "2026-12-04/papers"
@@ -9706,6 +9744,7 @@
  "NebuSec/ArtexPot": {
   "first_seen": "2026-12-04",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/github",
    "2026-12-06/github",
    "2026-12-04/social"
@@ -9831,6 +9870,7 @@
  "openai/mcpfs": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/social",
    "2026-12-07/github",
    "2026-12-05/social"
@@ -9842,6 +9882,7 @@
  "RinDig/icm-architect": {
   "first_seen": "2026-12-06",
   "mentions": [
+   "2026-W49/weekly",
    "2026-12-07/social",
    "2026-12-07/github",
    "2026-12-06/social",
