@@ -1,47 +1,47 @@
 {
- "date": "2026-12-06",
- "issue": 45,
+ "date": "2026-12-07",
+ "issue": 46,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "Lumine 2 让游戏 Agent\n连续玩了 20 多小时",
-  "dek": "靠近期和多分钟 episodic 两层记忆，这个游戏 agent 一口气玩了 20 多小时。代码库 673 ⭐ 是今天论文里最高的，HF 点赞只有 5，作者说下一个瓶颈是多模态记忆。",
-  "big": "20+",
-  "unit": "小时连续游戏",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "Lumine 2 plays games\nfor 20-plus hours straight",
-  "dek_en": "Two memory timescales, a 24-second recent window and multi-minute episodic history, keep this game agent going past 20 hours. Its repo has 673 ⭐, the most of any paper today, against just 5 HF likes. The authors name multimodal memory as the next bottleneck.",
-  "unit_en": "hours of continuous play"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "FreeHand 少写提示词\n五天从近乎零星冲到日增 1,954",
+  "dek": "5 天前它几乎还是 0 星，今天单日涨了 1,954 颗，昨天是 1,335。论文称约 200 词 prompt 加一个 bash 工具，成本比 Codex、Claude Code 低 49%，第三方复测结论不一。",
+  "big": "+1,954",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "FreeHand asks for less prompting\nand went from near zero to +1,954 stars a day",
+  "dek_en": "Five days ago microsoft/FreeHand had almost no stars. Today it added 1,954, up from 1,335 yesterday. The paper claims a roughly 200-word prompt and one bash tool beat Codex, Claude Code and Gemini CLI by 5.1 points at 49% lower cost, though third-party retests disagree.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "设计品味",
-   "text": "设计品味 Skill 日增 +1,226，此前每天只有 145–273 星",
+   "title": "榜首",
+   "text": "orca 日增 +2,933，连续 148 天每天至少涨 407 星，近 7 天日均 2,251。",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Taste",
-   "text_en": "awesome-design-md gained +1,226 stars today, up from 145–273 a day before December."
+   "title_en": "Top climber",
+   "text_en": "orca gained 2,933 stars today, its 148th straight day of 407 or more, averaging 2,251 over the last 7."
+  },
+  {
+   "title": "论文角",
+   "text": "WebRelay 中四种 harness 在同样五个前沿模型上拉开近 20 分。",
+   "face": "(⊙ˍ⊙)",
+   "kind": "papers",
+   "title_en": "Papers",
+   "text_en": "In WebRelay, four harnesses sit almost 20 points apart on the same five frontier models."
   },
   {
    "title": "HN 热帖",
-   "text": "agent memory 的 bitter lesson 帖 453 分、143 评论",
+   "text": "openai/mcpfs 把 MCP 服务器挂成只读文件系统，HN 拿到 137 分。",
    "face": "φ(゜▽゜*)♪",
    "kind": "social",
-   "title_en": "HN thread",
-   "text_en": "\"The bitter lesson for agent memory\" hit 453 points and 143 comments on Hacker News."
-  },
-  {
-   "title": "账单",
-   "text": "Eureka 报告缓存上下文占 token 97%，成本占 20%",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "papers",
-   "title_en": "The bill",
-   "text_en": "Eureka reports cached context makes up 97% of tokens but 20% of cost."
+   "title_en": "On HN",
+   "text_en": "openai/mcpfs mounts MCP servers as a read-only filesystem and drew 137 points on Hacker News."
   }
  ],
  "reports": {
-  "github": "2026-12-06-github.md",
-  "papers": "2026-12-06-papers.md",
-  "social": "2026-12-06-social.md"
+  "github": "2026-12-07-github.md",
+  "papers": "2026-12-07-papers.md",
+  "social": "2026-12-07-social.md"
  }
 }
