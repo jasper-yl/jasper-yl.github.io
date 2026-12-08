@@ -1,47 +1,47 @@
 {
- "date": "2026-12-07",
- "issue": 46,
+ "date": "2026-12-08",
+ "issue": 47,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "FreeHand 少写提示词\n五天从近乎零星冲到日增 1,954",
-  "dek": "5 天前它几乎还是 0 星，今天单日涨了 1,954 颗，昨天是 1,335。论文称约 200 词 prompt 加一个 bash 工具，成本比 Codex、Claude Code 低 49%，第三方复测结论不一。",
-  "big": "+1,954",
+  "kicker": "封面故事 · 社区热议",
+  "title": "一个 bash 工具\nFreeHand HN 拿 439 分",
+  "dek": "FreeHand 只给模型一个 bash 工具和约 200 词的 prompt，上下文交给模型自己管。没有官方账号发帖，HN 主帖 439 分，日增从 516 一路涨到 +2539。",
+  "big": "+2539",
   "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "FreeHand asks for less prompting\nand went from near zero to +1,954 stars a day",
-  "dek_en": "Five days ago microsoft/FreeHand had almost no stars. Today it added 1,954, up from 1,335 yesterday. The paper claims a roughly 200-word prompt and one bash tool beat Codex, Claude Code and Gemini CLI by 5.1 points at 49% lower cost, though third-party retests disagree.",
+  "kind": "social",
+  "kicker_en": "Cover story · Community",
+  "title_en": "One bash tool, 200 words of prompt\nFreeHand hits 439 points on HN",
+  "dek_en": "FreeHand gives the model a single bash tool and a prompt of about 200 words, and lets it manage its own context. No official account posted about it, yet the HN thread has 439 points and daily stars climbed from 516 to +2539.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
    "title": "榜首",
-   "text": "orca 日增 +2,933，连续 148 天每天至少涨 407 星，近 7 天日均 2,251。",
+   "text": "orca 日增 +3254，已连续 149 天高增长，近 7 天日均 2,404，高于 28 天日均 1,596。",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Top climber",
-   "text_en": "orca gained 2,933 stars today, its 148th straight day of 407 or more, averaging 2,251 over the last 7."
+   "title_en": "Still #1",
+   "text_en": "orca added +3254 stars, 149 days into its run. The 7-day average is 2,404 a day, against 1,596 over 28 days."
   },
   {
    "title": "论文角",
-   "text": "WebRelay 中四种 harness 在同样五个前沿模型上拉开近 20 分。",
-   "face": "(⊙ˍ⊙)",
+   "text": "异步投毒让记忆 Agent 的有害率从不到 5% 升到约 90%，记忆演化成了延迟攻击通道。",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "papers",
    "title_en": "Papers",
-   "text_en": "In WebRelay, four harnesses sit almost 20 points apart on the same five frontier models."
+   "text_en": "With asynchronous poisoning, a memory agent's harmful rate rises from under 5% to about 90%."
   },
   {
-   "title": "HN 热帖",
-   "text": "openai/mcpfs 把 MCP 服务器挂成只读文件系统，HN 拿到 137 分。",
-   "face": "φ(゜▽゜*)♪",
+   "title": "曝光错位",
+   "text": "openui 单条视频播放 205,048，X 上却没找到推文，日增 +1052，已连涨 8 天。",
+   "face": "(⊙ˍ⊙)",
    "kind": "social",
-   "title_en": "On HN",
-   "text_en": "openai/mcpfs mounts MCP servers as a read-only filesystem and drew 137 points on Hacker News."
+   "title_en": "Views vs. talk",
+   "text_en": "One video has 205,048 views for openui, yet no tweets turned up on X. It gained +1052 stars today, up 8 days running."
   }
  ],
  "reports": {
-  "github": "2026-12-07-github.md",
-  "papers": "2026-12-07-papers.md",
-  "social": "2026-12-07-social.md"
+  "github": "2026-12-08-github.md",
+  "papers": "2026-12-08-papers.md",
+  "social": "2026-12-08-social.md"
  }
 }
