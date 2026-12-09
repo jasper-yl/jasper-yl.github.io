@@ -1,47 +1,47 @@
 {
- "date": "2026-12-08",
- "issue": 47,
+ "date": "2026-12-09",
+ "issue": 48,
  "cover": {
-  "kicker": "封面故事 · 社区热议",
-  "title": "一个 bash 工具\nFreeHand HN 拿 439 分",
-  "dek": "FreeHand 只给模型一个 bash 工具和约 200 词的 prompt，上下文交给模型自己管。没有官方账号发帖，HN 主帖 439 分，日增从 516 一路涨到 +2539。",
-  "big": "+2539",
-  "unit": "颗星 / 日",
-  "kind": "social",
-  "kicker_en": "Cover story · Community",
-  "title_en": "One bash tool, 200 words of prompt\nFreeHand hits 439 points on HN",
-  "dek_en": "FreeHand gives the model a single bash tool and a prompt of about 200 words, and lets it manage its own context. No official account posted about it, yet the HN thread has 439 points and daily stars climbed from 516 to +2539.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "同一个模型，换 harness\n成功率持平，成本差一倍多",
+  "dek": "HarnessTax 固定模型比较 harness，Claude Code 成本是 Pi 的 2.1 倍，成功率没有统计显著差异。多花的钱主要是每次重发的 system prompt、工具定义和累积上下文。",
+  "big": "2.1",
+  "unit": "倍成本（对比 Pi）",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "Same model, different harness\nSame success rate, over twice the cost",
+  "dek_en": "HarnessTax holds the model fixed and compares harnesses. Claude Code costs 2.1x what Pi does, with no statistically significant difference in success rate. The extra spend comes from resending the system prompt, tool definitions and accumulated context on every call.",
+  "unit_en": "x the cost of Pi"
  },
  "stickers": [
   {
-   "title": "榜首",
-   "text": "orca 日增 +3254，已连续 149 天高增长，近 7 天日均 2,404，高于 28 天日均 1,596。",
+   "title": "增速榜首",
+   "text": "orca 日增 +2968，连续 150 天高增长，⭐168,906",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Still #1",
-   "text_en": "orca added +3254 stars, 149 days into its run. The 7-day average is 2,404 a day, against 1,596 over 28 days."
+   "title_en": "Still climbing",
+   "text_en": "orca gained +2968 stars today, its 150th straight day of high growth, now at ⭐168,906."
+  },
+  {
+   "title": "自然传播",
+   "text": "FreeHand 在 HN 拿到 441 分、200 评论，作者没在 X 自推。",
+   "face": "(⊙ˍ⊙)",
+   "kind": "social",
+   "title_en": "Organic buzz",
+   "text_en": "FreeHand hit 441 points and 200 comments on HN, with no self-promotion on X from its authors."
   },
   {
    "title": "论文角",
-   "text": "异步投毒让记忆 Agent 的有害率从不到 5% 升到约 90%，记忆演化成了延迟攻击通道。",
-   "face": "Σ(っ °Д °;)っ",
+   "text": "DejaVuBench 测到长任务流上的外部记忆不稳定",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "With asynchronous poisoning, a memory agent's harmful rate rises from under 5% to about 90%."
-  },
-  {
-   "title": "曝光错位",
-   "text": "openui 单条视频播放 205,048，X 上却没找到推文，日增 +1052，已连涨 8 天。",
-   "face": "(⊙ˍ⊙)",
-   "kind": "social",
-   "title_en": "Views vs. talk",
-   "text_en": "One video has 205,048 views for openui, yet no tweets turned up on X. It gained +1052 stars today, up 8 days running."
+   "title_en": "Paper corner",
+   "text_en": "DejaVuBench finds external memory unstable on long task streams of 6–35M tokens."
   }
  ],
  "reports": {
-  "github": "2026-12-08-github.md",
-  "papers": "2026-12-08-papers.md",
-  "social": "2026-12-08-social.md"
+  "github": "2026-12-09-github.md",
+  "papers": "2026-12-09-papers.md",
+  "social": "2026-12-09-social.md"
  }
 }
