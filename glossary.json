@@ -2,7 +2,7 @@
  "headroomlabs-ai/headroom": {
   "first_seen": "2026-10-22",
   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-  "stars": 81787,
+  "stars": 81829,
   "zh": "在内容进入大模型前压缩工具输出、日志和RAG片段，节省token",
   "mentions": [
    "2026-11-13/github",
@@ -12,10 +12,11 @@
  "mksglu/context-mode": {
   "first_seen": "2026-10-22",
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-  "stars": 35289,
+  "stars": 35740,
   "zh": "沙箱化处理编码Agent的工具输出并持久化会话记忆，优化上下文窗口",
   "mentions": [
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-11-07/github",
    "2026-11-02/github",
@@ -29,12 +30,13 @@
  "JuliusBrussee/caveman": {
   "first_seen": "2026-10-22",
   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-  "stars": 125774,
+  "stars": 125990,
   "zh": "让编码Agent用简短的“原始人”口吻回答，从而减少token消耗",
   "mentions": [
    "2026-W49/weekly",
    "2026-W46/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-04/github",
    "2026-12-03/github",
    "2026-12-02/github",
@@ -78,7 +80,7 @@
  "DietrichGebert/ponytail": {
   "first_seen": "2026-10-22",
   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-  "stars": 207715,
+  "stars": 208358,
   "zh": "给编码Agent加上“偷懒资深开发”思路，倾向少写代码、避免过度实现",
   "mentions": [
    "2026-W49/weekly",
@@ -114,7 +116,7 @@
  "akitaonrails/ai-memory": {
   "first_seen": "2026-10-22",
   "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-  "stars": 16920,
+  "stars": 16953,
   "zh": "为编码Agent命令行提供长期记忆，并方便在不同厂商Agent间交接",
   "mentions": [
    "2026-W43/weekly",
@@ -131,7 +133,7 @@
  "Asymptote-Labs/agent-beacon": {
   "first_seen": "2026-10-22",
   "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-  "stars": 4314,
+  "stars": 4416,
   "zh": "跨Agent运行环境共用、可自我改进的AI Agent记忆层",
   "mentions": [
    "2026-W43/weekly",
@@ -148,7 +150,7 @@
  "Gentleman-Programming/engram": {
   "first_seen": "2026-10-22",
   "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
-  "stars": 8488,
+  "stars": 8508,
   "zh": "基于SQLite的编码Agent持久记忆系统，提供MCP、HTTP接口和终端界面",
   "mentions": [
    "2026-10-22/github"
@@ -157,7 +159,7 @@
  "AgentMemoryRepo/agentmemoryrepo": {
   "first_seen": "2026-10-22",
   "description": "Spec for Agent Memory Repo",
-  "stars": 896,
+  "stars": 897,
   "zh": "定义Agent记忆仓库格式与规范的说明文档（推断）",
   "mentions": [
    "2026-10-22/github"
@@ -166,7 +168,7 @@
  "Graphify-Labs/graphify": {
   "first_seen": "2026-10-22",
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-  "stars": 158973,
+  "stars": 159413,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
    "2026-W49/weekly",
@@ -176,6 +178,7 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -237,7 +240,7 @@
  "xerj-org/xerj": {
   "first_seen": "2026-10-22",
   "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-  "stars": 26686,
+  "stars": 26823,
   "zh": "本地优先的Rust搜索引擎，为Agent索引代码文档并支持全文与向量混合检索",
   "mentions": [
    "2026-W49/weekly",
@@ -278,7 +281,7 @@
  "dzhng/jevgrep": {
   "first_seen": "2026-10-22",
   "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
-  "stars": 3353,
+  "stars": 3356,
   "zh": "用自然语言描述功能，为编码Agent查找相关代码文件的命令行工具",
   "mentions": [
    "2026-10-26/github",
@@ -291,7 +294,7 @@
  "anthropics/claude-plugins-official": {
   "first_seen": "2026-10-22",
   "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-  "stars": 49498,
+  "stars": 49568,
   "zh": "Anthropic官方维护的Claude Code高质量插件目录",
   "mentions": [
    "2026-W43/weekly",
@@ -308,7 +311,7 @@
  "K-Dense-AI/scientific-agent-skills": {
   "first_seen": "2026-10-22",
   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav",
-  "stars": 60087,
+  "stars": 60167,
   "zh": "面向生物、化学、医药等科研场景的Agent技能库，并接入大量科学数据库",
   "mentions": [
    "2026-10-23/github",
@@ -318,7 +321,7 @@
  "cursor/plugins": {
   "first_seen": "2026-10-22",
   "description": "Cursor plugin specification and official plugins",
-  "stars": 22711,
+  "stars": 23008,
   "zh": "Cursor插件的规范说明及官方插件集合",
   "mentions": [
    "2026-W43/weekly",
@@ -361,10 +364,11 @@
  "vercel-labs/skills": {
   "first_seen": "2026-10-22",
   "description": "The open agent skills tool - npx skills",
-  "stars": 42942,
+  "stars": 43096,
   "zh": "通过npx命令安装和管理AI Agent技能的命令行工具",
   "mentions": [
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-06/github",
    "2026-12-05/github",
    "2026-12-03/github",
@@ -379,7 +383,7 @@
  "wshobson/agents": {
   "first_seen": "2026-10-22",
   "description": "Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi",
-  "stars": 43383,
+  "stars": 43416,
   "zh": "适配Claude Code、Codex、Cursor等多种Agent环境的插件市场",
   "mentions": [
    "2026-W44/weekly",
@@ -392,7 +396,7 @@
  "anthropics/knowledge-work-plugins": {
   "first_seen": "2026-10-22",
   "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-  "stars": 37779,
+  "stars": 37837,
   "zh": "面向知识工作者、供Claude Cowork使用的插件集合",
   "mentions": [
    "2026-10-25/github",
@@ -404,7 +408,7 @@
  "EveryInc/compound-engineering-plugin": {
   "first_seen": "2026-10-22",
   "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-  "stars": 26383,
+  "stars": 26401,
   "zh": "为Claude Code、Codex、Cursor等提供复合工程工作流的官方插件",
   "mentions": [
    "2026-10-22/github"
@@ -413,7 +417,7 @@
  "samber/cc-skills-golang": {
   "first_seen": "2026-10-22",
   "description": "🧑‍🎨 A collection of Golang agentic skills that works",
-  "stars": 4117,
+  "stars": 4120,
   "zh": "面向Claude Code的Go语言开发Agent技能合集",
   "mentions": [
    "2026-10-22/github"
@@ -422,7 +426,7 @@
  "HKUDS/CLI-Anything": {
   "first_seen": "2026-10-22",
   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-  "stars": 72176,
+  "stars": 72443,
   "zh": "把各类软件改造成命令行接口，使其便于AI Agent调用",
   "mentions": [
    "2026-W48/weekly",
@@ -459,7 +463,7 @@
  "agentgateway/agentgateway": {
   "first_seen": "2026-10-22",
   "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
-  "stars": 6747,
+  "stars": 6773,
   "zh": "面向AI Agent和MCP服务器的下一代代理网关",
   "mentions": [
    "2026-10-22/github"
@@ -468,7 +472,7 @@
  "github/github-mcp-server": {
   "first_seen": "2026-10-22",
   "description": "GitHub's official MCP Server",
-  "stars": 35096,
+  "stars": 35118,
   "zh": "GitHub官方MCP服务器，让AI通过MCP操作GitHub",
   "mentions": [
    "2026-10-22/github"
@@ -477,7 +481,7 @@
  "googleworkspace/cli": {
   "first_seen": "2026-10-22",
   "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
-  "stars": 32695,
+  "stars": 32712,
   "zh": "用一个命令行工具操作Drive、Gmail、日历、表格等Google Workspace服务",
   "mentions": [
    "2026-10-22/github"
@@ -486,7 +490,7 @@
  "larksuite/cli": {
   "first_seen": "2026-10-22",
   "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
-  "stars": 18358,
+  "stars": 18371,
   "zh": "飞书官方命令行工具，可操作消息、文档、表格、日历等并带Agent技能",
   "mentions": [
    "2026-10-22/github"
@@ -495,7 +499,7 @@
  "reason-machines/reason-network": {
   "first_seen": "2026-10-22",
   "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
-  "stars": 1895,
+  "stars": 1897,
   "zh": "让团队的编码Agent通过点对点网络互相通信协作",
   "mentions": [
    "2026-10-23/github",
@@ -505,7 +509,7 @@
  "cloudflare/security-audit-skill": {
   "first_seen": "2026-10-22",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-  "stars": 83530,
+  "stars": 84098,
   "zh": "让编码Agent执行多阶段安全审计并输出可验证的结构化结果",
   "mentions": [
    "2026-W47/weekly",
@@ -513,6 +517,7 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-02/github",
    "2026-12-01/github",
    "2026-11-23/github",
@@ -569,7 +574,7 @@
  "stablyai/orca": {
   "first_seen": "2026-10-22",
   "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
-  "stars": 168906,
+  "stars": 172149,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
    "2026-W49/weekly",
@@ -579,6 +584,8 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -672,10 +679,11 @@
  "anomalyco/opencode": {
   "first_seen": "2026-10-22",
   "description": "The open source coding agent.",
-  "stars": 232014,
+  "stars": 232253,
   "zh": "开源的终端编码Agent，可辅助编写和修改代码",
   "mentions": [
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-07/github",
    "2026-12-05/github",
    "2026-10-29/github",
@@ -689,7 +697,7 @@
  "openai/codex": {
   "first_seen": "2026-10-22",
   "description": "Lightweight coding agent that runs in your terminal",
-  "stars": 137756,
+  "stars": 137859,
   "zh": "在终端中运行的轻量级编码Agent",
   "mentions": [
    "2026-11-10/github",
@@ -703,7 +711,7 @@
  "morluto/rea": {
   "first_seen": "2026-10-22",
   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-  "stars": 494457,
+  "stars": 495480,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
    "2026-W49/weekly",
@@ -713,6 +721,7 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/social",
    "2026-12-09/social",
    "2026-12-08/social",
    "2026-12-07/social",
@@ -797,7 +806,7 @@
  "firecrawl/firecrawl": {
   "first_seen": "2026-10-22",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "stars": 218597,
+  "stars": 218895,
   "zh": "抓取和搜索网页并转成Markdown等结构化数据，供AI Agent使用",
   "mentions": [
    "2026-W49/weekly",
@@ -846,7 +855,7 @@
  "alibaba/open-code-review": {
   "first_seen": "2026-10-22",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-  "stars": 59050,
+  "stars": 59167,
   "zh": "结合确定性流程与大模型Agent，按规则给出行级评论的代码审查工具",
   "mentions": [
    "2026-12-01/github",
@@ -879,7 +888,7 @@
  "multica-ai/multica": {
   "first_seen": "2026-10-22",
   "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-  "stars": 59835,
+  "stars": 60013,
   "zh": "让人类与AI Agent组成团队协作的可自托管平台",
   "mentions": [
    "2026-11-23/github",
@@ -889,7 +898,7 @@
  "vxcontrol/pentagi": {
   "first_seen": "2026-10-22",
   "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-  "stars": 35960,
+  "stars": 35997,
   "zh": "能自主执行复杂渗透测试任务的全自动AI Agent系统",
   "mentions": [
    "2026-10-27/github",
@@ -900,10 +909,11 @@
  "ruvnet/ruflo": {
   "first_seen": "2026-10-22",
   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-  "stars": 83707,
+  "stars": 84009,
   "zh": "编排多Agent集群与自主工作流的Agent框架，带自适应记忆和向量检索",
   "mentions": [
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-10-26/github",
    "2026-10-25/github",
@@ -915,7 +925,7 @@
  "CopilotKit/OpenBot": {
   "first_seen": "2026-10-22",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-  "stars": 14972,
+  "stars": 15041,
   "zh": "给每个AI同事配备独立电脑，操作均事先审批并事后记录",
   "mentions": [
    "2026-11-13/github",
@@ -949,7 +959,7 @@
  "max-sixty/worktrunk": {
   "first_seen": "2026-10-22",
   "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-  "stars": 12989,
+  "stars": 13002,
   "zh": "管理Git worktree的命令行工具，便于并行运行多个AI Agent",
   "mentions": [
    "2026-W45/weekly",
@@ -963,7 +973,7 @@
  "yetone/magpie": {
   "first_seen": "2026-10-22",
   "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-  "stars": 47207,
+  "stars": 47572,
   "zh": "在菜单栏里为各编程智能体切换底层模型，如让 Codex 用 DeepSeek",
   "mentions": [
    "2026-W49/weekly",
@@ -971,6 +981,7 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-07/github",
    "2026-12-05/github",
    "2026-12-04/github",
@@ -1027,7 +1038,7 @@
  "Louis-CFM/coucou": {
   "first_seen": "2026-10-22",
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.",
-  "stars": 7633,
+  "stars": 7644,
   "zh": "在 Mac 刘海和 iPhone 上监控 AI 编程智能体状态，并可远程批准操作",
   "mentions": [
    "2026-10-22/github"
@@ -1036,7 +1047,7 @@
  "onehumanbeing/esp32-iphone-agent": {
   "first_seen": "2026-10-22",
   "description": "Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-  "stars": 6035,
+  "stars": 6075,
   "zh": "用 ESP32 通过 AirPlay 看屏、USB 模拟键鼠，让视觉大模型操作真实 iPhone",
   "mentions": [
    "2026-12-02/papers",
@@ -1057,7 +1068,7 @@
  "jwuthri-cloud/Tracely-ai": {
   "first_seen": "2026-10-22",
   "description": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
-  "stars": 1209,
+  "stars": 843,
   "zh": "为 AI 智能体做基于链路追踪的 CI/CD，把线上失败固化为回归测试并拦截问题 PR",
   "mentions": [
    "2026-10-22/github"
@@ -1075,7 +1086,7 @@
  "nano-muse/nanoMuse": {
   "first_seen": "2026-10-22",
   "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; you",
-  "stars": 4281,
+  "stars": 4375,
   "zh": "跨手机、电脑和浏览器的个人智能体，可在后台执行任务并记住用户",
   "mentions": [
    "2026-10-23/github",
@@ -1085,7 +1096,7 @@
  "thu-nics/AKV": {
   "first_seen": "2026-10-22",
   "description": "Official implementation of paper \"Cache Engineering for Agents\"",
-  "stars": 190,
+  "stars": 191,
   "zh": "论文《Cache Engineering for Agents》的官方实现，研究智能体的缓存工程",
   "mentions": [
    "2026-W43/weekly",
@@ -1118,7 +1129,7 @@
  "colbymchenry/codegraph": {
   "first_seen": "2026-10-23",
   "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
-  "stars": 79938,
+  "stars": 80009,
   "zh": "把代码库预先索引成本地知识图谱并自动同步，供各类编程智能体检索以省 token",
   "mentions": [
    "2026-12-02/github",
@@ -1136,7 +1147,7 @@
  "thedotmack/claude-mem": {
   "first_seen": "2026-10-23",
   "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-  "stars": 122321,
+  "stars": 122474,
   "zh": "记录并压缩智能体的会话过程，在后续会话中自动注入相关上下文",
   "mentions": [
    "2026-W46/weekly",
@@ -1196,7 +1207,7 @@
  "cheaper-inference/OmniRoute": {
   "first_seen": "2026-10-23",
   "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-  "stars": 93170,
+  "stars": 93358,
   "zh": "统一接入数百家模型服务商的 AI 网关，支持额度感知的自动回退切换",
   "mentions": [
    "2026-W46/weekly",
@@ -1248,13 +1259,15 @@
  "affaan-m/ECC": {
   "first_seen": "2026-10-23",
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-  "stars": 320015,
+  "stars": 320709,
   "zh": "为 Claude Code、Codex 等智能体提供技能、记忆与安全的性能优化套件",
   "mentions": [
    "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-07/github",
@@ -1290,7 +1303,7 @@
  "tt-a1i/archify": {
   "first_seen": "2026-10-23",
   "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
-  "stars": 106714,
+  "stars": 107316,
   "zh": "把想法、方案或代码库生成可交互架构图的智能体技能",
   "mentions": [
    "2026-12-08/social",
@@ -1307,7 +1320,7 @@
  "obra/superpowers": {
   "first_seen": "2026-10-23",
   "description": "An agentic skills framework & software development methodology that works.",
-  "stars": 335343,
+  "stars": 335866,
   "zh": "为编程智能体提供技能库和子智能体驱动的软件开发方法论",
   "mentions": [
    "2026-W49/weekly",
@@ -1355,7 +1368,7 @@
  "Leonxlnx/taste-skill": {
   "first_seen": "2026-10-23",
   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-  "stars": 127510,
+  "stars": 127898,
   "zh": "让编程智能体借助参考图和浏览器检查做出有设计感的页面，避免千篇一律",
   "mentions": [
    "2026-W49/weekly",
@@ -1393,7 +1406,7 @@
  "addyosmani/agent-skills": {
   "first_seen": "2026-10-23",
   "description": "Production-grade engineering skills for AI coding agents.",
-  "stars": 123728,
+  "stars": 123938,
   "zh": "面向 AI 编程智能体的一套工程实践技能集合",
   "mentions": [
    "2026-W46/weekly",
@@ -1408,7 +1421,7 @@
  "virgiliojr94/book-to-skill": {
   "first_seen": "2026-10-23",
   "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
-  "stars": 40070,
+  "stars": 40144,
   "zh": "把技术书籍 PDF 转换成可供 Claude Code 查阅使用的技能",
   "mentions": [
    "2026-10-27/github",
@@ -1418,9 +1431,10 @@
  "tangency-labs/solidcraft": {
   "first_seen": "2026-10-23",
   "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-  "stars": 20709,
+  "stars": 20862,
   "zh": "用 Rust 编写的参数化 3D CAD 应用，可通过 MCP 自动化操作",
   "mentions": [
+   "2026-12-10/github",
    "2026-10-26/github",
    "2026-10-25/github",
    "2026-10-24/github",
@@ -1430,7 +1444,7 @@
  "Panniantong/Agent-Reach": {
   "first_seen": "2026-10-23",
   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-  "stars": 118992,
+  "stars": 119272,
   "zh": "用一个命令行工具让智能体读取和搜索推特、Reddit、B站、小红书等平台",
   "mentions": [
    "2026-W44/weekly",
@@ -1463,7 +1477,7 @@
  "Leonxlnx/earshot": {
   "first_seen": "2026-10-23",
   "description": "Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.",
-  "stars": 6781,
+  "stars": 6862,
   "zh": "让编程智能体能听音频、审查并生成声音的本地 CPU 工具",
   "mentions": [
    "2026-10-25/github",
@@ -1474,7 +1488,7 @@
  "earthtojake/text-to-cad": {
   "first_seen": "2026-10-23",
   "description": "Design physical products with AI",
-  "stars": 28370,
+  "stars": 28419,
   "zh": "让智能体通过文本描述生成 CAD 模型并导出 STEP、STL 文件",
   "mentions": [
    "2026-10-25/github",
@@ -1485,10 +1499,11 @@
  "VoltAgent/awesome-design-md": {
   "first_seen": "2026-10-23",
   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-  "stars": 138000,
+  "stars": 138571,
   "zh": "收集知名品牌设计系统的 DESIGN.md，供编程智能体生成风格一致的界面",
   "mentions": [
    "2026-W49/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/social",
    "2026-12-08/github",
@@ -1511,7 +1526,7 @@
  "Fission-AI/OpenSpec": {
   "first_seen": "2026-10-23",
   "description": "Spec-driven development (SDD) for AI coding assistants.",
-  "stars": 76767,
+  "stars": 76849,
   "zh": "面向 AI 编程助手的规范驱动开发工具，先写规范再生成代码",
   "mentions": [
    "2026-10-23/github"
@@ -1520,13 +1535,14 @@
  "deepseek-ai/deepseek-harness": {
   "first_seen": "2026-10-23",
   "description": "DeepSeek Harness: Everything is a Plugin.",
-  "stars": 292683,
+  "stars": 293030,
   "zh": "DeepSeek 推出的以插件为核心的智能体运行框架",
   "mentions": [
    "2026-W46/weekly",
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-06/github",
@@ -1593,7 +1609,7 @@
  "TauricResearch/TradingAgents": {
   "first_seen": "2026-10-23",
   "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-  "stars": 125892,
+  "stars": 126008,
   "zh": "由多个大模型智能体协作完成金融交易决策的框架",
   "mentions": [
    "2026-12-05/github",
@@ -1618,7 +1634,7 @@
  "paperclipai/paperclip": {
   "first_seen": "2026-10-23",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 120663,
+  "stars": 120878,
   "zh": "用于管理和编排多个工作智能体的应用，支持任务与流程自动化",
   "mentions": [
    "2026-12-07/github",
@@ -1642,7 +1658,7 @@
  "liguobao/ds-harness-remote": {
   "first_seen": "2026-10-23",
   "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
-  "stars": 4413,
+  "stars": 4433,
   "zh": "通过端到端加密的 P2P 网络，从电脑、安卓和网页远程操作 DeepSeek Harness",
   "mentions": [
    "2026-11-12/github",
@@ -1655,9 +1671,10 @@
  "NousResearch/hermes-agent": {
   "first_seen": "2026-10-23",
   "description": "The agent that grows with you",
-  "stars": 269585,
+  "stars": 270030,
   "zh": "Nous Research 推出的可随使用不断成长的 AI 智能体",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -1681,7 +1698,7 @@
  "earendil-works/pi": {
   "first_seen": "2026-10-23",
   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-  "stars": 126401,
+  "stars": 126573,
   "zh": "包含统一大模型接口、智能体循环、终端界面和编程智能体命令行的工具包",
   "mentions": [
    "2026-11-28/social",
@@ -1692,7 +1709,7 @@
  "anthropics/claude-code": {
   "first_seen": "2026-10-23",
   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-  "stars": 158631,
+  "stars": 158811,
   "zh": "运行在终端里的编程智能体，理解代码库并用自然语言完成编码和 Git 操作",
   "mentions": [
    "2026-W45/weekly",
@@ -1722,7 +1739,7 @@
  "xingjian-bai/opal": {
   "first_seen": "2026-10-23",
   "description": "OPAL: a reactive optimizer. A coding agent rewrites the optimizer while your model trains.",
-  "stars": 491,
+  "stars": 225,
   "zh": "训练模型时由编程智能体实时改写优化器的响应式优化器",
   "mentions": [
    "2026-W44/weekly",
@@ -1738,7 +1755,7 @@
  "aicodeking/pandacode": {
   "first_seen": "2026-10-23",
   "description": "PandaCode: a calm desktop workspace for coding agents",
-  "stars": 1628,
+  "stars": 1632,
   "zh": "面向编程智能体的桌面工作台（推断）",
   "mentions": [
    "2026-10-31/github",
@@ -1785,7 +1802,7 @@
  "Ebony-Vinyl/dsh-our-free-model": {
   "first_seen": "2026-10-23",
   "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-  "stars": 96410,
+  "stars": 96796,
   "zh": "dsh 插件，免登录免密钥直接调用 DeepSeek、Kimi 等免费模型",
   "mentions": [
    "2026-W49/weekly",
@@ -1852,7 +1869,7 @@
  "luongnv89/claude-howto": {
   "first_seen": "2026-10-23",
   "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
-  "stars": 47961,
+  "stars": 47976,
   "zh": "配有可复制模板、图文并茂的 Claude Code 从入门到进阶教程",
   "mentions": [
    "2026-10-25/social",
@@ -1863,7 +1880,7 @@
  "heygen-com/hyperframes": {
   "first_seen": "2026-10-23",
   "description": "Write HTML. Render video. Built for agents.",
-  "stars": 97850,
+  "stars": 98273,
   "zh": "用 HTML 编写画面并渲染成视频，专为智能体设计的视频框架",
   "mentions": [
    "2026-W49/weekly",
@@ -1895,7 +1912,7 @@
  "EpicGames/unreal-engine-skills-for-claude-code-plugin": {
   "first_seen": "2026-10-23",
   "description": "",
-  "stars": 2134,
+  "stars": 2139,
   "zh": "为 Claude Code 提供虚幻引擎开发技能的插件（推断）",
   "mentions": [
    "2026-W44/weekly",
@@ -1912,7 +1929,7 @@
  "google/mantis": {
   "first_seen": "2026-10-23",
   "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
-  "stars": 2962,
+  "stars": 2974,
   "zh": "模块化工具包，让 AI 编程智能体自动发现、复现并修补漏洞",
   "mentions": [
    "2026-W43/weekly",
@@ -1924,11 +1941,12 @@
  "NVIDIA/SkillSpector": {
   "first_seen": "2026-10-23",
   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-  "stars": 29270,
+  "stars": 29381,
   "zh": "安装前扫描智能体技能，检测提示注入、数据外泄等安全风险",
   "mentions": [
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -1982,7 +2000,7 @@
  "tashfeenahmed/freellmapi": {
   "first_seen": "2026-10-23",
   "description": "7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-  "stars": 63885,
+  "stars": 64211,
   "zh": "把数十家免费大模型接口聚合成统一 /v1 端点，支持自动路由与故障切换",
   "mentions": [
    "2026-W49/weekly",
@@ -1997,7 +2015,7 @@
  "CopilotKit/OpenIntelligentUI": {
   "first_seen": "2026-10-23",
   "description": "Open-Source Generative UI Framework",
-  "stars": 4369,
+  "stars": 4371,
   "zh": "让大模型动态生成界面的生成式 UI 开发框架",
   "mentions": [
    "2026-10-24/social",
@@ -2007,7 +2025,7 @@
  "anthropics/claude-plugins-community": {
   "first_seen": "2026-10-23",
   "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
-  "stars": 5000,
+  "stars": 5004,
   "zh": "收录社区插件、供 Claude Code 与 Cowork 使用的插件市场镜像",
   "mentions": [
    "2026-10-23/social"
@@ -2016,7 +2034,7 @@
  "mattpocock/skills": {
   "first_seen": "2026-10-23",
   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-  "stars": 343481,
+  "stars": 344236,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
    "2026-W49/weekly",
@@ -2026,6 +2044,8 @@
    "2026-W45/weekly",
    "2026-W44/weekly",
    "2026-W43/weekly",
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -2144,7 +2164,7 @@
  "SnailSploit/Claude-Red": {
   "first_seen": "2026-10-24",
   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-  "stars": 12035,
+  "stars": 12056,
   "zh": "为 Claude 提供 SQL 注入到漏洞利用等攻防方法论的技能库",
   "mentions": [
    "2026-10-25/github",
@@ -2155,7 +2175,7 @@
  "Nutlope/hallmark": {
   "first_seen": "2026-10-24",
   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-  "stars": 68862,
+  "stars": 69181,
   "zh": "帮 Claude Code 等工具避免千篇一律 AI 风格的设计技能",
   "mentions": [
    "2026-W49/weekly",
@@ -2216,7 +2236,7 @@
  "cathrynlavery/diagram-design": {
   "first_seen": "2026-10-24",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-  "stars": 81047,
+  "stars": 81269,
   "zh": "为编程智能体生成 45 种编辑风格图表，输出 HTML 与 SVG",
   "mentions": [
    "2026-W49/weekly",
@@ -2240,7 +2260,7 @@
  "ahujasid/mcp-for-blender": {
   "first_seen": "2026-10-24",
   "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-  "stars": 38047,
+  "stars": 38197,
   "zh": "让任意大模型通过 MCP 操控 Blender 进行 3D 建模的插件",
   "mentions": [
    "2026-10-24/github"
@@ -2249,7 +2269,7 @@
  "anthropics/sandbox-runtime": {
   "first_seen": "2026-10-24",
   "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-  "stars": 7463,
+  "stars": 7476,
   "zh": "无需容器，在系统层限制任意进程文件与网络访问的轻量沙箱",
   "mentions": [
    "2026-W43/weekly",
@@ -2262,7 +2282,7 @@
  "makecindy/cindy": {
   "first_seen": "2026-10-24",
   "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-  "stars": 11137,
+  "stars": 11161,
   "zh": "开箱即用的开源 AI 智能体，替你自动完成各类任务",
   "mentions": [
    "2026-10-29/github",
@@ -2280,7 +2300,7 @@
  "usestrix/strix": {
   "first_seen": "2026-10-24",
   "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-  "stars": 79741,
+  "stars": 79881,
   "zh": "用 AI 智能体自动对应用做渗透测试，发现并修复漏洞",
   "mentions": [
    "2026-11-04/github",
@@ -2297,7 +2317,7 @@
  "lemomo-ai/lemo-opuscar": {
   "first_seen": "2026-10-24",
   "description": "A toolbox of film styles made in code for Claude Code: 66 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：66 种现成风格，也能做出你自己的",
-  "stars": 27432,
+  "stars": 27783,
   "zh": "让 Claude Code 用代码做短片的 59 种电影风格工具箱",
   "mentions": [
    "2026-W49/weekly",
@@ -2325,7 +2345,7 @@
  "openfilm/openfilm": {
   "first_seen": "2026-10-24",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.",
-  "stars": 10615,
+  "stars": 10671,
   "zh": "把编程智能体变成视频智能体，并带可修改成品的编辑器",
   "mentions": [
    "2026-10-26/github",
@@ -2388,7 +2408,7 @@
  "zgcagi/Harness-RSI": {
   "first_seen": "2026-10-24",
   "description": "Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project website.",
-  "stars": 470,
+  "stars": 473,
   "zh": "整理智能体框架自我进化的论文清单与双语阅读网站",
   "mentions": [
    "2026-W43/weekly",
@@ -2402,7 +2422,7 @@
  "Tongyi-MAI/OpenGCUA": {
   "first_seen": "2026-10-24",
   "description": "An open-source stack for generalist computer-use agents, combining code execution, GUI interaction, and cross-device control.",
-  "stars": 643,
+  "stars": 648,
   "zh": "整合代码执行、界面操作与跨设备控制的通用电脑操作智能体",
   "mentions": [
    "2026-W43/weekly",
@@ -2415,7 +2435,7 @@
  "HexaFuture/HexaShell": {
   "first_seen": "2026-10-24",
   "description": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World",
-  "stars": 457,
+  "stars": 466,
   "zh": "让编程智能体根据 RGB 图像操控机器人并自写工具的轻量框架",
   "mentions": [
    "2026-10-24/papers"
@@ -2424,7 +2444,7 @@
  "BBBBchan/DeltaStreamer": {
   "first_seen": "2026-10-24",
   "description": "DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding",
-  "stars": 97,
+  "stars": 98,
   "zh": "让智能体像人一样理解流式视频的研究项目",
   "mentions": [
    "2026-10-30/papers",
@@ -2450,7 +2470,7 @@
  "slavakurilyak/awesome-ai-agents": {
   "first_seen": "2026-10-24",
   "description": "Awesome list of 300+ agentic AI resources",
-  "stars": 3090,
+  "stars": 3092,
   "zh": "收集 300 多个智能体 AI 相关资源的精选清单",
   "mentions": [
    "2026-10-24/social"
@@ -2459,7 +2479,7 @@
  "ranxianglei/billion-context": {
   "first_seen": "2026-10-25",
   "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
-  "stars": 9234,
+  "stars": 9272,
   "zh": "压缩上下文的 dsh 插件，支持超长会话并节省约五倍 token",
   "mentions": [
    "2026-W46/weekly",
@@ -2473,7 +2493,7 @@
  "multica-ai/andrej-karpathy-skills": {
   "first_seen": "2026-10-25",
   "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-  "stars": 239646,
+  "stars": 239880,
   "zh": "依据 Karpathy 对大模型编码缺陷的观察改进 Claude Code 的 CLAUDE.md",
   "mentions": [
    "2026-10-25/github"
@@ -2482,7 +2502,7 @@
  "aws/agent-toolkit-for-aws": {
   "first_seen": "2026-10-25",
   "description": "Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS",
-  "stars": 3799,
+  "stars": 3803,
   "zh": "AWS 官方支持的 MCP 服务器与技能，帮智能体在 AWS 上构建",
   "mentions": [
    "2026-10-25/github"
@@ -2501,7 +2521,7 @@
  "google-gemini/gemini-cli": {
   "first_seen": "2026-10-25",
   "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-  "stars": 109821,
+  "stars": 109870,
   "zh": "把 Gemini 模型接入终端的命令行 AI 智能体",
   "mentions": [
    "2026-10-25/github"
@@ -2510,7 +2530,7 @@
  "Gaurav-Gosain/tuios": {
   "first_seen": "2026-10-25",
   "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
-  "stars": 6942,
+  "stars": 6953,
   "zh": "能感知各编程智能体状态的终端窗口管理器，支持分屏与持久会话",
   "mentions": [
    "2026-10-25/github"
@@ -2528,7 +2548,7 @@
  "oil-oil/oil-ui": {
   "first_seen": "2026-10-25",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
-  "stars": 4502,
+  "stars": 4530,
   "zh": "供 AI 智能体使用的 UI 设计技能，可对比方案并按截图迭代",
   "mentions": [
    "2026-10-25/github"
@@ -2558,7 +2578,7 @@
  "microsoft/skill-recorder": {
   "first_seen": "2026-10-25",
   "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
-  "stars": 5998,
+  "stars": 6010,
   "zh": "录制屏幕操作并还原为意图与步骤，生成可复用的 Agent 技能或自动化流程",
   "mentions": [
    "2026-W43/weekly",
@@ -2570,7 +2590,7 @@
  "rlaope/oh-my-hermes": {
   "first_seen": "2026-10-25",
   "description": "⚚ The coding agent with Hermes Agent, Just type 'dag-ulw'",
-  "stars": 6556,
+  "stars": 6578,
   "zh": "为 Hermes Agent 提供编码能力与技能包，支持图工程式工作流",
   "mentions": [
    "2026-10-30/social",
@@ -2582,7 +2602,7 @@
  "alexgaoth/awesome-reverse-engineered": {
   "first_seen": "2026-10-25",
   "description": "Don't reverse engineer it twice. 16,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
-  "stars": 1815,
+  "stars": 1829,
   "zh": "收录逆向工程闭源应用、接口、设备与协议所得开源工具的可搜索清单，附 MCP 服务器",
   "mentions": [
    "2026-10-29/github",
@@ -2613,7 +2633,7 @@
    "2026-10-26/social"
   ],
   "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-  "stars": 17435,
+  "stars": 17506,
   "zh": "收集用 Claude Opus 5.5 生成的爆款视频及其提示词，并附在线复刻对照"
  },
  "Vincentwei1021/mg-styles-15": {
@@ -2622,7 +2642,7 @@
    "2026-W43/weekly"
   ],
   "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
-  "stars": 4719,
+  "stars": 4756,
   "zh": "收录15种由 Claude Opus 5.5 单条提示生成的动态设计风格短片，附提示词与源码"
  },
  "JohnHeibel/PDoomVideo": {
@@ -2632,7 +2652,7 @@
    "2026-10-27/social"
   ],
   "description": "Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)",
-  "stars": 3072,
+  "stars": 3074,
   "zh": "用 Claude Opus 5.5 编写代码生成的《I'm Upping My P(doom)》音乐视频源码"
  },
  "AgriciDaniel/claude-seo": {
@@ -2643,7 +2663,7 @@
    "2026-10-26/github"
   ],
   "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions",
-  "stars": 35250,
+  "stars": 35348,
   "zh": "面向 Claude Code 的 SEO 技能集，覆盖技术 SEO、结构化数据、外链与报告生成"
  },
  "google/elephant-goldfish-model": {
@@ -2684,7 +2704,7 @@
    "2026-10-26/github"
   ],
   "description": "Open-source plugin for designing and reviewing software with agents",
-  "stars": 26356,
+  "stars": 26542,
   "zh": "Google 出品的规范驱动开发方法与技能集，让大模型按规格说明写代码"
  },
  "t3dotgg/tstack": {
@@ -2697,7 +2717,7 @@
    "2026-10-26/github"
   ],
   "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-  "stars": 4604,
+  "stars": 4619,
   "zh": "作者日常使用的一套智能体技能，适用于 Claude Code 和 Codex"
  },
  "AstrBotDevs/AstrBot": {
@@ -2706,12 +2726,13 @@
    "2026-10-26/github"
   ],
   "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
-  "stars": 48204,
+  "stars": 48242,
   "zh": "接入多种即时通讯平台、大模型与插件的 AI 智能体助手及开发框架"
  },
  "herdrdev/herdr": {
   "first_seen": "2026-10-26",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -2748,7 +2769,7 @@
    "2026-10-26/github"
   ],
   "description": "the runtime your coding agents live on",
-  "stars": 54966,
+  "stars": 55101,
   "zh": "为多个编程智能体提供统一运行环境并负责编排调度的命令行工具"
  },
  "Kai-Jungsthoefel/SOMA": {
@@ -2757,7 +2778,7 @@
    "2026-10-26/github"
   ],
   "description": "Desktop app for designing parametric 3D models in CadQuery together with the coding agent of your choice",
-  "stars": 614,
+  "stars": 617,
   "zh": "桌面应用，与编程智能体协作用 CadQuery 设计参数化 3D 模型"
  },
  "mailschema/mailschema": {
@@ -2767,7 +2788,7 @@
    "2026-10-26/github"
   ],
   "description": "Working-draft Mail Action Protocol for agent actions through email, with type contracts, a registry, and a validation CLI.",
-  "stars": 154,
+  "stars": 222,
   "zh": "定义通过电子邮件触发智能体动作的协议，含类型约定、注册表和校验命令行"
  },
  "y5ez3g/facadecode": {
@@ -2777,7 +2798,7 @@
    "2026-10-26/github"
   ],
   "description": "The multi-agent orchestrator for VS Code. Run Claude Code, Codex, and other agent CLIs that start, message, and operate each other across windows and machines.",
-  "stars": 692,
+  "stars": 701,
   "zh": "基于 VS Code 的 IDE，让多个编程智能体并行处理多个项目与功能"
  },
  "ZipengWu365/TOMC": {
@@ -2786,7 +2807,7 @@
    "2026-10-26/github"
   ],
   "description": "TOMC Memory: CPU context compression and task memory for Codex, Claude Code, Cursor, TRAE, WorkBuddy and other MCP clients.",
-  "stars": 264,
+  "stars": 265,
   "zh": "为各类 MCP 客户端提供上下文压缩与任务记忆，降低 token 消耗"
  },
  "nuglifeleoji/Sentry": {
@@ -2811,7 +2832,7 @@
    "2026-10-26/github"
   ],
   "description": "Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ official, inference and relay providers on grandet.ai.",
-  "stars": 1799,
+  "stars": 1807,
   "zh": "汇总各家 API 报价，帮智能体找到最便宜的模型接口并接入"
  },
  "ZiChuanLan/agent-purge": {
@@ -2823,7 +2844,7 @@
    "2026-10-26/github"
   ],
   "description": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
-  "stars": 2542,
+  "stars": 2561,
   "zh": "带本地网页控制台，为多种编程智能体统一替换或注入系统提示词"
  },
  "hevnsnt/CVEngine": {
@@ -2832,7 +2853,7 @@
    "2026-10-26/github"
   ],
   "description": "AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and developer-agent MCP integration.",
-  "stars": 845,
+  "stars": 846,
   "zh": "AI 驱动的外部攻击面评估工具，持续发现资产并验证漏洞，支持 MCP 接入"
  },
  "morganlinton/BeautifulRust": {
@@ -2841,7 +2862,7 @@
    "2026-10-26/github"
   ],
   "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-  "stars": 2244,
+  "stars": 2257,
   "zh": "教编程智能体编写、审查和移植地道 Rust 代码的技能集，附 clippy 配置"
  },
  "JetBrains/thinkrail": {
@@ -2857,7 +2878,7 @@
    "2026-10-26/github"
   ],
   "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
-  "stars": 8587,
+  "stars": 8588,
   "zh": "轻量级 IDE，用 pi 智能体做氛围编程，并可按使用习惯自我定制"
  },
  "dagoSte/squadra": {
@@ -2872,7 +2893,7 @@
    "2026-10-26/github"
   ],
   "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plu",
-  "stars": 1266,
+  "stars": 1267,
   "zh": "协调多个 Claude、Codex、Cursor 窗口，共享任务、交叉评审并用本地面板追踪进度"
  },
  "SJTU-DAI-Sys/DLite": {
@@ -2903,7 +2924,7 @@
    "2026-10-26/papers"
   ],
   "description": "",
-  "stars": 192,
+  "stars": 195,
   "zh": "面向智能体运行框架（harness）的工具或研究项目（推断）"
  },
  "HKUST-KnowComp/CoworkEnv": {
@@ -2921,7 +2942,7 @@
    "2026-10-26/papers"
   ],
   "description": "Post-training robot planners with SFT and multi-turn RL across agentic robotics harnesses",
-  "stars": 84,
+  "stars": 86,
   "zh": "用监督微调和多轮强化学习对机器人规划模型做后训练"
  },
  "NineAbyss/OR-License": {
@@ -2931,7 +2952,7 @@
    "2026-10-26/papers"
   ],
   "description": "Can LLM agents do the work of an operations research practitioner, without an expert reformulating the problem first?",
-  "stars": 195,
+  "stars": 201,
   "zh": "评测大模型智能体能否不经专家转述，独立完成运筹学建模工作"
  },
  "jiamingzhang94/lgwm": {
@@ -2974,7 +2995,7 @@
    "2026-10-26/social"
   ],
   "description": "",
-  "stars": 17452,
+  "stars": 17494,
   "zh": "面向 AI 智能体的设计类技能集合（推断）"
  },
  "threerocks/sweety-handdraw-video": {
@@ -2983,7 +3004,7 @@
    "2026-10-26/social"
   ],
   "description": "从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音、五项内置制作依赖。",
-  "stars": 1369,
+  "stars": 1371,
   "zh": "根据主题或文章生成手绘讲解视频，含描线、逐字书写和配音"
  },
  "JohnHeibel/ClaudeAnimationBase": {
@@ -2992,13 +3013,14 @@
    "2026-10-26/social"
   ],
   "description": "A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model",
-  "stars": 3563,
+  "stars": 3578,
   "zh": "用 Claude 制作手绘卡通动画的入门套件，基于 p5.js 并含角色与情绪表演"
  },
  "nightly-labs/openbot": {
   "first_seen": "2026-10-27",
   "mentions": [
    "2026-W48/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -3025,7 +3047,7 @@
    "2026-10-27/github"
   ],
   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-  "stars": 15624,
+  "stars": 15976,
   "zh": "本地优先的桌面工作台，让 Codex、Claude、Grok 等 AI 队友各有工作区并协作"
  },
  "alchaincyf/huashu-design": {
@@ -3035,7 +3057,7 @@
    "2026-10-27/github"
   ],
   "description": "Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-  "stars": 31993,
+  "stars": 32060,
   "zh": "在 Agent 中一句话生成网页、App 原型、可编辑 PPTX、动画和信息图的设计技能"
  },
  "HelixDB/helix-foundry": {
@@ -3045,7 +3067,7 @@
    "2026-10-27/github"
   ],
   "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-  "stars": 2365,
+  "stars": 2388,
   "zh": "接入企业数据，由 Agent 起草本体并载入 HelixDB 生成可探索问答的知识图谱"
  },
  "gitroomhq/postiz-app": {
@@ -3055,7 +3077,7 @@
    "2026-10-27/github"
   ],
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
-  "stars": 43412,
+  "stars": 43489,
   "zh": "支持 AI 智能体自动排期并发布内容的社交媒体管理工具"
  },
  "Tencent/WeKnora": {
@@ -3069,7 +3091,7 @@
    "2026-10-27/github"
   ],
   "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-  "stars": 39198,
+  "stars": 39272,
   "zh": "把原始文档变成可检索问答的 RAG、推理 Agent 和自维护 Wiki 的知识平台"
  },
  "Fei2411/DS-Bot": {
@@ -3105,7 +3127,7 @@
    "2026-10-27/github"
   ],
   "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
-  "stars": 4095,
+  "stars": 4119,
   "zh": "汇总网站、游戏、App、固件和协议等逆向工程工具、案例与论文的资源清单"
  },
  "TonF1917/claude-desktop-multiple-windows-different-api": {
@@ -3114,7 +3136,7 @@
    "2026-10-27/github"
   ],
   "description": "Multiple windows for Claude Desktop with different APIs at the same time: keep your official Claude subscription in one window and run other windows on custom / third-party APIs (cc-switch). Windows. 多开 Claude Desktop,多个窗口同时使用不同 API(官方订阅 + 第三方 API 同时工作)。",
-  "stars": 988,
+  "stars": 716,
   "zh": "让 Windows 版 Claude Desktop 多开窗口，各窗口同时使用官方订阅或第三方 API"
  },
  "SoMarkAI/OXR": {
@@ -3123,7 +3145,7 @@
    "2026-10-27/github"
   ],
   "description": "An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.",
-  "stars": 4533,
+  "stars": 4578,
   "zh": "高精度、高速度的文档解析模型，用视觉语言模型把文档转成文本（OCR）"
  },
  "reacher-z/Awesome-CUA": {
@@ -3142,7 +3164,7 @@
    "2026-10-27/github"
   ],
   "description": "Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable JSONL/SQLite data.",
-  "stars": 1565,
+  "stars": 1574,
   "zh": "整理电脑操控类 Agent 的论文、GUI 模型、数据集、基准和工具的可复用目录"
  },
  "AIshihzong/awesome-reverse-engineer-anything": {
@@ -3156,7 +3178,7 @@
    "2026-10-27/github"
   ],
   "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
-  "stars": 1202,
+  "stars": 1218,
   "zh": "收录 AI Agent 拆解并重建软件的逆向工程案例与工具的资源清单"
  },
  "EricJujianZou/rederive": {
@@ -3174,7 +3196,7 @@
    "2026-10-27/github"
   ],
   "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
-  "stars": 2402,
+  "stars": 2469,
   "zh": "通过自己重新推导设计决策来学习代码库的 Claude Code 技能"
  },
  "blakeandersonw/ai-app-playbook": {
@@ -3183,7 +3205,7 @@
    "2026-10-27/github"
   ],
   "description": "How to build useful, profitable apps in 2026. Clone it and point your coding agent at AGENTS.md.",
-  "stars": 669,
+  "stars": 670,
   "zh": "教你构建有盈利能力的应用的指南，可让编程 Agent 读取 AGENTS.md 执行"
  },
  "andyhuo520/digital-human-koubo": {
@@ -3192,7 +3214,7 @@
    "2026-10-27/github"
   ],
   "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
-  "stars": 2329,
+  "stars": 2337,
   "zh": "用一张照片生成数字人口播视频，并提供剪辑风格与包装组件的 Agent 技能"
  },
  "DenisSergeevitch/ex-ussr-kinship-research": {
@@ -3202,7 +3224,7 @@
    "2026-10-27/github"
   ],
   "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-  "stars": 3045,
+  "stars": 3051,
   "zh": "基于证据查询前苏联地区教会、民事、军事和镇压档案的家谱研究 Agent 技能"
  },
  "morluto/awesome-reverse-engineering": {
@@ -3213,7 +3235,7 @@
    "2026-10-27/github"
   ],
   "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
-  "stars": 2501,
+  "stars": 2512,
   "zh": "精选二进制、应用、固件、格式和协议的逆向工程工具与学习资源清单"
  },
  "rehan-remade/universal-modder": {
@@ -3223,7 +3245,7 @@
    "2026-10-27/github"
   ],
   "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-  "stars": 10119,
+  "stars": 10140,
   "zh": "让 Claude Code 对任意 PC 游戏做逆向、生成素材并制作 Mod 的技能与工具集"
  },
  "Gathin23/cleanyourtv": {
@@ -3246,7 +3268,7 @@
    "2026-10-27/github"
   ],
   "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-  "stars": 64052,
+  "stars": 64187,
   "zh": "通过 Wi-Fi 清除安卓电视或谷歌电视预装软件，并换成类 Apple TV 风格主屏"
  },
  "simbasjungles/free-my-tv": {
@@ -3256,7 +3278,7 @@
    "2026-10-27/github"
   ],
   "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
-  "stars": 7081,
+  "stars": 7098,
   "zh": "为 Google TV、LG webOS 和三星 Tizen 提供快速无广告的主屏幕启动器"
  },
  "Ansub/tv-detox": {
@@ -3266,7 +3288,7 @@
    "2026-10-27/github"
   ],
   "description": "Make an old Android TV fast again with Claude Code or Codex: a tiny ad-free home screen plus the prompt to clean it up",
-  "stars": 2481,
+  "stars": 2484,
   "zh": "借助 Claude Code 或 Codex 清理老旧安卓电视，并提供无广告精简主屏"
  },
  "SouravBeraAkaSpeed/xiryn": {
@@ -3278,7 +3300,7 @@
    "2026-10-27/social"
   ],
   "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
-  "stars": 448,
+  "stars": 449,
   "zh": "在本机运行的个人 Agent，每个 Agent 有独立 Docker Linux 桌面并可经 Telegram 控制"
  },
  "HKUDS/DeepTutor": {
@@ -3292,7 +3314,7 @@
    "2026-10-28/github"
   ],
   "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-  "stars": 66608,
+  "stars": 66767,
   "zh": "基于多智能体与RAG的个性化AI导师，提供交互式学习与深度研究"
  },
  "pbakaus/impeccable": {
@@ -3359,7 +3381,7 @@
    "2026-10-28/github"
   ],
   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-  "stars": 124452,
+  "stars": 124899,
   "zh": "为编码Agent提供设计术语与审查技能，用于打磨界面并拦截粗糙的AI生成设计"
  },
  "NVIDIA/auto-ontology": {
@@ -3400,7 +3422,7 @@
    "2026-10-28/github"
   ],
   "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-  "stars": 19735,
+  "stars": 19851,
   "zh": "在数据上构建语义图推理层的Python框架，支持确定性查询生成与上下文检索"
  },
  "Orkas-AI/Orkas": {
@@ -3419,7 +3441,7 @@
    "2026-10-28/github"
   ],
   "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-",
-  "stars": 7713,
+  "stars": 7719,
   "zh": "本地优先的桌面AI团队，由指挥官拆解目标并协调多个专家Agent与编码工具"
  },
  "Donchitos/Claude-Code-Game-Studios": {
@@ -3438,7 +3460,7 @@
    "2026-10-28/github"
   ],
   "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-  "stars": 42724,
+  "stars": 42833,
   "zh": "把Claude Code变成游戏工作室，用49个分工Agent和工作流技能协作开发游戏"
  },
  "can1357/oh-my-pi": {
@@ -3468,12 +3490,13 @@
    "2026-10-28/github"
   ],
   "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-  "stars": 40821,
+  "stars": 40911,
   "zh": "与IDE深度集成的命令行编码Agent，支持多种大模型与MCP"
  },
  "getpaseo/paseo": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -3516,12 +3539,13 @@
    "2026-10-28/github"
   ],
   "description": "Orchestrate multiple coding agents from desktop and mobile",
-  "stars": 27630,
+  "stars": 27740,
   "zh": "在桌面和手机上统一调度管理多个编码Agent的编排工具"
  },
  "apify/apify-mcp-server": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -3566,7 +3590,7 @@
    "2026-10-28/github"
   ],
   "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
-  "stars": 20037,
+  "stars": 20206,
   "zh": "让AI Agent通过现成爬虫工具抓取社交媒体、搜索引擎、地图和电商网站数据的MCP服务"
  },
  "TencentCloud/Octop": {
@@ -3575,7 +3599,7 @@
    "2026-10-28/github"
   ],
   "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
-  "stars": 13191,
+  "stars": 13242,
   "zh": "可自托管的多用户多Agent AI助手，具备长期记忆能力"
  },
  "huaxialucaicaizi/ai-startup-skills": {
@@ -3585,7 +3609,7 @@
    "2026-10-28/github"
   ],
   "description": "创业公司做 AI 产品的 7 步 Agent Skill 合集：验证 → BP → 政策 → 路演 → 获客 → 定价 → 注册。",
-  "stars": 921,
+  "stars": 922,
   "zh": "面向创业者的七步Agent技能合集，涵盖验证、商业计划、路演、获客与定价注册"
  },
  "daveebbelaar/bama": {
@@ -3595,7 +3619,7 @@
    "2026-10-28/github"
   ],
   "description": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-  "stars": 2238,
+  "stars": 2249,
   "zh": "让Agent调研、克隆、设计、构建并测试Swift原生macOS应用的技能集"
  },
  "patch-gg/anymove": {
@@ -3604,7 +3628,7 @@
    "2026-10-28/github"
   ],
   "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
-  "stars": 719,
+  "stars": 723,
   "zh": "从一段AI生成视频中为任意生物提取动作捕捉，并输出带骨骼的GLB模型"
  },
  "Litmeb/RAW-RAG": {
@@ -3712,7 +3736,7 @@
    "2026-10-29/github"
   ],
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-  "stars": 8567,
+  "stars": 8637,
   "zh": "保护二进制、Electron、JS、Python 和 WASM 代码，抵御 AI 逆向分析 Agent 的对抗防御工具"
  },
  "volcengine/OpenViking": {
@@ -3721,7 +3745,7 @@
    "2026-10-29/github"
   ],
   "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-  "stars": 43430,
+  "stars": 43486,
   "zh": "统一管理 AI Agent 的记忆、知识检索与技能，并能自我演进的上下文数据库"
  },
  "microsoft/TokenEconomizer": {
@@ -3749,7 +3773,7 @@
    "2026-10-29/github"
   ],
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-  "stars": 8504,
+  "stars": 8608,
   "zh": "基于经验对编程 Agent 的 Token 开销做黑盒成本控制的工具（推断）"
  },
  "MiniMax-AI/mcode-stack": {
@@ -3758,7 +3782,7 @@
    "2026-10-29/github"
   ],
   "description": "The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use.",
-  "stars": 770,
+  "stars": 777,
   "zh": "MiniMax Code 团队自用的 AI 编程工作流与技能集合，可直接安装使用"
  },
  "milind-soni/OpenMausBot": {
@@ -3807,7 +3831,7 @@
    "2026-10-29/github"
   ],
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-  "stars": 31560,
+  "stars": 31718,
   "zh": "自托管的 Grok Bot 替代品，附带可供机器人操作的虚拟机"
  },
  "amosblomqvist/learnharness": {
@@ -3831,7 +3855,7 @@
    "2026-10-29/github"
   ],
   "description": "Agent harness for learning difficult things.",
-  "stars": 17046,
+  "stars": 17312,
   "zh": "专为学习困难知识而设计的 Agent 运行框架（推断）"
  },
  "every-app/open-seo": {
@@ -3850,7 +3874,7 @@
    "2026-10-29/github"
   ],
   "description": "Open source alternative to Semrush and Ahrefs",
-  "stars": 30184,
+  "stars": 30262,
   "zh": "提供关键词研究、外链分析和站点审计的 SEO 工具，可替代 Semrush 与 Ahrefs"
  },
  "dataelement/dsh-desktop": {
@@ -3871,7 +3895,7 @@
    "2026-10-29/github"
   ],
   "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
-  "stars": 20090,
+  "stars": 20317,
   "zh": "DeepSeek Harness 的桌面客户端，用来运行 Agent 与插件应用"
  },
  "zhuyansen/awesome-claude-video-skills": {
@@ -3880,7 +3904,7 @@
    "2026-10-29/github"
   ],
   "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
-  "stars": 3637,
+  "stars": 3693,
   "zh": "按类型整理并做安全评级的视频制作 Agent 技能与工具合集，适用于 Claude Code 等"
  },
  "UnderleveledBuilder/awesome-short-drama-skills": {
@@ -3890,7 +3914,7 @@
    "2026-10-29/github"
   ],
   "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts",
-  "stars": 3259,
+  "stars": 3283,
   "zh": "精选 AI 短剧与漫剧 Agent 技能，涵盖剧本、分镜和视频提示词"
  },
  "nateherkai/roast-room": {
@@ -3900,7 +3924,7 @@
    "2026-10-29/github"
   ],
   "description": "Seven AI advisors (Bezos, Paul Graham, Hormozi, Gary Vee, Dan Martell, Gino Wickman, Buffett) debate your business decision in Claude Code, live around a table.",
-  "stars": 2432,
+  "stars": 2442,
   "zh": "让七位商业大咖 AI 顾问在 Claude Code 中围桌辩论你的商业决策"
  },
  "Jakeschincariol/arena-skill": {
@@ -3909,7 +3933,7 @@
    "2026-10-29/github"
   ],
   "description": "When Claude keeps giving you bad answers, make 100 versions of it fight to the death. Same task, 100 different strategies, a bracket, one answer left. Free Claude Code skill.",
-  "stars": 1722,
+  "stars": 1729,
   "zh": "让 100 种策略版本对同一任务淘汰赛、选出最佳答案的 Claude Code 技能"
  },
  "langchain-ai/design-agent": {
@@ -3918,7 +3942,7 @@
    "2026-10-29/github"
   ],
   "description": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.",
-  "stars": 810,
+  "stars": 812,
   "zh": "基于 Deep Agents，通过对话生成品牌风格的图片、演示稿、图表和动效的设计 Agent"
  },
  "Nasiko-Labs/nasiko": {
@@ -3929,7 +3953,7 @@
    "2026-10-29/github"
   ],
   "description": "The Open Runtime for AI Agents",
-  "stars": 11891,
+  "stars": 11888,
   "zh": "为 AI Agent 提供运行环境，含 MCP 网关与安全管控的开放运行时"
  },
  "rocketride-org/rocketride-server": {
@@ -3938,7 +3962,7 @@
    "2026-10-29/github"
   ],
   "description": "High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, all from your IDE. Includes VS Code extension, TypeScript/Python SDKs, and Docker deployment.",
-  "stars": 19900,
+  "stars": 19894,
   "zh": "C++ 内核的 AI 流水线引擎，可在 IDE 中构建、调试并扩展 LLM 工作流"
  },
  "hexuan21/MemoryTax": {
@@ -3965,7 +3989,7 @@
    "2026-10-29/papers"
   ],
   "description": "Official implementation of The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents.",
-  "stars": 140,
+  "stars": 141,
   "zh": "简介仅写“即将推出”，具体功能不明的项目（推断）"
  },
  "InternLM/Intern-Decision": {
@@ -3975,7 +3999,7 @@
    "2026-10-29/papers"
   ],
   "description": "Fast multi-modal decision model",
-  "stars": 829,
+  "stars": 831,
   "zh": "面向快速决策的多模态决策模型"
  },
  "preventor-sec/security-audit-skill": {
@@ -3993,7 +4017,7 @@
    "2026-10-30/github"
   ],
   "description": "The best-benchmarked open-source AI memory system. And it's free.",
-  "stars": 60888,
+  "stars": 60899,
   "zh": "基于 ChromaDB 的 AI 长期记忆系统，通过 MCP 为大模型存取记忆"
  },
  "trycua/cua": {
@@ -4010,7 +4034,7 @@
    "2026-10-30/github"
   ],
   "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-  "stars": 35233,
+  "stars": 35374,
   "zh": "提供跨系统沙箱与驱动，用于训练和评测能操作电脑的 AI 智能体"
  },
  "yzlin286-wq/Deepscient": {
@@ -4033,7 +4057,7 @@
    "2026-10-30/github"
   ],
   "description": "A control plane so parallel coding agents stop fighting over the same simulator.",
-  "stars": 759,
+  "stars": 763,
   "zh": "为并行运行的编程智能体分配模拟器使用权，避免争抢同一台设备"
  },
  "wangzan101/Mika": {
@@ -4056,7 +4080,7 @@
    "2026-10-30/github"
   ],
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-  "stars": 11140,
+  "stars": 11216,
   "zh": "安卓端本地 AI 助理，可自动操作手机 App 和网页完成任务"
  },
  "guilyx/grip": {
@@ -4074,7 +4098,7 @@
    "2026-10-30/github"
   ],
   "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-  "stars": 11896,
+  "stars": 11953,
   "zh": "一组 Claude 技能，可逆向、复刻任意应用并测试修复其缺陷"
  },
  "cranebeaker/coop-anything": {
@@ -4083,7 +4107,7 @@
    "2026-10-30/github"
   ],
   "description": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.",
-  "stars": 2299,
+  "stars": 2307,
   "zh": "让 AI 智能体改造单人游戏，使其支持联机或分屏多人合玩的 MCP 服务"
  },
  "farion1231/cc-switch": {
@@ -4093,7 +4117,7 @@
    "2026-10-30/github"
   ],
   "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-  "stars": 160154,
+  "stars": 160345,
   "zh": "统一管理 Claude Code、Codex 等 AI 编程工具的跨平台桌面应用"
  },
  "zjunlp/delta-tau-bench": {
@@ -4133,7 +4157,7 @@
    "2026-10-30/papers"
   ],
   "description": "TavernGym and TavernBench: a faithful, full-content Hearthstone Battlegrounds simulator with an RL interface, and a 960-task decision benchmark. Code and data for \"Build, Don't Play\".",
-  "stars": 369,
+  "stars": 370,
   "zh": "还原炉石酒馆战棋的模拟器与强化学习接口，附带决策评测基准"
  },
  "Zhanli-Li/Data-World": {
@@ -4190,7 +4214,7 @@
    "2026-10-30/social"
   ],
   "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-  "stars": 10506,
+  "stars": 10509,
   "zh": "从真实会话中提炼、更新并清理技能的 Claude Code 自学习技能层"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -4203,7 +4227,7 @@
    "2026-10-30/social"
   ],
   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-  "stars": 161594,
+  "stars": 162096,
   "zh": "为 AI 提供设计规范，辅助生成多平台专业 UI/UX 界面的技能"
  },
  "Gen-Verse/RSI-Anything": {
@@ -4212,7 +4236,7 @@
    "2026-10-30/social"
   ],
   "description": "RSI-Anything: Unlocking Recursive Self-Improvement with World Models",
-  "stars": 1238,
+  "stars": 1240,
   "zh": "借助世界模型实现智能体递归式自我改进的研究项目（推断）"
  },
  "google-research/harness2": {
@@ -4221,7 +4245,7 @@
    "2026-10-30/social"
   ],
   "description": "",
-  "stars": 27611,
+  "stars": 27874,
   "zh": "谷歌研究院的智能体框架项目，具体功能不详（推断）"
  },
  "wheresryan22/anatomy": {
@@ -4230,7 +4254,7 @@
    "2026-10-30/social"
   ],
   "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-  "stars": 30965,
+  "stars": 31079,
   "zh": "生成真实机器与复杂系统的交互式等距 SVG 插图的智能体技能"
  },
  "vercel-labs/agent-desktop": {
@@ -4269,7 +4293,7 @@
    "2026-10-31/github"
   ],
   "description": "Computer use CLI for AI agents",
-  "stars": 28633,
+  "stars": 28731,
   "zh": "基于系统无障碍树读取并操作桌面应用界面的 Agent 电脑操控工具"
  },
  "Egonex-AI/Understand-Anything": {
@@ -4287,7 +4311,7 @@
    "2026-10-31/github"
   ],
   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-  "stars": 95980,
+  "stars": 96081,
   "zh": "把任意代码转成可探索、可搜索、可问答的交互式知识图谱"
  },
  "anthropics/skills": {
@@ -4327,7 +4351,7 @@
    "2026-10-31/github"
   ],
   "description": "Public repository for Agent Skills",
-  "stars": 206245,
+  "stars": 206644,
   "zh": "存放 Agent Skills 官方示例与技能包的公共仓库"
  },
  "metadist/synaplan-desktop": {
@@ -4348,7 +4372,7 @@
    "2026-10-31/github"
   ],
   "description": "Pass the baton from Claude Code or Codex to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back.",
-  "stars": 290,
+  "stars": 291,
   "zh": "把 Claude Code 或 Codex 的任务交接给本地 DeepSeek 并取回结果的 MCP 服务"
  },
  "pgrundev/pgx": {
@@ -4379,7 +4403,7 @@
    "2026-10-31/github"
   ],
   "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-  "stars": 12034,
+  "stars": 12161,
   "zh": "收录 232 种代码生成的像素特效，并带可自制特效的技能"
  },
  "taowangcheng/Skill-Infinity": {
@@ -4391,7 +4415,7 @@
    "2026-10-31/papers"
   ],
   "description": "",
-  "stars": 10,
+  "stars": 11,
   "zh": "围绕 Agent 技能的工具或项目（推断）"
  },
  "TIGER-AI-Lab/ReGE": {
@@ -4459,7 +4483,7 @@
    "2026-10-31/social"
   ],
   "description": "A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync everywhere”.",
-  "stars": 1917,
+  "stars": 1919,
   "zh": "统一管理 Agent 技能并同步到多个 AI 编程工具的桌面应用"
  },
  "AgenticResourceRegistry/AgenticResourceRegistry": {
@@ -4484,7 +4508,7 @@
    "2026-10-31/social"
   ],
   "description": "Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.",
-  "stars": 4158,
+  "stars": 4160,
   "zh": "供团队自托管、共享与发现编程 Agent 资源的注册中心"
  },
  "haydenschmitty/floorplan": {
@@ -4501,7 +4525,7 @@
    "2026-11-01/github"
   ],
   "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-  "stars": 7816,
+  "stars": 7869,
   "zh": "把代码库画成可交互的白话架构图，帮人看清应用结构"
  },
  "ifixai-ai/iFixAi": {
@@ -4535,7 +4559,7 @@
    "2026-11-01/github"
   ],
   "description": "🕷️ The fastest open-source AI Gateway and LLM Gateway — one binary with built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more.",
-  "stars": 594,
+  "stars": 433,
   "zh": "统一路由多家大模型调用的网关，内置控制台，支持鉴权、预算与监控"
  },
  "0xS4N4TG/kinetograph": {
@@ -4544,7 +4568,7 @@
    "2026-11-01/github"
   ],
   "description": "A blazingly fast programmatic video engine, made for agents.",
-  "stars": 574,
+  "stars": 575,
   "zh": "面向Agent的高性能程序化视频渲染引擎，用代码生成视频"
  },
  "sandbox-quantum/switch": {
@@ -4556,7 +4580,7 @@
    "2026-11-01/github"
   ],
   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model.",
-  "stars": 5290,
+  "stars": 5310,
   "zh": "把AI智能体接入Slack、Teams等聊天工具，作为可自托管的团队助手"
  },
  "elvarofficial/teardown": {
@@ -4567,7 +4591,7 @@
    "2026-11-01/github"
   ],
   "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
-  "stars": 4876,
+  "stars": 4950,
   "zh": "Claude Code技能，把任意机器生成可拆解的3D仿真模型"
  },
  "NiazMorshed2007/reanimate": {
@@ -4577,7 +4601,7 @@
    "2026-11-01/github"
   ],
   "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
-  "stars": 3646,
+  "stars": 3696,
   "zh": "Claude Code技能，逐帧逆向网页动画并验证复刻效果一致"
  },
  "leepokai/Codync": {
@@ -4586,7 +4610,7 @@
    "2026-11-01/github"
   ],
   "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
-  "stars": 2664,
+  "stars": 2672,
   "zh": "在手机或电脑上通过消息远程调用Claude Code等40多种AI编程Agent"
  },
  "2020-qqtcg/HRP": {
@@ -4625,7 +4649,7 @@
    "2026-11-01/papers"
   ],
   "description": "WeVisCut is a 9B tool-using agent that turns knowledge articles and narration scripts into multi-minute videos through planning, asset retrieval, editing, inspection, and repair. Built on Qwen3.5, it operates in a stateful 12-tool workflow and includes an editable Studio runtime.",
-  "stars": 124,
+  "stars": 126,
   "zh": "90亿参数视频剪辑Agent，把知识文章和旁白脚本自动做成多分钟视频"
  },
  "haojinw0027/ParetoRSI-GYM": {
@@ -4645,7 +4669,7 @@
    "2026-11-01/social"
   ],
   "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
-  "stars": 42346,
+  "stars": 42354,
   "zh": "提供大模型、RAG检索增强和AI智能体实战应用的深度教程合集"
  },
  "D4Vinci/Scrapling": {
@@ -4664,7 +4688,7 @@
    "2026-11-02/github"
   ],
   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-  "stars": 108682,
+  "stars": 108885,
   "zh": "支持从单次请求到整站爬取的 Python 网页抓取框架，带隐身与选择器"
  },
  "FailproofAI/failproofai": {
@@ -4673,7 +4697,7 @@
    "2026-11-03/github"
   ],
   "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
-  "stars": 10541,
+  "stars": 10544,
   "zh": "记录 AI 智能体每次运行并用策略约束其行为，监控可靠性"
  },
  "lahfir/agent-desktop": {
@@ -4693,7 +4717,7 @@
    "2026-11-03/github"
   ],
   "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-  "stars": 16980,
+  "stars": 16998,
   "zh": "用 AI 自动审查拉取请求并给出评审意见的工具"
  },
  "agent0ai/tuxee": {
@@ -4730,7 +4754,7 @@
    "2026-11-03/github"
   ],
   "description": "Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + an audio envelope, packed into ONE image (384 tokens). Two tools: video_storyboard and video_zoom.",
-  "stars": 636,
+  "stars": 640,
   "zh": "把视频拼成带时间戳和字幕的分镜图，供模型理解视频"
  },
  "ThinkWatchProject/ThinkWatch-Lite": {
@@ -4750,7 +4774,7 @@
    "2026-11-02/github"
   ],
   "description": "Live messaging for coding agents",
-  "stars": 2026,
+  "stars": 2055,
   "zh": "让多个编程智能体之间实时互发消息的 MCP 服务"
  },
  "datawhalechina/agentic-rl-lab": {
@@ -4759,7 +4783,7 @@
    "2026-11-03/github"
   ],
   "description": "Reproducing and studying RL algorithms for LLM agents, including GRPO, GSPO, DAPO, OPD, Search-R1, ReTool, ALFWorld and beyond.",
-  "stars": 1759,
+  "stars": 1771,
   "zh": "复现并研究 GRPO、DAPO 等大模型智能体强化学习算法"
  },
  "scenario-labs/skills": {
@@ -4769,7 +4793,7 @@
    "2026-11-03/github"
   ],
   "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-  "stars": 4966,
+  "stars": 4990,
   "zh": "让智能体生成图像、视频、音频和 3D 素材的技能集合"
  },
  "benjitaylor/skills": {
@@ -4780,7 +4804,7 @@
    "2026-11-03/github"
   ],
   "description": "Skills for AI coding agents.",
-  "stars": 4540,
+  "stars": 4588,
   "zh": "（推断）面向 AI 编程智能体的技能合集"
  },
  "mhfed/vn-law-check": {
@@ -4789,7 +4813,7 @@
    "2026-11-03/github"
   ],
   "description": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline",
-  "stars": 527,
+  "stars": 531,
   "zh": "按越南法律审查网站合规性的编程智能体技能"
  },
  "edenfunf/reelmimic": {
@@ -4799,7 +4823,7 @@
    "2026-11-03/github"
   ],
   "description": "Show it a video you love. Get a new video in the same style. An AI crew (Claude Code or Codex) plans, builds and reviews it with you.",
-  "stars": 2091,
+  "stars": 2096,
   "zh": "参考喜欢的视频，由 AI 团队制作同风格新视频"
  },
  "beita6969/R2Orch": {
@@ -4861,7 +4885,7 @@
    "2026-11-03/papers"
   ],
   "description": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents — CaPtain-Harness, SFT and RL training code, benchmark adapters",
-  "stars": 164,
+  "stars": 168,
   "zh": "后训练以代码为策略的机器人智能体，含训练与评测代码"
  },
  "salesforce-misc/crm-agent-bench": {
@@ -4870,7 +4894,7 @@
    "2026-11-03/papers"
   ],
   "description": "",
-  "stars": 9,
+  "stars": 10,
   "zh": "（推断）评测 CRM 场景下智能体能力的基准"
  },
  "CedricPei/HALO": {
@@ -4900,7 +4924,7 @@
    "2026-11-03/social"
   ],
   "description": "Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon.",
-  "stars": 668,
+  "stars": 669,
   "zh": "单一可执行文件的 AI 编程智能体，支持任意模型与 MCP"
  },
  "KKKKhazix/agent-autoloop": {
@@ -4915,7 +4939,7 @@
    "2026-11-04/github"
   ],
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-  "stars": 7298,
+  "stars": 7326,
   "zh": "让命令行智能体后台自动接活，遇难题才发卡片请你决策"
  },
  "yjid/kensaku": {
@@ -4930,7 +4954,7 @@
    "2026-11-04/github"
   ],
   "description": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
-  "stars": 2050,
+  "stars": 2064,
   "zh": "本地即时搜索文档、代码和截图，支持 OCR 与语义检索"
  },
  "lemonadesaltbagel/sill": {
@@ -4949,7 +4973,7 @@
    "2026-11-02/github"
   ],
   "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-  "stars": 3173,
+  "stars": 3188,
   "zh": "一句话描述技术栈，生成带官方图标的架构图"
  },
  "JuneYaooo/rea-video": {
@@ -4980,7 +5004,7 @@
    "2026-11-04/github"
   ],
   "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻。",
-  "stars": 17404,
+  "stars": 17649,
   "zh": "逐镜头拆解任意视频的画面、剪辑与声音并给出复刻方案"
  },
  "phone-harness/mcp": {
@@ -4989,7 +5013,7 @@
    "2026-11-04/github"
   ],
   "description": "Connect AI agents to real iPhones and Androids",
-  "stars": 865,
+  "stars": 867,
   "zh": "让 AI 智能体控制真实 iPhone 和安卓手机的 MCP 服务"
  },
  "southleft/figma-console-mcp": {
@@ -4998,7 +5022,7 @@
    "2026-11-04/github"
   ],
   "description": "Your design system as an API. Connect AI to Figma for extraction, creation, and debugging.",
-  "stars": 3569,
+  "stars": 3573,
   "zh": "让 AI 连接 Figma 提取、创建并调试设计系统"
  },
  "Miraclecsc/Switch-SWE": {
@@ -5029,7 +5053,7 @@
    "2026-11-04/papers"
   ],
   "description": "Turn intent into work. Open-source Desktop/Web agent harness with long-horizon memory, live evaluation and recoverable batches.",
-  "stars": 132,
+  "stars": 133,
   "zh": "带长期记忆与评测的桌面和网页操控智能体框架"
  },
  "Open-RUA/uni-robot-agent": {
@@ -5040,7 +5064,7 @@
    "2026-11-04/papers"
   ],
   "description": "A Unified Robot-Use Agent Harness Across Environments",
-  "stars": 648,
+  "stars": 667,
   "zh": "跨多种环境通用的机器人操控智能体框架"
  },
  "BangProx/ReTRACE": {
@@ -5167,7 +5191,7 @@
    "2026-11-02/github"
   ],
   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-  "stars": 9883,
+  "stars": 10000,
   "zh": "用 LLM Agent 自动研判安全告警并映射 MITRE ATT&CK 的自托管安全运营平台"
  },
  "Balanov/uncut": {
@@ -5176,7 +5200,7 @@
    "2026-11-02/github"
   ],
   "description": "The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts.",
-  "stars": 103,
+  "stars": 104,
   "zh": "单文件静态二进制的无头编程 Agent 运行框架，通过标准输入输出调用本地模型"
  },
  "pardnchiu/Agenvoy": {
@@ -5185,7 +5209,7 @@
    "2026-11-02/github"
   ],
   "description": "A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama",
-  "stars": 699,
+  "stars": 704,
   "zh": "用 Go 编写的本地 AI Agent 框架，可全天运行、自动构建工具并支持 MCP 与 Ollama"
  },
  "zhanghao123vip/ai-manju-skills": {
@@ -5194,7 +5218,7 @@
    "2026-11-02/github"
   ],
   "description": "21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
-  "stars": 1137,
+  "stars": 1141,
   "zh": "覆盖 21 种题材的 AI 漫剧 Skill，由一句点子生成企划、剧本、分镜与视频提示词"
  },
  "emanuele-em/kanzo": {
@@ -5203,7 +5227,7 @@
    "2026-11-02/github"
   ],
   "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
-  "stars": 1478,
+  "stars": 1480,
   "zh": "可自托管、轻量的看板工具，让人和 AI Agent 共同管理与更新任务"
  },
  "Prophetlab/Investor-Last-Exam": {
@@ -5221,7 +5245,7 @@
    "2026-11-02/papers"
   ],
   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-  "stars": 95368,
+  "stars": 95413,
   "zh": "集检索增强生成引擎与上下文管理于一体，为 AI Agent 提供知识检索的数据库"
  },
  "Generated-Computers/Locals": {
@@ -5230,7 +5254,7 @@
    "2026-11-05/github"
   ],
   "description": "Run many AI agents at once on your Mac, up to 3x faster.",
-  "stars": 857,
+  "stars": 858,
   "zh": "在 Mac 上同时运行多个 AI 智能体，利用 Apple 芯片加速本地推理"
  },
  "N1nEmAn/sapper-v2": {
@@ -5242,7 +5266,7 @@
    "2026-11-05/github"
   ],
   "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
-  "stars": 2976,
+  "stars": 2994,
   "zh": "由 AI 指挥官统领多个工作智能体，自主完成渗透测试的自动化系统"
  },
  "Fangx-AI/geo-doctor": {
@@ -5253,7 +5277,7 @@
    "2026-11-05/github"
   ],
   "description": "GEO 医生：一句话装进 AI 助手，查清豆包、DeepSeek、ChatGPT、Claude 为什么不推荐你，改资料、写内容、再复查。开源中英双语 GEO（生成式引擎优化）skill。",
-  "stars": 487,
+  "stars": 518,
   "zh": "诊断 AI 助手为何不推荐你，并指导优化资料与内容的 GEO 技能"
  },
  "mattabate/life-distributable": {
@@ -5263,7 +5287,7 @@
    "2026-11-05/github"
   ],
   "description": "A personal agent that works on your life around the clock, on a Mac you own. One sentence to Claude Code installs it.",
-  "stars": 505,
+  "stars": 508,
   "zh": "运行在自有 Mac 上、全天候协助处理个人生活事务的个人智能体"
  },
  "XiaoyeCodes/code-animation-prompts": {
@@ -5273,7 +5297,7 @@
    "2026-11-05/github"
   ],
   "description": "341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。",
-  "stars": 1933,
+  "stars": 1996,
   "zh": "提供数百种代码动画风格提示词与参考图，可渲染成 HTML 视频的技能包"
  },
  "sarpstar/cinecode": {
@@ -5284,7 +5308,7 @@
    "2026-11-05/github"
   ],
   "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-  "stars": 3417,
+  "stars": 3426,
   "zh": "让 AI 编程智能体用代码写脚本、逐帧制作并输出 MP4 短片"
  },
  "Balanov/latch": {
@@ -5329,7 +5353,7 @@
    "2026-11-05/papers"
   ],
   "description": "",
-  "stars": 25,
+  "stars": 26,
   "zh": "清华智能体团队的智能体相关研究项目（推断）"
  },
  "microsoft/Hybrid-Computer-Use": {
@@ -5340,7 +5364,7 @@
    "2026-11-05/papers"
   ],
   "description": "Official code for \"Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents\"",
-  "stars": 101,
+  "stars": 104,
   "zh": "为通用智能体统一编程、语义与视觉接口的电脑操控方案代码"
  },
  "orca-ae/orca-agent-engine": {
@@ -5358,7 +5382,7 @@
    "2026-11-05/social"
   ],
   "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-  "stars": 148536,
+  "stars": 148693,
   "zh": "输入主题或关键词，用大模型自动生成带字幕配音的高清短视频"
  },
  "google/skills": {
@@ -5371,7 +5395,7 @@
    "2026-11-06/github"
   ],
   "description": "Agent Skills for Google products and technologies",
-  "stars": 25847,
+  "stars": 25896,
   "zh": "提供面向 Google 产品与技术的 Agent 技能集合"
  },
  "vercel-labs/agent-browser": {
@@ -5392,7 +5416,7 @@
    "2026-11-06/github"
   ],
   "description": "Browser automation CLI for AI agents",
-  "stars": 55959,
+  "stars": 56038,
   "zh": "供 AI Agent 通过命令行操控浏览器的自动化工具"
  },
  "elder-plinius/T3MP3ST": {
@@ -5401,7 +5425,7 @@
    "2026-11-06/github"
   ],
   "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
-  "stars": 7223,
+  "stars": 7229,
   "zh": "多 Agent 协同的自主红队攻防测试平台"
  },
  "cutetailbud/ff-ruyijs": {
@@ -5413,7 +5437,7 @@
    "2026-11-06/github"
   ],
   "description": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
-  "stars": 1407,
+  "stars": 1433,
   "zh": "专为 AI Agent 打造的轻量无头浏览器，可应对反爬与登录场景"
  },
  "chutingyean/Agent-Cockpit": {
@@ -5453,7 +5477,7 @@
    "2026-11-06/github"
   ],
   "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-  "stars": 2521,
+  "stars": 2546,
   "zh": "让 AI Agent 通过本地 MCP 服务操作真实 iPhone"
  },
  "shinyobjectz/raea": {
@@ -5467,7 +5491,7 @@
    "2026-11-06/github"
   ],
   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-  "stars": 6166,
+  "stars": 6235,
   "zh": "用 React 和 TypeScript 生成视频、动效与 3D 并本地 GPU 渲染"
  },
  "aa1143/NamiDSH": {
@@ -5476,7 +5500,7 @@
    "2026-11-06/github"
   ],
   "description": "对照 DeepSeek Harness 的迷你学习项目：迷你版 Cordis + 迷你版 DSH + 网页端 Agent",
-  "stars": 313,
+  "stars": 315,
   "zh": "对照 DeepSeek Harness 实现的迷你 Agent 学习项目"
  },
  "XMUDeepLIT/EvoMemState": {
@@ -5505,7 +5529,7 @@
    "2026-11-06/papers"
   ],
   "description": "“Shall We Approve?” Consequence-Aware Approval for Autonomous Coding Agents",
-  "stars": 10,
+  "stars": 11,
   "zh": "为自主编码 Agent 按操作后果判断是否批准的研究（推断）"
  },
  "DebarghaG/LeanGuard": {
@@ -5546,7 +5570,7 @@
    "2026-11-06/papers"
   ],
   "description": "Open Drex decision models: runtime, docs and model pages",
-  "stars": 170,
+  "stars": 171,
   "zh": "提供 Drex 决策模型的运行时、文档与模型页面"
  },
  "rivet-dev/rivet": {
@@ -5556,7 +5580,7 @@
    "2026-11-06/social"
   ],
   "description": "The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs.",
-  "stars": 7051,
+  "stars": 7058,
   "zh": "为 Agent 工作负载提供高密度可扩展的编排调度"
  },
  "voyager-so/vork": {
@@ -5568,7 +5592,7 @@
    "2026-11-07/github"
   ],
   "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-  "stars": 2545,
+  "stars": 2554,
   "zh": "面向 Agent 的无头 3D 与特效渲染引擎，支持光线追踪"
  },
  "devvmhq/devvm": {
@@ -5578,7 +5602,7 @@
    "2026-11-07/github"
   ],
   "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
-  "stars": 880,
+  "stars": 891,
   "zh": "为每个项目提供隔离虚拟机沙箱，供人或编码 Agent 开发"
  },
  "YCC-Lover/research-starter-skills": {
@@ -5588,7 +5612,7 @@
    "2026-11-07/github"
   ],
   "description": "面向科研新手的 Codex 科研协作技能集：选题、文献检索与阅读、论文写作、自然润色、审稿返修和可编辑学术汇报。结合 Research-Starter-Kit 原创教程，用 1 个总入口与 6 个专业模块推进研究。 Research training, writing & editable presentations for Codex.",
-  "stars": 270,
+  "stars": 231,
   "zh": "面向科研新手的 Codex 技能集，覆盖选题、文献、写作与审稿返修"
  },
  "eduwxyz/tucano": {
@@ -5600,7 +5624,7 @@
    "2026-11-07/github"
   ],
   "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.",
-  "stars": 530,
+  "stars": 534,
   "zh": "在本机运行的 AI Agent 团队，可协作写代码、互相评审并调用工具"
  },
  "poco-ai/Agentero": {
@@ -5609,7 +5633,7 @@
    "2026-11-07/github"
   ],
   "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
-  "stars": 3171,
+  "stars": 3176,
   "zh": "人与 Agent 共用的科研工作台，支持带引用的 PDF 问答与写作"
  },
  "anywhere-labs/Agents-Anywhere": {
@@ -5618,7 +5642,7 @@
    "2026-11-07/github"
   ],
   "description": "跨设备的开源Agent工作台",
-  "stars": 4028,
+  "stars": 4040,
   "zh": "可跨设备远程使用 Claude Code、Codex 等 Agent 的工作台"
  },
  "Qile-J/SwarmEvolve": {
@@ -5638,7 +5662,7 @@
    "2026-11-07/papers"
   ],
   "description": "VisSearch-Bench is a benchmark of 204 human-written tasks that test how well multimodal agents find, organize, and use visual evidence across multiple steps of web search.",
-  "stars": 89,
+  "stars": 90,
   "zh": "视觉搜索能力评测基准数据集（推断）"
  },
  "George-Ling3/BestRand": {
@@ -5656,7 +5680,7 @@
    "2026-11-07/social"
   ],
   "description": "Agent tooling for generative LEGO mechanisms animations in Blender",
-  "stars": 25,
+  "stars": 26,
   "zh": "在 Blender 中让 Agent 生成乐高机械结构动画的工具"
  },
  "smokeeaasd/flawless-ui-ux": {
@@ -5674,7 +5698,7 @@
    "2026-11-08/github"
   ],
   "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
-  "stars": 6321,
+  "stars": 6391,
   "zh": "买方自主控制、用 Base 链 USDC 支付 x402 API 调用费用的客户端"
  },
  "meta/astryx": {
@@ -5696,7 +5720,7 @@
    "2026-11-08/github"
   ],
   "description": "An open source design system that's fully customizable and agent ready",
-  "stars": 35707,
+  "stars": 35882,
   "zh": "可完全自定义、面向 AI Agent 使用的设计系统"
  },
  "superplanehq/superplane": {
@@ -5704,8 +5728,8 @@
   "mentions": [
    "2026-11-08/github"
   ],
-  "description": "Open source factory for one-shot engineering",
-  "stars": 10359,
+  "description": "Open source workflow engine for building and running your software factory.",
+  "stars": 10383,
   "zh": "编排 AI 编程 Agent，自动完成端到端软件工程任务的自托管工作流平台"
  },
  "genspark-ai/genoffice": {
@@ -5715,7 +5739,7 @@
    "2026-11-08/github"
   ],
   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-  "stars": 13754,
+  "stars": 14020,
   "zh": "内置 AI 助手的本地办公套件，可让编程 Agent 创建编辑 docx、xlsx、pptx 文件"
  },
  "open-net-worth-ai/open-net-worth": {
@@ -5724,7 +5748,7 @@
    "2026-11-08/github"
   ],
   "description": "Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.",
-  "stars": 1039,
+  "stars": 1044,
   "zh": "自托管的 AI 个人理财助手，管理预算与投资并可代为下单交易"
  },
  "dhruvthakur11/youtube-ai-video-editing-system": {
@@ -5763,7 +5787,7 @@
    "2026-11-09/github"
   ],
   "description": "a13n - Build, run, and manage AI agents at scale on your own infrastructure. Open source, with a built-in harness, durable execution, multi-provider support, and a management console. Built With Love 💜 @converge-ai-labs",
-  "stars": 2092,
+  "stars": 2107,
   "zh": "在自有基础设施上构建、运行并管理大规模 AI 智能体的平台，含持久执行与管理控制台"
  },
  "kubai087/kubai-icons": {
@@ -5774,7 +5798,7 @@
    "2026-11-09/github"
   ],
   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
-  "stars": 1936,
+  "stars": 1961,
   "zh": "让编程智能体按统一风格绘制动画图标的技能，附带2600多个可用于React、Vue的图标"
  },
  "google/three-live": {
@@ -5783,7 +5807,7 @@
    "2026-11-09/github"
   ],
   "description": "AI-first Native 3D, CAD & spatial computing. Runtime and JIT compiler for Android (Filament & Jetpack XR), iOS/visionOS (RealityKit), and WebGL2/WebXR.",
-  "stars": 576,
+  "stars": 578,
   "zh": "面向安卓、苹果和网页的原生3D与CAD运行时及即时编译器，支持空间计算"
  },
  "codepawl/67.js": {
@@ -5848,7 +5872,7 @@
    "2026-11-09/papers"
   ],
   "description": "Confucius4-R2T2: A Low Latency and High Accuracy Real-Time Speech Recognition Model",
-  "stars": 930,
+  "stars": 932,
   "zh": "低延迟、高准确率的实时语音识别模型"
  },
  "Lenovo-ICI/DARIC": {
@@ -5877,7 +5901,7 @@
    "2026-11-10/github"
   ],
   "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-  "stars": 8368,
+  "stars": 8383,
   "zh": "让 Claude、ChatGPT 等 AI 助手配置并自动化控制 Home Assistant 智能家居"
  },
  "anthropics/claude-quickstarts": {
@@ -5886,7 +5910,7 @@
    "2026-11-10/github"
   ],
   "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-  "stars": 22246,
+  "stars": 22319,
   "zh": "一组基于 Claude API 的入门示例项目，帮助开发者快速搭建可部署应用"
  },
  "garrytan/gbrain": {
@@ -5896,7 +5920,7 @@
    "2026-11-10/github"
   ],
   "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-  "stars": 34099,
+  "stars": 34163,
   "zh": "Garry Tan 个人定制的 OpenClaw/Hermes 智能体“大脑”配置（推断）"
  },
  "opensandbox-group/OpenSandbox": {
@@ -5905,7 +5929,7 @@
    "2026-11-10/github"
   ],
   "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-  "stars": 18283,
+  "stars": 18325,
   "zh": "为 AI 智能体提供安全、快速、可扩展的沙箱运行环境"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -5916,7 +5940,7 @@
    "2026-11-10/github"
   ],
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-  "stars": 77033,
+  "stars": 77107,
   "zh": "用大模型整合多源行情与新闻，生成股票分析决策看板并自动推送"
  },
  "lexmount/moli": {
@@ -5931,7 +5955,7 @@
    "2026-11-10/github"
   ],
   "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-  "stars": 25024,
+  "stars": 25062,
   "zh": "用 Rust 编写的轻量快速无头浏览器，供 AI 智能体做网页自动化"
  },
  "ShuaiMXu/happyhands": {
@@ -5953,7 +5977,7 @@
    "2026-11-10/github"
   ],
   "description": "herdr-core: terminals for coding agents",
-  "stars": 1166,
+  "stars": 1180,
   "zh": "为多个编码智能体提供终端运行与管理环境（推断）"
  },
  "TIGER-AI-Lab/WebsiteBench": {
@@ -5974,7 +5998,7 @@
    "2026-11-10/github"
   ],
   "description": "Can AI agents rebuild websites through browser exploration?",
-  "stars": 1023,
+  "stars": 1032,
   "zh": "评测 AI 智能体能否通过浏览器探索来重建整个网站的基准"
  },
  "beluga-labs/beluga": {
@@ -5983,7 +6007,7 @@
    "2026-11-10/github"
   ],
   "description": "Beluga: An AI native IDE Mac app peer to peer connections everything designed around AI development",
-  "stars": 614,
+  "stars": 615,
   "zh": "面向 AI 开发的 Mac 原生 IDE，支持 Claude Code 与点对点连接"
  },
  "shinshin86/mesh-avatar-studio": {
@@ -5992,7 +6016,7 @@
    "2026-11-10/github"
   ],
   "description": "Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor",
-  "stars": 2677,
+  "stars": 2687,
   "zh": "借助编码智能体和本地编辑器，把一张插画做成可动的 2D 网格头像"
  },
  "Qi202/SoMem": {
@@ -6013,7 +6037,7 @@
    "2026-11-10/papers"
   ],
   "description": "Fast Inference for NVIDIA DGX/RTX Spark",
-  "stars": 150,
+  "stars": 152,
   "zh": "面向 NVIDIA DGX/RTX Spark 设备的快速大模型推理引擎"
  },
  "OmniJev/Flide": {
@@ -6023,7 +6047,7 @@
    "2026-11-10/papers"
   ],
   "description": "🔥🔥 The extremely fast inference engine for Jev-style decision models, up to 9.5x faster than vLLM and SGLang",
-  "stars": 610,
+  "stars": 611,
   "zh": "面向决策类模型的高速推理引擎，支持 Qwen、Gemma 等模型"
  },
  "mohanji/flyhash-agent-memory": {
@@ -6054,7 +6078,7 @@
    "2026-11-10/papers"
   ],
   "description": "Video-Coder: Reinforcing Agentic Coding for Video Generation",
-  "stars": 119,
+  "stars": 123,
   "zh": "通过强化学习提升智能体编写代码生成视频的能力"
  },
  "chip-ai-agent/PCBRouteAgent": {
@@ -6064,7 +6088,7 @@
    "2026-11-10/papers"
   ],
   "description": "",
-  "stars": 94,
+  "stars": 95,
   "zh": "用 AI 智能体自动完成电路板 PCB 布线（推断）"
  },
  "PeepSick/usbplus": {
@@ -6125,7 +6149,7 @@
    "2026-11-11/github"
   ],
   "description": "Keep your coding agent up to date with the latest web best practices",
-  "stars": 29883,
+  "stars": 30061,
   "zh": "为编码 Agent 提供最新网页开发最佳实践指引，避免用过时写法"
  },
  "expo/exact": {
@@ -6138,7 +6162,7 @@
    "2026-11-11/github"
   ],
   "description": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.",
-  "stars": 6077,
+  "stars": 6097,
   "zh": "一次编写即可原生运行于 Web、macOS、iOS 和 Linux 的应用框架，AI 可构建并测试"
  },
  "kuafuai/andee": {
@@ -6151,7 +6175,7 @@
    "2026-11-11/github"
   ],
   "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
-  "stars": 5285,
+  "stars": 5286,
   "zh": "常驻手机或 Mac 的个人 Agent，像人一样操作任意 App，记忆和密码留在本地"
  },
  "PapilotAI/papilot": {
@@ -6161,7 +6185,7 @@
    "2026-11-11/github"
   ],
   "description": "Next-Generation AI LaTeX Editor: Don't read or write LaTeX. Just work on the PDF.",
-  "stars": 522,
+  "stars": 527,
   "zh": "AI 驱动的 LaTeX 编辑器，直接在 PDF 上修改而无需读写 LaTeX 源码"
  },
  "alexsergivan/kwant": {
@@ -6199,7 +6223,7 @@
    "2026-11-11/github"
   ],
   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-  "stars": 7262,
+  "stars": 7335,
   "zh": "拥有独立电脑的本地个人 Agent，可在真实网站上追发票、取消试用，行动前先征求确认"
  },
  "mdiri-ai/SoduWork": {
@@ -6219,7 +6243,7 @@
    "2026-11-11/github"
   ],
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-  "stars": 10368,
+  "stars": 10422,
   "zh": "自托管的团队多 Agent 协作引擎，可编排多种 Agent 工具并支持人工介入"
  },
  "NeoVand/sketchpad": {
@@ -6309,7 +6333,7 @@
    "2026-11-12/github"
   ],
   "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-  "stars": 14643,
+  "stars": 14655,
   "zh": "用于发现、验证并修复代码安全漏洞的命令行工具与 TypeScript SDK"
  },
  "pingdotgg/t3code": {
@@ -6319,6 +6343,8 @@
    "2026-W48/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -6374,7 +6400,7 @@
    "2026-11-12/github"
   ],
   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-  "stars": 94394,
+  "stars": 95550,
   "zh": "在任意电脑或手机上远程控制 Claude Code、Codex 等编程智能体的统一界面"
  },
  "agentes-chat/agentes-chat": {
@@ -6386,7 +6412,7 @@
    "2026-11-12/github"
   ],
   "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGP",
-  "stars": 2272,
+  "stars": 2284,
   "zh": "可自托管的团队聊天平台，人和 AI 智能体在频道与私信中协作"
  },
  "hypit-ai/hypit": {
@@ -6395,7 +6421,7 @@
    "2026-11-12/github"
   ],
   "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-  "stars": 32954,
+  "stars": 33099,
   "zh": "用 AI 智能体克隆爆款视频，可批量替换人脸、台词与素材生成多个变体"
  },
  "Tencent/LoopForge": {
@@ -6417,7 +6443,7 @@
    "2026-11-12/github"
   ],
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-  "stars": 6570,
+  "stars": 6607,
   "zh": "自托管的编程智能体交付工作流，用脚本和人工审批编排多个编码助手"
  },
  "orwa-mahmoud/nightshift": {
@@ -6426,7 +6452,7 @@
    "2026-11-12/github"
   ],
   "description": "Accountable long-running coding shifts for Cursor, Codex, and Claude Code. Safe autonomy, recovery, persistent state, and reviewable results a clear view of what’s done, in progress, parked, or blocked—without scrolling a marathon chat.",
-  "stars": 707,
+  "stars": 709,
   "zh": "让编程智能体长时间自主工作，并保存状态、支持恢复与结果审阅"
  },
  "INSANE0777/Awwwards-mcp": {
@@ -6436,7 +6462,7 @@
    "2026-11-12/github"
   ],
   "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
-  "stars": 1166,
+  "stars": 1178,
   "zh": "为编程智能体提供获奖网站设计灵感的 MCP 服务，可搜索截图并提取设计特征"
  },
  "alexeyw/lot-map": {
@@ -6447,7 +6473,7 @@
    "2026-11-12/github"
   ],
   "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
-  "stars": 1283,
+  "stars": 1286,
   "zh": "以实时动画地图展示 Claude Code 正在调用的工具、技能和子智能体"
  },
  "mit-han-lab/EvolvingInfra": {
@@ -6456,7 +6482,7 @@
    "2026-11-12/papers"
   ],
   "description": "An inference framework that adapt to diverse and dynamic agent workloads",
-  "stars": 221,
+  "stars": 222,
   "zh": "适应多样且动态智能体负载的大模型推理框架"
  },
  "lose4578/Auriga": {
@@ -6475,7 +6501,7 @@
    "2026-11-12/papers"
   ],
   "description": "An agentic robotics benchmark for coding agents: 1,156 robot tasks in 35 suites on 47 robots, each answered with a program and verified in a separate sandbox. Runs on Harbor.",
-  "stars": 364,
+  "stars": 368,
   "zh": "评测代码智能体解决物理世界机器人任务的基准，用程序作答并在沙箱中验证"
  },
  "hyperionaidev/smolmaxxing": {
@@ -6484,7 +6510,7 @@
    "2026-11-12/social"
   ],
   "description": "maxxing the ability to run different LLMs on the smallest devices possible",
-  "stars": 1235,
+  "stars": 1236,
   "zh": "让不同大语言模型尽可能在最小的设备上运行（推断）"
  },
  "GoogleChrome/modern-web-guidance-src": {
@@ -6504,7 +6530,7 @@
    "2026-11-13/github"
   ],
   "description": "Keep your coding agent up to date with the latest web best practices",
-  "stars": 12807,
+  "stars": 12832,
   "zh": "为编码 Agent 提供最新网页开发最佳实践指引的内容源"
  },
  "vercel-labs/ui": {
@@ -6518,7 +6544,7 @@
    "2026-11-13/github"
   ],
   "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-  "stars": 8830,
+  "stars": 8880,
   "zh": "为 Agent 构建界面提供可复用交互行为的无头组件库"
  },
  "DIYgod/pinky": {
@@ -6534,7 +6560,7 @@
    "2026-11-13/github"
   ],
   "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-  "stars": 3310,
+  "stars": 3343,
   "zh": "让 AI 代理通过 MCP 在人工参与下操控 iPhone 和安卓手机"
  },
  "rtk-ai/rtk": {
@@ -6553,7 +6579,7 @@
    "2026-11-13/github"
   ],
   "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-  "stars": 89280,
+  "stars": 89401,
   "zh": "代理常用开发命令的 CLI 工具，压缩输出以减少 LLM 令牌消耗"
  },
  "Gentleman-Programming/gentle-ai": {
@@ -6562,7 +6588,7 @@
    "2026-11-13/github"
   ],
   "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
-  "stars": 9886,
+  "stars": 9917,
   "zh": "为 Claude Code、Cursor 等编码 Agent 统一配置记忆、技能和 MCP 服务"
  },
  "Parcha-ai/agentrun": {
@@ -6573,7 +6599,7 @@
    "2026-11-13/github"
   ],
   "description": "AgentRun is an open-source platform that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your favorite agent harness. Your agents become smarter, more fault tolerant and use fewer tokens with every run.",
-  "stars": 1383,
+  "stars": 1387,
   "zh": "为现有 Agent 增加自我改进、持久化执行和控制面的运行平台"
  },
  "NVIDIA/SkillEvaluator": {
@@ -6590,7 +6616,7 @@
    "2026-11-13/github"
   ],
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templa",
-  "stars": 4911,
+  "stars": 4924,
   "zh": "多层级评估 Agent 技能质量、重叠度及其对 Agent 行为影响的框架"
  },
  "QwenLM/qwen-code": {
@@ -6599,7 +6625,7 @@
    "2026-11-13/github"
   ],
   "description": "An open-source AI coding agent that lives in your terminal.",
-  "stars": 31241,
+  "stars": 31268,
   "zh": "运行在终端里的 AI 编码 Agent，可读写代码并执行命令"
  },
  "everyinfra/seo-skills": {
@@ -6612,7 +6638,7 @@
    "2026-11-13/github"
   ],
   "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
-  "stars": 1262,
+  "stars": 1313,
   "zh": "为 Claude Code 等 Agent 提供全球市场 SEO 与生成式引擎优化技能包"
  },
  "helloHub1212/dsh-windows-mcp": {
@@ -6631,7 +6657,7 @@
    "2026-11-13/github"
   ],
   "description": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
-  "stars": 3530,
+  "stars": 3557,
   "zh": "通过 MCP 让 DeepSeek Harness 自动操作 Windows 桌面的插件"
  },
  "Gentleman-Programming/gentle-shell": {
@@ -6640,7 +6666,7 @@
    "2026-11-13/github"
   ],
   "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
-  "stars": 3323,
+  "stars": 3352,
   "zh": "在终端中并行运行多个编码 Agent，并集成任务、Git 差异和权限控制的工作区"
  },
  "ngocanhnckh/renderlint": {
@@ -6652,7 +6678,7 @@
    "2026-11-13/github"
   ],
   "description": "Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built for AI coding agents.",
-  "stars": 879,
+  "stars": 881,
   "zh": "检查网页渲染结果中文字溢出、对比度不足、元素重叠等界面问题的检测工具"
  },
  "FrigadeHQ/yogurt": {
@@ -6662,7 +6688,7 @@
    "2026-11-13/github"
   ],
   "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
-  "stars": 4459,
+  "stars": 4547,
   "zh": "在本地转写会议录音并生成 AI 会议纪要的隐私优先桌面应用"
  },
  "Liuzedooong/SparseReading": {
@@ -6749,7 +6775,7 @@
    "2026-11-13/social"
   ],
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-  "stars": 78413,
+  "stars": 78632,
   "zh": "让 Claude Code、Codex 等多种编码 Agent 免费使用大模型额度的代理工具"
  },
  "dream-num/univer": {
@@ -6767,7 +6793,7 @@
    "2026-11-15/github"
   ],
   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-  "stars": 32598,
+  "stars": 32619,
   "zh": "提供文档、表格、幻灯片的编辑、计算与协作能力的办公套件 SDK，可嵌入产品供用户和 AI 使用"
  },
  "tradermonty/claude-trading-skills": {
@@ -6778,7 +6804,7 @@
    "2026-11-15/github"
   ],
   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-  "stars": 10377,
+  "stars": 10506,
   "zh": "为股票投资者提供市场分析、技术图表、经济日历和选股筛选的 Claude Code 技能集"
  },
  "arjun988/blender-skills": {
@@ -6788,7 +6814,7 @@
    "2026-11-15/github"
   ],
   "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-  "stars": 6496,
+  "stars": 6595,
   "zh": "为 AI 编程助手提供 94 个 Blender 技能，通过 MCP 完成从建模到引擎导出的 3D 流程"
  },
  "kajisho5/ffmpeg-skill": {
@@ -6806,13 +6832,14 @@
    "2026-11-15/github"
   ],
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-  "stars": 15379,
+  "stars": 15689,
   "zh": "让编程 Agent 在本地剪辑视频的 42 个 FFmpeg 工具，支持剪切、字幕、竖屏重构和响度调整"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "first_seen": "2026-11-15",
   "mentions": [
    "2026-W47/weekly",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/github",
@@ -6824,7 +6851,7 @@
    "2026-11-15/github"
   ],
   "description": "Chrome DevTools for coding agents",
-  "stars": 62785,
+  "stars": 63267,
   "zh": "通过 MCP 让编程 Agent 调用 Chrome 开发者工具，进行网页调试与检查"
  },
  "backnotprop/plannotator": {
@@ -6839,7 +6866,7 @@
    "2026-11-15/github"
   ],
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-  "stars": 17027,
+  "stars": 17129,
   "zh": "对 Agent 的计划和代码改动进行批注审阅，并一键把反馈发回 Agent 的工作台"
  },
  "jazzenchen/agent-hud-open": {
@@ -6856,7 +6883,7 @@
    "2026-11-15/github"
   ],
   "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
-  "stars": 1310,
+  "stars": 1343,
   "zh": "在桌面、手机和手表上集中显示各类编程 Agent 的额度、令牌用量和会话状态的 HUD"
  },
  "EL4CTEO/blender-skills": {
@@ -6867,7 +6894,7 @@
    "2026-11-15/github"
   ],
   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-  "stars": 5396,
+  "stars": 5583,
   "zh": "为 AI 编程助手提供 Blender 5.3 工作流技能，涵盖建模、UV、绑定、动画与导出检查"
  },
  "ersinkoc/phonebox": {
@@ -6880,7 +6907,7 @@
    "2026-11-15/github"
   ],
   "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-  "stars": 14545,
+  "stars": 14954,
   "zh": "把闲置安卓手机变成电脑桌面副屏，显示 55 种小组件、AI 额度和媒体控制"
  },
  "zhengxuyu/HDM-code": {
@@ -6889,7 +6916,7 @@
    "2026-11-15/papers"
   ],
   "description": "HDM, a hybrid decision model: one that decides for itself whether an answer needs autoregressive generation at all, so a question costs either no token or a full reasoning pass.",
-  "stars": 7,
+  "stars": 8,
   "zh": "混合决策模型，能自行判断问题是否需要逐词生成推理，以节省不必要的计算（推断）"
  },
  "ZefanW/JustRUA": {
@@ -6932,7 +6959,7 @@
    "2026-11-16/github"
   ],
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-  "stars": 17529,
+  "stars": 17701,
   "zh": "配合 Stitch MCP 服务的智能体技能库，供各类编程 Agent 调用"
  },
  "Vincentwei1021/video-shotcraft": {
@@ -6943,7 +6970,7 @@
    "2026-11-16/github"
   ],
   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-  "stars": 26071,
+  "stars": 26274,
   "zh": "用 Remotion 为产品制作可编辑电影感宣传视频的 Agent 技能，含镜头配方与剪映导出"
  },
  "ag-ui-protocol/ag-ui": {
@@ -6956,7 +6983,7 @@
    "2026-11-16/github"
   ],
   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-  "stars": 22786,
+  "stars": 22820,
   "zh": "定义智能体与前端应用交互的协议，让 Agent 接入用户界面"
  },
  "Moh4696/cinematic-skill": {
@@ -6967,7 +6994,7 @@
    "2026-11-16/github"
   ],
   "description": "Agent skill for narrated cinematic films built entirely from code.",
-  "stars": 1657,
+  "stars": 1728,
   "zh": "用代码生成带旁白的电影感短片，镜头在照片、地图和卡片间连续运动"
  },
  "threerocks/article2media": {
@@ -6976,7 +7003,7 @@
    "2026-11-16/github"
   ],
   "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
-  "stars": 661,
+  "stars": 667,
   "zh": "把文章或视频转成小红书图文、公众号排版和 AI 配音口播短视频的技能"
  },
  "google-research/paper-orchestra": {
@@ -6994,7 +7021,7 @@
    "2026-11-16/github"
   ],
   "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-  "stars": 7476,
+  "stars": 7501,
   "zh": "多智能体协作框架，自动撰写 AI 研究论文"
  },
  "hitkeeen/blender-ai-mcp-addon": {
@@ -7012,7 +7039,7 @@
    "2026-11-16/github"
   ],
   "description": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows.",
-  "stars": 638,
+  "stars": 659,
   "zh": "面向新手的中文 AI 编程助手教程，讲解需求表达、命令行安装与 Git 工作流"
  },
  "Cattmonkey/ChaosIntelligence": {
@@ -7021,7 +7048,7 @@
    "2026-11-16/github"
   ],
   "description": "把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.",
-  "stars": 427,
+  "stars": 442,
   "zh": "把智能体当函数使用的函数式编程语言，带命令行、网页 IDE 和目标驱动机器人"
  },
  "Mirix-AI/MIRIX": {
@@ -7052,7 +7079,7 @@
    "2026-11-16/papers"
   ],
   "description": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents",
-  "stars": 1728,
+  "stars": 1739,
   "zh": "面向长时程实时游戏智能体的通用视觉语言动作基础模型官方实现"
  },
  "unifyai/continual-arc": {
@@ -7078,7 +7105,7 @@
    "2026-11-16/social"
   ],
   "description": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens.",
-  "stars": 5043,
+  "stars": 5041,
   "zh": "为智能体提供执行护栏，配置精细权限与自定义工具以安全访问企业系统"
  },
  "elementalsouls/Claude-BugHunter": {
@@ -7124,7 +7151,7 @@
    "2026-11-17/github"
   ],
   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-  "stars": 36934,
+  "stars": 37273,
   "zh": "面向漏洞赏金与红队的 Claude Code 技能包，含数十个技能、斜杠命令和漏洞案例模式"
  },
  "AxiomCodeAI/axiomcodegraph": {
@@ -7143,7 +7170,7 @@
    "2026-11-17/github"
   ],
   "description": "Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode.",
-  "stars": 454,
+  "stars": 463,
   "zh": "本地工作台，让用户与编程 Agent 跨会话共同管理 Claude Code、Codex 等的记忆"
  },
  "anomalyco/browse": {
@@ -7153,7 +7180,7 @@
    "2026-11-17/github"
   ],
   "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
-  "stars": 1369,
+  "stars": 1383,
   "zh": "通过 MCP 服务器和 Chromium 扩展，让 AI Agent 操作用户真实的浏览器"
  },
  "StashDock/StashDock": {
@@ -7165,7 +7192,7 @@
    "2026-11-17/github"
   ],
   "description": "Your AI-native personal context library. Collect, organize and reuse context across AI conversations.",
-  "stars": 1011,
+  "stars": 1017,
   "zh": "本地优先的个人上下文库，收集整理并在不同 AI 对话中复用上下文"
  },
  "Nimbleway/webrouter": {
@@ -7178,7 +7205,7 @@
    "2026-11-17/github"
   ],
   "description": "WebRouter is an open source standard that connects your agent to the web",
-  "stars": 1793,
+  "stars": 1895,
   "zh": "连接 AI Agent 与网络的开放标准，提供网页搜索等联网工具的统一路由"
  },
  "sybil-solutions/inference-optimisation-skill": {
@@ -7191,7 +7218,7 @@
    "2026-11-17/github"
   ],
   "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-  "stars": 3329,
+  "stars": 3343,
   "zh": "指导 Agent 逐步调优本地大模型推理速度的技能，涵盖解码、推测解码与首字延迟"
  },
  "boringmarketer/boring-marketing-skills": {
@@ -7200,7 +7227,7 @@
    "2026-11-17/github"
   ],
   "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-  "stars": 1017,
+  "stars": 1024,
   "zh": "给 AI Agent 用的 31 个营销技能，覆盖调研、文案、SEO、广告与邮件"
  },
  "pugarte7/spanish-top-tech-companies": {
@@ -7209,7 +7236,7 @@
    "2026-11-17/github"
   ],
   "description": "MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma automática.",
-  "stars": 659,
+  "stars": 660,
   "zh": "提供西班牙科技岗位与薪资数据的 MCP 服务，让 Agent 自动投递职位"
  },
  "erkamyaman/rust-anything": {
@@ -7241,7 +7268,7 @@
    "2026-11-17/github"
   ],
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-  "stars": 15591,
+  "stars": 15872,
   "zh": "把 TypeScript、Python、Go 等项目逐块改写为 Rust，并对照原行为验证"
  },
  "vibeprevisbench/vibeprevisbench": {
@@ -7250,7 +7277,7 @@
    "2026-11-17/papers"
   ],
   "description": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender.",
-  "stars": 38,
+  "stars": 39,
   "zh": "评测编程 Agent 在 Blender 中生成 4D 场景能力的基准测试"
  },
  "evanly-gh/SLM_Factory": {
@@ -7297,7 +7324,7 @@
    "2026-11-17/papers"
   ],
   "description": "HEAMS: Holistic Evaluation of Agent Memory Systems. An open framework for evaluating memory systems for AI agents on performance and privacy.",
-  "stars": 13,
+  "stars": 14,
   "zh": "从性能和隐私两方面评测 AI Agent 记忆系统的开放框架"
  },
  "localixai/tokendoctor": {
@@ -7316,7 +7343,7 @@
    "2026-11-17/social"
   ],
   "description": "MCP server that lets AI coding agents in any harness find and message each other: one list, tags, multicast, * bus.",
-  "stars": 31,
+  "stars": 76,
   "zh": "MCP 服务器，让不同环境中的 AI 编程 Agent 互相发现并发送消息"
  },
  "mvanhorn/last30days-skill": {
@@ -7341,7 +7368,7 @@
    "2026-11-18/github"
   ],
   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-  "stars": 82707,
+  "stars": 83119,
   "zh": "按主题跨 Reddit、X、YouTube、HN 等平台检索近期内容并汇总的 Agent 技能"
  },
  "relatedb/relate": {
@@ -7350,7 +7377,7 @@
    "2026-11-18/github"
   ],
   "description": "An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem.",
-  "stars": 784,
+  "stars": 790,
   "zh": "用 Rust 编写、支持 Cypher 的嵌入式本地图数据库，供 Agent 存储记忆"
  },
  "TixXin/Fuyu": {
@@ -7362,12 +7389,13 @@
    "2026-11-18/github"
   ],
   "description": "Fuyu (浮屿) — a lightweight dynamic island for Windows & macOS: message alerts from Telegram, Discord, WhatsApp, QQ and WeChat, Claude Code / Codex status and approvals with alerts to your phone, clipboard history, translation, lyrics, todos and plugins.",
-  "stars": 588,
+  "stars": 590,
   "zh": "Windows 和 macOS 上的灵动岛小组件，聚合消息提醒、Claude Code 状态、剪贴板历史等"
  },
  "bookleme/bookleme": {
   "first_seen": "2026-11-18",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-08/github",
    "2026-12-07/github",
    "2026-12-06/github",
@@ -7375,7 +7403,7 @@
    "2026-11-18/github"
   ],
   "description": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
-  "stars": 565,
+  "stars": 625,
   "zh": "把一本书编译成 Agent Skill，并逐字回验内容忠实度的工具"
  },
  "interfere-inc/landmines": {
@@ -7384,7 +7412,7 @@
    "2026-11-18/github"
   ],
   "description": "Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.",
-  "stars": 882,
+  "stars": 886,
   "zh": "一组 Oxlint 规则，约束 AI 写的代码必须真实实现、不掩盖不稳定测试"
  },
  "mankidev/antialgorithm": {
@@ -7396,7 +7424,7 @@
    "2026-11-18/github"
   ],
   "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
-  "stars": 1324,
+  "stars": 1338,
   "zh": "让 Claude 在起名、创意、海报、界面设计时避开最平庸首选的技能"
  },
  "mjmirza/app-store-compliance": {
@@ -7417,7 +7445,7 @@
    "2026-11-18/github"
   ],
   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-  "stars": 11635,
+  "stars": 11701,
   "zh": "汇总 117 种上架被拒案例与修复方法，提交前检查 App Store 与 Google Play 合规"
  },
  "ash-ding/MAPE": {
@@ -7518,7 +7546,7 @@
    "2026-11-18/social"
   ],
   "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
-  "stars": 19361,
+  "stars": 19507,
   "zh": "把参考视频转成可编辑动态图形，并按品牌套件导出短视频的 Agent 视频工作室"
  },
  "n8n-io/n8n": {
@@ -7527,7 +7555,7 @@
    "2026-11-19/github"
   ],
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 213561,
+  "stars": 213701,
   "zh": "支持可视化编排与自定义代码的工作流自动化平台，内置AI能力和400多种集成"
  },
  "aoci-spec/aoci-code": {
@@ -7536,7 +7564,7 @@
    "2026-11-19/github"
   ],
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code int",
-  "stars": 3273,
+  "stars": 3289,
   "zh": "为代码库和数据库结构建立Git版本化索引，通过MCP为编码Agent提供长期上下文"
  },
  "emilkowalski/skills": {
@@ -7546,7 +7574,7 @@
    "2026-11-19/github"
   ],
   "description": "Skills for Designers and Engineers.",
-  "stars": 64050,
+  "stars": 64415,
   "zh": "面向设计师和工程师的Agent技能集，侧重界面动画与设计工程实践"
  },
  "jackson-cmd/risk-aware-trading-agents": {
@@ -7558,7 +7586,7 @@
    "2026-11-19/github"
   ],
   "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易",
-  "stars": 548,
+  "stars": 550,
   "zh": "在无未来信息泄露的历史行情与新闻上回测美股LLM交易Agent，并支持模拟与实盘交易"
  },
  "dansugc/reverse-engineer-marketing": {
@@ -7567,7 +7595,7 @@
    "2026-11-19/github"
   ],
   "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
-  "stars": 1525,
+  "stars": 1543,
   "zh": "输入一个链接，反查其广告、社媒、SEO与销售漏斗等营销打法并附证据"
  },
  "tim-today/tim-agent": {
@@ -7576,7 +7604,7 @@
    "2026-11-19/github"
   ],
   "description": "Native GUI Terminal Agent & Mobile Vibe Coding Hub for Claude Code, Codex & CLI Agents. Seamless Phone ↔ PC task collaboration over Tailscale & FRP.",
-  "stars": 378,
+  "stars": 414,
   "zh": "为Claude Code等命令行Agent提供图形终端，可通过手机远程协作操控电脑任务"
  },
  "felipebasurto/unslop-ui": {
@@ -7586,7 +7614,7 @@
    "2026-11-19/github"
   ],
   "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
-  "stars": 1125,
+  "stars": 1135,
   "zh": "清除界面文案、图表和仪表盘中的AI腔调与装饰性元素的Agent技能"
  },
  "trypostit/trypost": {
@@ -7595,7 +7623,7 @@
    "2026-11-19/github"
   ],
   "description": "Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer your team will love.",
-  "stars": 1649,
+  "stars": 1655,
   "zh": "可自托管的社交媒体排期发布工具，支持通过MCP或REST API让Agent发帖"
  },
  "Sajib-006/silentguard": {
@@ -7640,7 +7668,7 @@
    "2026-11-19/papers"
   ],
   "description": "Piccolo: 4B, 9B and 27B decision models for agent tool review, context retention and data workflows, with an interactive Arena.",
-  "stars": 88,
+  "stars": 89,
   "zh": "面向Agent工具审批、上下文保留与数据工作流的4B/9B/27B决策模型"
  },
  "brainfish-ai/webcrawl-anything": {
@@ -7671,7 +7699,7 @@
    "2026-11-20/github"
   ],
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-  "stars": 76245,
+  "stars": 76419,
   "zh": "两小时从零训练一个约64M参数的小型语言模型的完整流程"
  },
  "Tracer-Cloud/opensre": {
@@ -7693,7 +7721,7 @@
    "2026-11-20/github"
   ],
   "description": "The open-source agent for CI/CD reliability.",
-  "stars": 18352,
+  "stars": 18357,
   "zh": "面向CI/CD故障的智能体，自动分析告警、定位根因并给出修复建议"
  },
  "miqdadbadjuber/anti-slop": {
@@ -7705,7 +7733,7 @@
    "2026-11-20/github"
   ],
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-  "stars": 11154,
+  "stars": 11199,
   "zh": "给AI编程Agent的规则集，过滤千篇一律的AI味界面、文案和代码"
  },
  "ai-timon/timon": {
@@ -7714,7 +7742,7 @@
    "2026-11-20/github"
   ],
   "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
-  "stars": 956,
+  "stars": 959,
   "zh": "在同一工作台统一调度和编排多个AI编程Agent的智能体工作站"
  },
  "hridaya423/phonedriver": {
@@ -7725,7 +7753,7 @@
    "2026-11-20/github"
   ],
   "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
-  "stars": 477,
+  "stars": 479,
   "zh": "让AI Agent以文本方式读取并操控安卓和苹果手机的MCP服务与命令行"
  },
  "ByteAsk/cli": {
@@ -7736,7 +7764,7 @@
    "2026-11-20/github"
   ],
   "description": "AI coding agent for your terminal, with C/C++ build, debug, sanitizer and profiling tools. A fork of OpenAI Codex CLI.",
-  "stars": 964,
+  "stars": 963,
   "zh": "基于Codex CLI分支的终端编程Agent，内置C/C++构建调试与性能分析工具"
  },
  "onlook-dev/onlook": {
@@ -7745,7 +7773,7 @@
    "2026-11-20/github"
   ],
   "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
-  "stars": 28249,
+  "stars": 28269,
   "zh": "面向设计师的AI可视化设计工具，可直接可视化编辑并生成真实前端代码"
  },
  "asgeirtj/system_prompts_leaks": {
@@ -7754,7 +7782,7 @@
    "2026-11-20/github"
   ],
   "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perple",
-  "stars": 74323,
+  "stars": 74386,
   "zh": "收集ChatGPT、Claude、Gemini等主流聊天机器人被泄露的系统提示词"
  },
  "bookwjitchieni1986/blender-ai-mcp-addon": {
@@ -7803,6 +7831,8 @@
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -7840,7 +7870,7 @@
    "2026-11-21/github"
   ],
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-  "stars": 35472,
+  "stars": 36263,
   "zh": "AI 自主渗透测试系统，由智能体自动执行漏洞挖掘与红队测试（英文翻译版）"
  },
  "heardlabs/heard": {
@@ -7850,7 +7880,7 @@
    "2026-11-21/github"
   ],
   "description": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.",
-  "stars": 1554,
+  "stars": 1656,
   "zh": "在 macOS 上把 Claude Code 和 Codex 的进度用语音朗读，完成、失败或待批准时播报摘要"
  },
  "fendouai/ViralForge": {
@@ -7860,7 +7890,7 @@
    "2026-11-21/github"
   ],
   "description": "Agent-native viral video studio: one-click replicate viral short videos, deconstruct video hooks and scripts into a Viral DNA report, and ship 10 costed variants. Skill + MCP + CLI. Apache-2.0.",
-  "stars": 580,
+  "stars": 581,
   "zh": "拆解爆款短视频的钩子与脚本，生成爆款分析报告并一键复刻出多个带成本的变体"
  },
  "artemnovitckii/claude-animation-skills": {
@@ -7870,7 +7900,7 @@
    "2026-11-21/github"
   ],
   "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.",
-  "stars": 2327,
+  "stars": 2407,
   "zh": "一组 Claude Code 技能，无需素材即可生成低多边形、体素、火柴人等风格的短视频动画"
  },
  "AI4XE/ai4ai": {
@@ -7879,7 +7909,7 @@
    "2026-11-21/github"
   ],
   "description": "Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication and more",
-  "stars": 139,
+  "stars": 133,
   "zh": "让 AI 智能体自我管理的跨平台工具包，支持运行状态查看、上下文续接和自我复制"
  },
  "sun168567/cc-desk-tunnel": {
@@ -7890,7 +7920,7 @@
    "2026-11-21/github"
   ],
   "description": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
-  "stars": 1678,
+  "stars": 1689,
   "zh": "用桌面客户端驱动云端 Claude Code，经反向隧道在本机 Windows 电脑上执行"
  },
  "Illyism/seo-skills": {
@@ -7899,7 +7929,7 @@
    "2026-11-21/github"
   ],
   "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
-  "stars": 2358,
+  "stars": 2362,
   "zh": "30 个面向 AI 编程智能体的 SEO 技能，覆盖技术审计、关键词研究、外链与生成式引擎优化"
  },
  "danielwh2/sprite-stacking": {
@@ -7908,7 +7938,7 @@
    "2026-11-21/github"
   ],
   "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-  "stars": 2121,
+  "stars": 2184,
   "zh": "把四个视角的像素画转换成可旋转的伪 3D 精灵图的智能体技能"
  },
  "Tencent/WeVisForensics": {
@@ -7935,7 +7965,7 @@
    "2026-11-21/papers"
   ],
   "description": "",
-  "stars": 68,
+  "stars": 69,
   "zh": "（推断）名为 Coda 的项目，具体功能不明确"
  },
  "naver-ai/unfinished-bench": {
@@ -7954,7 +7984,7 @@
    "2026-11-21/papers"
   ],
   "description": "",
-  "stars": 209,
+  "stars": 212,
   "zh": "（推断）自动化完成任务的智能体项目，具体功能不明确"
  },
  "eltzanis/SystemOneAgents": {
@@ -8005,7 +8035,7 @@
    "2026-11-22/github"
   ],
   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-  "stars": 7133,
+  "stars": 7203,
   "zh": "先分析 Python、Node、Ruby 程序的性能热点，再借助编码 Agent 把慢函数改写成 Rust 并验证行为一"
  },
  "sybil-solutions/skill-distill": {
@@ -8015,7 +8045,7 @@
    "2026-11-22/github"
   ],
   "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-  "stars": 1409,
+  "stars": 1421,
   "zh": "把一次成功的 Claude Code 或 Codex 会话提炼成技能，让开源模型照做复现任务"
  },
  "INK-Q/agy-fast": {
@@ -8042,7 +8072,7 @@
    "2026-11-22/github"
   ],
   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-  "stars": 5074,
+  "stars": 5227,
   "zh": "为 Google Antigravity 提供 MCP 加速插件，减少模型对话轮次、令牌消耗和上传流量"
  },
  "inevolin/claude-code-usage-analysis": {
@@ -8051,16 +8081,17 @@
    "2026-11-22/github"
   ],
   "description": "Empirical analysis of Claude Code token usage: auto-compaction sweet spots across 8 developer workflows and Claude Desktop vs. CLI overhead",
-  "stars": 175,
+  "stars": 174,
   "zh": "实测分析 Claude Code 的令牌用量，对比不同工作流的自动压缩时机及桌面端与命令行的开销"
  },
  "backnotprop/pstack": {
   "first_seen": "2026-11-22",
   "mentions": [
+   "2026-12-10/github",
    "2026-11-22/github"
   ],
   "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
-  "stars": 6533,
+  "stars": 6687,
   "zh": "为 Claude、Codex 等 AI 编程助手提供一套严谨工程实践的技能与原则"
  },
  "jmanico/grim-prompter": {
@@ -8069,7 +8100,7 @@
    "2026-11-22/github"
   ],
   "description": "Threat modeling for AI coding agents: point Claude Code, Codex or any agent at your repo and get an evidence-traced threat model. 36 architectures, 29 methods, MIT.",
-  "stars": 730,
+  "stars": 731,
   "zh": "让 AI 编程助手扫描代码仓库，生成附带证据链的威胁建模报告"
  },
  "Vaultite/vaultite": {
@@ -8078,7 +8109,7 @@
    "2026-11-22/github"
   ],
   "description": "Own your memories. A fast and local AI native knowledge base, in plain Markdown files. A free and open source Obsidian/Notion alternative",
-  "stars": 267,
+  "stars": 273,
   "zh": "本地优先、以纯 Markdown 文件存储的 AI 原生知识库，可替代 Obsidian 和 Notion"
  },
  "oriliz/agent-crop": {
@@ -8099,7 +8130,7 @@
    "2026-11-22/github"
   ],
   "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
-  "stars": 931,
+  "stars": 944,
   "zh": "桌面端本地优先的 AI 智能体团队，支持多智能体群聊、电脑操控、浏览器和 MCP"
  },
  "a2ui-project/a2ui": {
@@ -8108,7 +8139,7 @@
    "2026-11-22/github"
   ],
   "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-  "stars": 19595,
+  "stars": 19652,
   "zh": "让智能体流式输出界面布局数据，由各平台应用用原生组件渲染的生成式界面框架"
  },
  "gulivan/worker755": {
@@ -8117,7 +8148,7 @@
    "2026-11-22/social"
   ],
   "description": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com",
-  "stars": 263,
+  "stars": 264,
   "zh": "一款浏览器小游戏，AI 经理把你当成它的子智能体来差遣（推断）"
  },
  "pierridotite/mobile-agent-testers": {
@@ -8131,7 +8162,7 @@
    "2026-11-23/github"
   ],
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-  "stars": 4173,
+  "stars": 4277,
   "zh": "在 GitHub 免费 Runner 上并行启动多台模拟手机，由 Claude Code 代理自动探测流程、翻译、布局和"
  },
  "staryone/motlab": {
@@ -8140,7 +8171,7 @@
    "2026-11-23/github"
   ],
   "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
-  "stars": 705,
+  "stars": 714,
   "zh": "用代码描述画布场景，在无头 Chrome 中通过 WebCodecs 渲染成视频，并配有审阅查看器和代理技能"
  },
  "Sunghwan0112/spritecast": {
@@ -8149,7 +8180,7 @@
    "2026-11-23/github"
   ],
   "description": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
-  "stars": 648,
+  "stars": 650,
   "zh": "Claude Code 插件，按游戏的镜头角度和美术风格生成道具、八方向行走角色等游戏精灵图"
  },
  "codepawl/crucible": {
@@ -8158,7 +8189,7 @@
    "2026-11-23/github"
   ],
   "description": "3D engine that AI agents drive",
-  "stars": 1164,
+  "stars": 1168,
   "zh": "可由 AI 代理直接操控的 3D 引擎，支持 WebGPU 渲染与路径追踪"
  },
  "trina-app/trina-ax": {
@@ -8167,7 +8198,7 @@
    "2026-11-23/github"
   ],
   "description": "Set up Claude Code once. Your whole company gets it. Self-hosted Claude Code and Codex with your company files, team skills, MCP, shared AI sessions and per-person folder permissions.",
-  "stars": 520,
+  "stars": 522,
   "zh": "自托管的 Claude Code 与 Codex 团队工作台，支持公司文件、共享技能、会话和按人分配的目录权限"
  },
  "google-gemini/gemini-api-cli": {
@@ -8181,7 +8212,7 @@
    "2026-11-23/github"
   ],
   "description": "An (experimental) CLI for the Gemini API",
-  "stars": 5037,
+  "stars": 5089,
   "zh": "用于调用 Gemini API 的实验性命令行工具"
  },
  "everyinfra/everyinfra-agent-plugins": {
@@ -8191,7 +8222,7 @@
    "2026-11-23/github"
   ],
   "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 816 data APIs across 114 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
-  "stars": 1487,
+  "stars": 1539,
   "zh": "为 AI 编程代理提供 MCP 服务，调用 TikTok、亚马逊、小红书等上百个平台的数据抓取接口"
  },
  "kulibinai/millbill": {
@@ -8209,7 +8240,7 @@
    "2026-11-23/papers"
   ],
   "description": "Off-Policy Consolidation of Long-Horizon RL Experts",
-  "stars": 44,
+  "stars": 49,
   "zh": "把多个长程强化学习专家的经验通过离策略方式整合为单一策略的研究代码"
  },
  "Aayush-Marasini/WeightBench": {
@@ -8282,7 +8313,7 @@
    "2026-11-24/github"
   ],
   "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and e",
-  "stars": 5118,
+  "stars": 5123,
   "zh": "在浏览器中编辑文档、表格、演示和PDF，并让AI助手直接修改Office文件的办公套件"
  },
  "cloveric/tarobird": {
@@ -8293,7 +8324,7 @@
    "2026-11-24/github"
   ],
   "description": "Codex, Claude Code, DeepSeek and other agent CLIs on your computer, together in one desktop & mobile IM. Work and vibe code with AI agents, built for everyday people. Resume CLI sessions on your phone. 12 chats side by side. Multi-Bot groups and workflows. Goals split into tasks. Bots message each o",
-  "stars": 540,
+  "stars": 571,
   "zh": "把本机的Codex、Claude Code等智能体命令行集中到桌面和手机聊天界面中统一使用"
  },
  "CursorTouch/Windows-MCP": {
@@ -8302,7 +8333,7 @@
    "2026-11-24/github"
   ],
   "description": "MCP Server for Computer Use in Windows",
-  "stars": 12662,
+  "stars": 12743,
   "zh": "让AI通过MCP协议操控Windows桌面，实现自动化电脑操作的服务端"
  },
  "wzyn20051216/solidworks-automation-skill": {
@@ -8311,7 +8342,7 @@
    "2026-11-24/github"
   ],
   "description": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
-  "stars": 3130,
+  "stars": 3156,
   "zh": "让AI智能体通过技能和MCP工具自动操作SolidWorks、AutoCAD等CAD软件"
  },
  "LitaoGuo/How-Self-Evolution-Reshapes-Skills": {
@@ -8348,7 +8379,7 @@
    "2026-11-24/papers"
   ],
   "description": "Official implementation of Embo-Harness.",
-  "stars": 89,
+  "stars": 90,
   "zh": "面向具身智能体的评测与运行框架的官方实现（推断）"
  },
  "OpenDCAI/GameFactory-3A": {
@@ -8360,7 +8391,7 @@
    "2026-11-24/papers"
   ],
   "description": "A comprehensive open-source 3A game-generation skill and asset framework.",
-  "stars": 1735,
+  "stars": 1829,
   "zh": "用于生成3A游戏资源的技能与素材框架，涵盖图像、音频、动作和三维模型"
  },
  "Arist12/SWE-Gym-Verified": {
@@ -8380,7 +8411,7 @@
    "2026-11-25/github"
   ],
   "description": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
-  "stars": 457,
+  "stars": 475,
   "zh": "在安卓手机本机运行 AI 编程 Agent 的原生图形界面，无需电脑和终端"
  },
  "jiangmuran/vibepanel": {
@@ -8398,7 +8429,7 @@
    "2026-11-25/github"
   ],
   "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
-  "stars": 3980,
+  "stars": 4037,
   "zh": "面向前线部署工程（FDE）场景、可插拔组件的 Agent 运行框架（推断）"
  },
  "Developing-Gamer/agent-sim": {
@@ -8407,7 +8438,7 @@
    "2026-11-25/github"
   ],
   "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
-  "stars": 709,
+  "stars": 717,
   "zh": "在 Linux 上为 AI Agent 提供 iOS 模拟器，用于移动应用测试"
  },
  "ffroliva/gflow-cli": {
@@ -8417,7 +8448,7 @@
    "2026-11-25/github"
   ],
   "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
-  "stars": 1845,
+  "stars": 1982,
   "zh": "通过 MCP 和命令行调用 Google Flow，生成 Veo 3.1 视频与 Imagen 图像"
  },
  "erkamyaman/safe-anything": {
@@ -8426,7 +8457,7 @@
    "2026-11-25/github"
   ],
   "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-  "stars": 1076,
+  "stars": 1111,
   "zh": "用 Rust 编写的漏洞扫描器，检测 XSS、SQL 注入、密钥泄露和依赖 CVE"
  },
  "erkamyaman/rea-games": {
@@ -8436,7 +8467,7 @@
    "2026-11-25/github"
   ],
   "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-  "stars": 752,
+  "stars": 780,
   "zh": "逆向分析游戏并用任意引擎重写，逐帧验证重写版与原版行为一致"
  },
  "ChenYX24/MMMem": {
@@ -8478,7 +8509,7 @@
    "2026-11-26/github"
   ],
   "description": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
-  "stars": 380,
+  "stars": 394,
   "zh": "Google Antigravity 插件，优化缓存命中、监控上下文用量并恢复崩溃会话以节省 token"
  },
  "superdesigndev/treg": {
@@ -8488,7 +8519,7 @@
    "2026-11-26/github"
   ],
   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-  "stars": 10594,
+  "stars": 10640,
   "zh": "面向 Agent 工具的统一接入与密钥管理代理，类似工具版 OpenRouter"
  },
  "t8y2/dbx": {
@@ -8498,7 +8529,7 @@
    "2026-11-26/github"
   ],
   "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-  "stars": 32809,
+  "stars": 32903,
   "zh": "轻量跨平台数据库客户端，支持百余种数据库，内置 AI 助手、MCP 服务与命令行"
  },
  "OpenVulcan/vulcan-code": {
@@ -8516,7 +8547,7 @@
    "2026-11-26/github"
   ],
   "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
-  "stars": 828,
+  "stars": 833,
   "zh": "把任意主题、文档、代码库或网址一键生成一分钟讲解视频的 Agent 技能"
  },
  "Moh4696/inkworks-skill": {
@@ -8525,7 +8556,7 @@
    "2026-11-26/github"
   ],
   "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-  "stars": 941,
+  "stars": 967,
   "zh": "让 Agent 生成工程图纸风格、可交互的 3D 原理讲解网页的技能"
  },
  "nexu-io/opengame": {
@@ -8541,7 +8572,7 @@
    "2026-11-26/github"
   ],
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-  "stars": 6446,
+  "stars": 6577,
   "zh": "把编程 Agent 变成 AI 游戏工作室，生成 3D 和小游戏并发布到微信、抖音等平台"
  },
  "SuJQ0722/NightWatch": {
@@ -8645,12 +8676,13 @@
    "2026-11-26/papers"
   ],
   "description": "Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen",
-  "stars": 2973,
+  "stars": 2977,
   "zh": "面向 Agent 与机器人的实时交互式长视频生成与世界模型"
  },
  "StockGorilla/skill-scan": {
   "first_seen": "2026-11-26",
   "mentions": [
+   "2026-12-10/social",
    "2026-12-09/social",
    "2026-11-27/social",
    "2026-11-26/social"
@@ -8672,7 +8704,7 @@
    "2026-11-27/github"
   ],
   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-  "stars": 3463,
+  "stars": 3507,
   "zh": "检测并修复移动端、网页应用中带有AI痕迹的界面与交互设计的智能体技能"
  },
  "brucewang123456789/Voder": {
@@ -8686,7 +8718,7 @@
    "2026-11-27/github"
   ],
   "description": "Voder is an open-source coding agent for software engineering, built by the VeriLoop Team with support from Tsinghua SIGS Intelligent Robotics Laboratory. VeriLoop-Governed Recurrence (VGR) separates proposals from independent verification and commit authorization to study safe recursive self-improv",
-  "stars": 415,
+  "stars": 419,
   "zh": "将方案提出与独立验证、提交授权分离，研究安全递归自我改进的软件工程编程智能体"
  },
  "vercel/board": {
@@ -8695,7 +8727,7 @@
    "2026-11-27/github"
   ],
   "description": "A message board for agents. Channels, threads, and tasks for your team and its coding agents.",
-  "stars": 564,
+  "stars": 572,
   "zh": "为团队与编程智能体提供频道、讨论串和任务管理的智能体留言板"
  },
  "JimLiu/open-artifact": {
@@ -8719,7 +8751,7 @@
    "2026-11-27/github"
   ],
   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-  "stars": 5110,
+  "stars": 5174,
   "zh": "用Python脚本代用户向数据经纪商批量发送个人信息退出与删除请求"
  },
  "secfoo-com/secfoo": {
@@ -8728,7 +8760,7 @@
    "2026-11-27/github"
   ],
   "description": "AI security review CLI: SAST, secret scanning, SCA, threat modeling and architecture review with Claude Code, Copilot, Codex, Gemini, Cursor or an API key. Reads your design docs, Confluence and Jira through MCP. SARIF output for CI.",
-  "stars": 1102,
+  "stars": 1104,
   "zh": "借助AI编程助手做代码扫描、密钥检测、威胁建模和架构评审的安全审查命令行工具"
  },
  "Kling-Keye/VibeVideoAgent": {
@@ -8758,7 +8790,7 @@
    "2026-11-27/papers"
   ],
   "description": "[NeurIPS 2026] OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-  "stars": 133,
+  "stars": 134,
   "zh": "评测通用电脑操控智能体在跨平台长流程任务中表现的基准"
  },
  "ghost233lism/StateWeaver": {
@@ -8768,7 +8800,7 @@
    "2026-11-27/papers"
   ],
   "description": "Official code for StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-  "stars": 161,
+  "stars": 162,
   "zh": "通过多智能体协调故事状态转换来生成长时序视频的研究代码"
  },
  "zhouxiaoka/autoclip": {
@@ -8777,7 +8809,7 @@
    "2026-11-27/social"
   ],
   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-  "stars": 23577,
+  "stars": 23710,
   "zh": "把播客、访谈等长视频自动剪成短视频并生成字幕、封面和文案的本地桌面工具"
  },
  "DeadInternetStudios/100x-engineer-skill": {
@@ -8792,7 +8824,7 @@
    "2026-11-28/github"
   ],
   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-  "stars": 5824,
+  "stars": 6007,
   "zh": "让 AI 编程 Agent 把提示词转成经形式化验证、可用于生产的代码的技能"
  },
  "google/agentmesh": {
@@ -8801,7 +8833,7 @@
    "2026-11-28/github"
   ],
   "description": "Agent Mesh",
-  "stars": 1911,
+  "stars": 1916,
   "zh": "面向 AI 智能体的 P2P 网状网络，支持 A2A 与 MCP 协议并保障通信安全（推断）"
  },
  "openBitFun/OpenBitFun": {
@@ -8810,7 +8842,7 @@
    "2026-11-28/github"
   ],
   "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
-  "stars": 4739,
+  "stars": 4798,
   "zh": "Rust 编写的高性能 Agent 运行时，配桌面应用，可写代码也能处理通用任务"
  },
  "skyelan1999/aide": {
@@ -8819,7 +8851,7 @@
    "2026-11-28/github"
   ],
   "description": "Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep your files, tools, and reviewable changes in one place.",
-  "stars": 523,
+  "stars": 529,
   "zh": "可自托管的 AI 开发工作区，自带模型，用智能体、插件和 MCP 自动化编码流程"
  },
  "chaw1/datakeel": {
@@ -8829,7 +8861,7 @@
    "2026-11-28/github"
   ],
   "description": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
-  "stars": 608,
+  "stars": 620,
   "zh": "本地优先的数据工作台，管理可审计的 AI 数据集与业务指标血缘，并由人审批 MCP 智能体"
  },
  "akira-init1/ChannelTerm": {
@@ -8849,7 +8881,7 @@
    "2026-11-28/github"
   ],
   "description": "A privacy-first local coding agent that consults frontier AI models without exposing your source code.",
-  "stars": 553,
+  "stars": 561,
   "zh": "本地编码智能体，向前沿大模型求助时不暴露源代码，保护代码隐私"
  },
  "moorcheh-ai/memanto-benchmark": {
@@ -8879,7 +8911,7 @@
    "2026-11-28/papers"
   ],
   "description": "Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat.",
-  "stars": 176,
+  "stars": 183,
   "zh": "让编码智能体根据照片、视频或小说自动生成并测试游戏 Mod，把素材变成可玩世界"
  },
  "kaiknower/RoboEvo2": {
@@ -8897,6 +8929,7 @@
   "mentions": [
    "2026-W49/weekly",
    "2026-W48/weekly",
+   "2026-12-10/social",
    "2026-12-09/social",
    "2026-12-08/social",
    "2026-12-07/social",
@@ -8921,7 +8954,7 @@
    "2026-11-28/social"
   ],
   "description": "Prospero coding harness",
-  "stars": 341,
+  "stars": 342,
   "zh": "Prospero 编码测试框架（推断）"
  },
  "cognivore/millenium-nutcracker": {
@@ -8944,7 +8977,7 @@
    "2026-11-29/github"
   ],
   "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39",
-  "stars": 2885,
+  "stars": 2895,
   "zh": "把多语言多仓库代码解析成图谱，供AI编程助手按需检索以省token"
  },
  "obsidianmd/obsidian-skills": {
@@ -8953,7 +8986,7 @@
    "2026-11-29/github"
   ],
   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-  "stars": 57582,
+  "stars": 57845,
   "zh": "教AI智能体使用Obsidian及Markdown、Bases、JSON Canvas等格式的技能包"
  },
  "talgent-work/workbench": {
@@ -8974,7 +9007,7 @@
    "2026-11-29/github"
   ],
   "description": "DeepSeek Harness 的多智能体协作插件，支持智能体持续工作、共享知识、直接通信和独立审查。 Multi-agent collaboration for DeepSeek Harness: persistent agents, shared knowledge, direct communication, and independent review.",
-  "stars": 525,
+  "stars": 543,
   "zh": "DeepSeek Harness的多智能体协作插件，支持共享知识、直接通信与独立审查"
  },
  "clipy-recorder/clipy": {
@@ -8984,7 +9017,7 @@
    "2026-11-29/github"
   ],
   "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-  "stars": 2257,
+  "stars": 2299,
   "zh": "边录屏边讲解的AI原生录屏工具，录制内容可同时供人和AI智能体读取"
  },
  "sol1560/Captae": {
@@ -8994,7 +9027,7 @@
    "2026-11-29/github"
   ],
   "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-  "stars": 2309,
+  "stars": 2348,
   "zh": "跨平台本地媒体下载与媒体库工具，带浏览器扩展并可供AI助手通过MCP调用"
  },
  "THUSI-Lab/GameDojo": {
@@ -9003,7 +9036,7 @@
    "2026-11-29/papers"
   ],
   "description": "A benchmark for evaluating interactive agents in real-time and time-paused modes across 120 boss encounters in 20 game environments.",
-  "stars": 27,
+  "stars": 28,
   "zh": "在20个游戏环境的120场Boss战中评测交互式智能体的基准"
  },
  "ORO-AI/smb-bench": {
@@ -9040,7 +9073,7 @@
    "2026-11-29/social"
   ],
   "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
-  "stars": 3593,
+  "stars": 3620,
   "zh": "把Antigravity智能体的推理、执行与编排能力带到终端的命令行工具"
  },
  "webbrain-one/webbrain": {
@@ -9049,7 +9082,7 @@
    "2026-11-29/social"
   ],
   "description": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 ",
-  "stars": 1873,
+  "stars": 1876,
   "zh": "可在Chrome和Firefox中运行的AI浏览器智能体扩展"
  },
  "mocasus/unprompted": {
@@ -9058,7 +9091,7 @@
    "2026-11-30/github"
   ],
   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-  "stars": 719,
+  "stars": 724,
   "zh": "给AI编程代理用的网页设计规则与UI检查器，避免生成千篇一律的界面"
  },
  "KevRojo/Dulus": {
@@ -9069,7 +9102,7 @@
    "2026-11-30/github"
   ],
   "description": "Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers throu",
-  "stars": 2391,
+  "stars": 2390,
   "zh": "带持久记忆和多代理圆桌讨论的AI助手，支持桌面、网页、命令行和Telegram"
  },
  "CloakHQ/CloakBrowser": {
@@ -9079,7 +9112,7 @@
    "2026-11-30/github"
   ],
   "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-  "stars": 35744,
+  "stars": 35783,
   "zh": "源码级修改指纹的隐身版Chromium，可直接替换Playwright以绕过机器人检测"
  },
  "beita6969/BaseRSI": {
@@ -9089,7 +9122,7 @@
    "2026-11-30/papers"
   ],
   "description": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-  "stars": 70,
+  "stars": 71,
   "zh": "让视觉语言模型无需训练、通过内化调用框架实现递归自我改进的研究项目"
  },
  "Dpro-at/Girru": {
@@ -9099,7 +9132,7 @@
    "2026-12-01/github"
   ],
   "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
-  "stars": 2014,
+  "stars": 2017,
   "zh": "支持本地或远程大模型、注重隐私的桌面 AI 助手，带加密记忆存储"
  },
  "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
@@ -9111,7 +9144,7 @@
    "2026-12-01/github"
   ],
   "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-  "stars": 811,
+  "stars": 835,
   "zh": "用类器官神经记录信号引导 LLM 智能体，在 Godot 生存游戏中做强化学习"
  },
  "matheusmongarde/garimpo": {
@@ -9120,7 +9153,7 @@
    "2026-12-01/github"
   ],
   "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
-  "stars": 482,
+  "stars": 489,
   "zh": "从谷歌地图找商家，自动生成预览网站、WhatsApp 沟通并收款的获客工具"
  },
  "WeWorker/WeWorker": {
@@ -9132,12 +9165,13 @@
    "2026-12-01/github"
   ],
   "description": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
-  "stars": 1181,
+  "stars": 1185,
   "zh": "能在网页上执行邮件、购物、社交等真实操作的桌面 AI 智能体"
  },
  "KettuAI/Kettu": {
   "first_seen": "2026-12-01",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -9146,7 +9180,7 @@
    "2026-12-01/github"
   ],
   "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-  "stars": 605,
+  "stars": 691,
   "zh": "在同一窗口并排使用 Claude Code、Codex 等多种编程智能体的桌面应用"
  },
  "anthropics/claude-code-playground": {
@@ -9155,7 +9189,7 @@
    "2026-12-01/github"
   ],
   "description": "",
-  "stars": 1590,
+  "stars": 1597,
   "zh": "用于试验和演示 Claude Code 的练习仓库（推断）"
  },
  "jackulau/coding.sh": {
@@ -9164,7 +9198,7 @@
    "2026-12-01/github"
   ],
   "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
-  "stars": 496,
+  "stars": 535,
   "zh": "本地优先的智能体可观测与评测工具，记录编程智能体的操作与花费"
  },
  "bex-co/bex": {
@@ -9173,7 +9207,7 @@
    "2026-12-01/github"
   ],
   "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
-  "stars": 1891,
+  "stars": 1946,
   "zh": "可自托管的 Render 替代品，推送 Git 后自动构建并部署，支持智能体操作"
  },
  "scenario-labs/blender-plugin": {
@@ -9182,7 +9216,7 @@
    "2026-12-01/github"
   ],
   "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
-  "stars": 1924,
+  "stars": 1934,
   "zh": "在 Blender 视口中生成 AI 图像、视频、3D 和材质的插件，含本地 MCP 服务"
  },
  "LiberCoders/Maco-RL": {
@@ -9211,7 +9245,7 @@
    "2026-12-01/papers"
   ],
   "description": "",
-  "stars": 27,
+  "stars": 29,
   "zh": "面向智能体技能的相关项目，具体功能不详（推断）"
  },
  "XMUDeepLIT/G-Skill": {
@@ -9248,7 +9282,7 @@
    "2026-12-01/papers"
   ],
   "description": "Lean-as-policy",
-  "stars": 44,
+  "stars": 45,
   "zh": "把 Lean 形式化证明当作策略来使用的研究项目（推断）"
  },
  "trxcc/SRE": {
@@ -9298,7 +9332,7 @@
    "2026-12-01/papers"
   ],
   "description": "Game agent harness and infra with asynchronous high-frequency Policy inference",
-  "stars": 126,
+  "stars": 127,
   "zh": "支持异步高频策略推理的游戏智能体运行框架与基础设施"
  },
  "Orkas-AI/Orkas-VideoStudio": {
@@ -9307,7 +9341,7 @@
    "2026-12-02/github"
   ],
   "description": "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.",
-  "stars": 601,
+  "stars": 611,
   "zh": "让 Claude Code 等编程 Agent 剪辑素材、做动效、配旁白字幕并渲染成片"
  },
  "avenoxai/avenoxbeyin": {
@@ -9316,7 +9350,7 @@
    "2026-12-02/github"
   ],
   "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md",
-  "stars": 1182,
+  "stars": 1204,
   "zh": "用 Obsidian 加 Claude Code 搭建带跨会话持久记忆的 AI 第二大脑"
  },
  "itsthecsguy/ratchet": {
@@ -9327,12 +9361,14 @@
    "2026-12-02/github"
   ],
   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-  "stars": 491,
+  "stars": 508,
   "zh": "把 CLAUDE.md、SKILL.md 里的约束转成可确定检查的规则，类似技能的类型检查器"
  },
  "hindsightai/hindsight": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -9342,7 +9378,7 @@
    "2026-12-02/github"
   ],
   "description": "Hindsight: Agent Memory That Learns",
-  "stars": 67978,
+  "stars": 69431,
   "zh": "为 AI Agent 提供可从经验中学习的长期记忆系统"
  },
  "blotato/contentskills": {
@@ -9351,7 +9387,7 @@
    "2026-12-02/github"
   ],
   "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
-  "stars": 603,
+  "stars": 638,
   "zh": "给 AI Agent 的内容技能包，可做视频剪辑、写脚本并发布到社交媒体"
  },
  "viticci/MacRemote": {
@@ -9360,7 +9396,7 @@
    "2026-12-02/github"
   ],
   "description": "A permission-based MCP host app to give your Mac's local tools and MCPs to any cloud agent.",
-  "stars": 393,
+  "stars": 396,
   "zh": "基于权限控制的 MCP 宿主应用，把 Mac 本地工具开放给云端 Agent"
  },
  "Tasihi89/vibe-learning": {
@@ -9371,7 +9407,7 @@
    "2026-12-02/github"
   ],
   "description": "问一句，AI 边讲边画一张图讲给你听。在你自己的 Mac 上运行，用你自己的 Claude Code。",
-  "stars": 832,
+  "stars": 846,
   "zh": "在本机调用 Claude Code，提问后边讲解边画图帮你理解知识"
  },
  "notinferred/keypaste": {
@@ -9382,7 +9418,7 @@
    "2026-12-02/github"
   ],
   "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
-  "stars": 1799,
+  "stars": 1856,
   "zh": "基于 KeePass 文件的本地密钥管理器，免 .env 运行应用并按授权给 Agent 密钥"
  },
  "sherwinvishesh/clara": {
@@ -9391,7 +9427,7 @@
    "2026-12-02/github"
   ],
   "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-  "stars": 1002,
+  "stars": 1005,
   "zh": "面向编程 Agent 团队的项目管理工具，看板以 Markdown 存于仓库中"
  },
  "dickwu/apple-design-skill": {
@@ -9402,13 +9438,14 @@
    "2026-12-02/github"
   ],
   "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
-  "stars": 7347,
+  "stars": 7579,
   "zh": "依据苹果 HIG 审查跨平台应用界面与交互设计的 Agent 技能"
  },
  "microsoft/FreeHand": {
   "first_seen": "2026-12-02",
   "mentions": [
    "2026-W49/weekly",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -9426,7 +9463,7 @@
    "2026-12-02/papers"
   ],
   "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than m",
-  "stars": 9109,
+  "stars": 9667,
   "zh": "微软的 FreeHand 项目，具体功能不详（推断）"
  },
  "XMUDeepLIT/Self-Context": {
@@ -9460,7 +9497,7 @@
    "2026-12-02/papers"
   ],
   "description": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
-  "stars": 68,
+  "stars": 77,
   "zh": "面向医疗 AI Agent 的开放组件生态，可发现能力、搭建并改进智能体"
  },
  "microsoft/EnvOpt": {
@@ -9470,7 +9507,7 @@
    "2026-12-02/papers"
   ],
   "description": "EnvOpt improves an agent policy by building the training environments it needs. A data agent maps the policy's failures, plans and builds targeted tool-use environments, trains the policy with online RL, and repeats. On Qwen3-4B it gains +16.2 points on average across τ²-Bench, BFCL-v4 and AppWorld.",
-  "stars": 39,
+  "stars": 43,
   "zh": "微软的环境优化相关项目，具体功能不详（推断）"
  },
  "wrong-nebula/forma": {
@@ -9494,6 +9531,7 @@
   "first_seen": "2026-12-03",
   "mentions": [
    "2026-W49/weekly",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/social",
    "2026-12-08/github",
@@ -9507,7 +9545,7 @@
    "2026-12-03/github"
   ],
   "description": "The Open Standard for Generative UI",
-  "stars": 21981,
+  "stars": 22365,
   "zh": "面向生成式界面的开放标准，让 AI Agent 能动态生成并渲染 UI 组件"
  },
  "Continuum-AI-Corp/Orca-AI-Incident-Archive": {
@@ -9517,7 +9555,7 @@
    "2026-12-03/github"
   ],
   "description": "An open database of real-world AI agent incidents.",
-  "stars": 1023,
+  "stars": 1024,
   "zh": "收录真实发生的 AI Agent 事故案例的公开数据库，用于安全研究与分析"
  },
  "andrewngcanton-gif/MCP-SuperAssistant-G": {
@@ -9530,7 +9568,7 @@
    "2026-12-03/github"
   ],
   "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-  "stars": 712,
+  "stars": 740,
   "zh": "通过 MCP 把 Gemini 网页版和 AI Studio 变成可读写本地项目、执行命令的编码 Agent"
  },
  "ankurmans/caldrin-search-oss": {
@@ -9540,7 +9578,7 @@
    "2026-12-03/github"
   ],
   "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-  "stars": 646,
+  "stars": 677,
   "zh": "带 MCP 服务的 SEO 与 AI 可见度平台，可用自有密钥自托管在 Cloudflare 上"
  },
  "flyhero/antumi": {
@@ -9552,7 +9590,7 @@
    "2026-12-03/github"
   ],
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-  "stars": 1145,
+  "stars": 1183,
   "zh": "多 Agent 工作台，可统一调度 Claude Code、Codex 等，显示额度并支持并行任务与协作"
  },
  "real2worlds2real/real2worlds2real": {
@@ -9561,7 +9599,7 @@
    "2026-12-03/papers"
   ],
   "description": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-  "stars": 299,
+  "stars": 308,
   "zh": "面向机器人操作的 Agent 式真实到仿真再到真实框架，可自我改进地缩小仿真差距"
  },
  "Einsia/InsightPro": {
@@ -9573,7 +9611,7 @@
    "2026-12-03/papers"
   ],
   "description": "",
-  "stars": 111,
+  "stars": 112,
   "zh": "名称暗示用于数据洞察分析的工具（推断）"
  },
  "InternLM/Sage-Interaction": {
@@ -9582,7 +9620,7 @@
    "2026-12-03/papers"
   ],
   "description": "",
-  "stars": 127,
+  "stars": 130,
   "zh": "名称暗示与 Sage 智能体交互相关的项目（推断）"
  },
  "SeerRay-Lab/TAE-Bench": {
@@ -9622,12 +9660,13 @@
    "2026-12-03/social"
   ],
   "description": "Truss is a programming language designed for agent-written software",
-  "stars": 884,
+  "stars": 897,
   "zh": "专为 Agent 编写软件而设计的编程语言"
  },
  "wzc520pyfm/open-intelligent-ui": {
   "first_seen": "2026-12-04",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
@@ -9636,7 +9675,7 @@
    "2026-12-04/github"
   ],
   "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-  "stars": 562,
+  "stars": 598,
   "zh": "无需组件目录，让大模型基于 UI SDK 与 DESIGN.md 直接生成界面页面"
  },
  "Flitternie/agent-workspace": {
@@ -9646,7 +9685,7 @@
    "2026-12-04/github"
   ],
   "description": "A desktop app for managing parallel agents, side by side. Works with your own subscriptions.",
-  "stars": 496,
+  "stars": 503,
   "zh": "并排管理多个并行运行的 AI Agent 的桌面应用，可使用自己的订阅"
  },
  "filtalgo/Filtmall-Shopping-Skill": {
@@ -9655,7 +9694,7 @@
    "2026-12-04/github"
   ],
   "description": "Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales.",
-  "stars": 846,
+  "stars": 851,
   "zh": "供 Agent 使用的购物技能，提供同款比价凭证、下单、物流与售后服务"
  },
  "obielin/skillshield": {
@@ -9665,7 +9704,7 @@
    "2026-12-04/github"
   ],
   "description": "Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns before you install",
-  "stars": 356,
+  "stars": 365,
   "zh": "在安装前扫描 AI Agent 技能，识别提示注入、数据外泄和恶意载荷"
  },
  "corvo-technology/corvo-nfse": {
@@ -9674,7 +9713,7 @@
    "2026-12-04/github"
   ],
   "description": "Open-source API to issue Brazilian invoices (NFS-e, NF-e and NFC-e). Self-hosted or cloud, with REST, webhooks and an MCP server for AI agents.",
-  "stars": 527,
+  "stars": 536,
   "zh": "开具巴西电子发票（NFS-e、NF-e、NFC-e）的 API，支持自托管和 MCP"
  },
  "scrolltide/ai-studio-skill": {
@@ -9684,7 +9723,7 @@
    "2026-12-04/github"
   ],
   "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-  "stars": 888,
+  "stars": 1132,
   "zh": "Claude 技能，用于制作滚动动画、视差分层和自绘路径效果的网页"
  },
  "localixai/localix-code": {
@@ -9713,7 +9752,7 @@
    "2026-12-04/github"
   ],
   "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-  "stars": 206,
+  "stars": 200,
   "zh": "Rust 编写的 kiri 终端 Agent 的扩展分支，增加模型支持与记忆插件"
  },
  "Beingmogutter/t3code-extended": {
@@ -9757,7 +9796,7 @@
    "2026-12-04/papers"
   ],
   "description": "Offical Repository of “Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning”",
-  "stars": 144,
+  "stars": 146,
   "zh": "用强化学习高效提升大模型操控机器人能力的 Neso 论文官方代码"
  },
  "TokenWave-AI/NL2Repo-Pro": {
@@ -9766,7 +9805,7 @@
    "2026-12-05/papers",
    "2026-12-04/papers"
   ],
-  "description": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature ",
+  "description": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
   "stars": 5,
   "zh": "按功能逐项评测大模型开发多语言生产级代码库能力的基准"
  },
@@ -9804,6 +9843,7 @@
  "Shadow-Weave/PMM": {
   "first_seen": "2026-12-04",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-09/papers",
    "2026-12-08/papers",
    "2026-12-07/papers",
@@ -9823,7 +9863,7 @@
    "2026-12-04/papers"
   ],
   "description": "",
-  "stars": 1849,
+  "stars": 1958,
   "zh": "Lumine 研究团队的第二代项目，具体功能不明（推断）"
  },
  "allenai/dr-tulu2": {
@@ -9833,7 +9873,7 @@
    "2026-12-04/papers"
   ],
   "description": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-  "stars": 104,
+  "stars": 105,
   "zh": "通过扩展模拟环境来训练深度研究 Agent 的 DR Tulu 2 项目"
  },
  "NebuSec/ArtexPot": {
@@ -9845,7 +9885,7 @@
    "2026-12-04/social"
   ],
   "description": "Honeypots that hack the hacking agent back",
-  "stars": 1287,
+  "stars": 1365,
   "zh": "能反向攻击入侵 Agent 的蜜罐，用来对付自动化黑客 Agent"
  },
  "Infisical/infisical": {
@@ -9857,19 +9897,21 @@
    "2026-12-05/github"
   ],
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-  "stars": 33476,
+  "stars": 33607,
   "zh": "统一管理密钥、证书和访问权限的平台，也用于保护 AI Agent 的凭据"
  },
  "BitterSecurity/Decepticon": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github",
    "2026-12-05/github"
   ],
   "description": "Autonomous Hacking Agent for Red Team",
-  "stars": 9665,
+  "stars": 10482,
   "zh": "面向红队的自主黑客 Agent，可自动完成渗透测试与漏洞利用"
  },
  "karpathy/autoresearch": {
@@ -9878,18 +9920,19 @@
    "2026-12-05/github"
   ],
   "description": "AI agents running research on single-GPU nanochat training automatically",
-  "stars": 101769,
+  "stars": 101884,
   "zh": "让 AI Agent 在单卡 GPU 上自动开展 nanochat 训练研究实验"
  },
  "meka-im/google-trends-for-agent": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-08/github",
    "2026-12-06/github",
    "2026-12-05/github"
   ],
   "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-  "stars": 443,
+  "stars": 478,
   "zh": "供 AI Agent 通过命令行和 MCP 查询校准后的谷歌搜索热度，可替代 pytrends"
  },
  "okimesem1983/blender-ai-mcp-addon": {
@@ -9905,10 +9948,11 @@
  "Aaryan1524/Visualize": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-05/github"
   ],
   "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-  "stars": 1477,
+  "stars": 1567,
   "zh": "把一句话需求变成可逐步演示、带语音讲解和互动练习的可视化讲解 Agent 技能"
  },
  "DANG-ai/ScreenSpot-Efficiency-Code": {
@@ -9926,7 +9970,7 @@
    "2026-12-05/papers"
   ],
   "description": "USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation",
-  "stars": 302,
+  "stars": 309,
   "zh": "以程序化方式生成带关节的 3D 资产，用于仿真的几何一致建模"
  },
  "yanghyeonseo/GPL": {
@@ -9950,6 +9994,7 @@
  "joykirat18/Tmin": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-07/papers",
    "2026-12-05/papers"
   ],
@@ -9963,7 +10008,7 @@
    "2026-12-05/papers"
   ],
   "description": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-  "stars": 40,
+  "stars": 41,
   "zh": "用 Agent 重建完整且可拆分为独立物体的 3D 环境"
  },
  "openai/mcpfs": {
@@ -9977,7 +10022,7 @@
    "2026-12-05/social"
   ],
   "description": "MCP Filesystem Tools",
-  "stars": 3528,
+  "stars": 3656,
   "zh": "通过 MCP 协议让模型访问和操作文件系统的工具集"
  },
  "RinDig/icm-architect": {
@@ -9994,7 +10039,7 @@
    "2026-12-06/github"
   ],
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-  "stars": 10454,
+  "stars": 10860,
   "zh": "把任意流程或想法设计成以文件夹结构为架构的 ICM 工作区，或重构已有文件夹的智能体技能"
  },
  "JamesDimachkie/make-the-film": {
@@ -10003,7 +10048,7 @@
    "2026-12-06/github"
   ],
   "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-  "stars": 742,
+  "stars": 763,
   "zh": "让编码智能体根据开放式简介制作画面与声音同步的短片和动态作品的技能"
  },
  "altrace-dev-role/rashomon": {
@@ -10021,7 +10066,7 @@
    "2026-12-06/github"
   ],
   "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis",
-  "stars": 2012,
+  "stars": 2014,
   "zh": "为 Valkey 和 Redis 提供实时监控、慢查询分析与审计追踪的工具"
  },
  "figma/mcp-server-guide": {
@@ -10030,19 +10075,20 @@
    "2026-12-06/github"
   ],
   "description": "A guide on how to use the Figma MCP server",
-  "stars": 2515,
+  "stars": 2557,
   "zh": "讲解如何使用 Figma MCP 服务器的官方使用指南"
  },
  "google-research/x-as-policies": {
   "first_seen": "2026-12-06",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-09/papers",
    "2026-12-08/papers",
    "2026-12-07/papers",
    "2026-12-06/papers"
   ],
   "description": "Official codebase for \"Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents\" (arXiv:2611.34778) — X-Harness, a modular policy-harness framework and evaluation suite across 8 simulation benchmarks.",
-  "stars": 99,
+  "stars": 101,
   "zh": "评测机器人智能体框架设计的模块化策略框架 X-Harness，覆盖八个仿真基准"
  },
  "google-research/dream-folding-bench": {
@@ -10051,12 +10097,14 @@
    "2026-12-06/papers"
   ],
   "description": "",
-  "stars": 7,
+  "stars": 8,
   "zh": "疑为 Google Research 的折叠任务评测基准（推断）"
  },
  "wrong-nebula/sculta": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/social",
@@ -10065,19 +10113,20 @@
    "2026-12-07/github"
   ],
   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-  "stars": 15189,
+  "stars": 17000,
   "zh": "纯 Rust 重写的无头 Blender，提供 3D 实体建模引擎、命令行和 MCP 服务，供 AI Agent 调用"
  },
  "HKUDS/Game-Anything": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/social",
    "2026-12-07/github"
   ],
   "description": "Game-Anything: Play Games. Learn Anything",
-  "stars": 4322,
+  "stars": 5669,
   "zh": "让 AI 自动生成可在浏览器玩的游戏，用游戏化方式学习各类知识"
  },
  "Zafer-Liu/hivedock": {
@@ -10087,7 +10136,7 @@
    "2026-12-07/github"
   ],
   "description": "HiveDock — One shared brain & loadout for all your AI coding agents. Sync Memory, Skills & MCP across 11+ clients locally. | 终结多 Agent 失忆与重复配置：统一管理记忆、Skills 与 MCP 的本地桌面应用。",
-  "stars": 724,
+  "stars": 731,
   "zh": "本地桌面应用，统一管理并同步多个 AI 编程 Agent 的记忆、Skills 与 MCP 配置"
  },
  "morajabi/poo": {
@@ -10096,7 +10145,7 @@
    "2026-12-07/github"
   ],
   "description": "💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.",
-  "stars": 546,
+  "stars": 557,
   "zh": "清理开发产生的构建产物、缓存、模拟器和 Agent 工作树以释放磁盘空间的菜单栏工具"
  },
  "sidharthrajaram/walle": {
@@ -10105,17 +10154,19 @@
    "2026-12-07/github"
   ],
   "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-  "stars": 583,
+  "stars": 588,
   "zh": "本地运行的清理工具，清理 Claude Code、Codex 等编程 Agent 留下的文件以释放存储"
  },
  "langbot-app/LangBot": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-07/github"
   ],
-  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlo",
-  "stars": 20441,
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, S",
+  "stars": 21407,
   "zh": "对接多种即时通讯平台和大模型，用于开发带知识库与插件的智能聊天机器人平台"
  },
  "Michaelzhao9/cms-harness": {
@@ -10126,18 +10177,19 @@
    "2026-12-07/github"
   ],
   "description": "A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。",
-  "stars": 125,
+  "stars": 130,
   "zh": "单个 Rust 程序即可运行的应用环境，由 AI 生成页面、后端和数据草稿，人工审核后发布"
  },
  "baidu-baige/LoongSage": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github",
    "2026-12-08/github",
    "2026-12-07/github"
   ],
   "description": "A production-grade, high-efficiency Agentic RL framework for frontier LLMs with validated recipes.",
-  "stars": 1662,
+  "stars": 1754,
   "zh": "面向前沿大模型的高效 Agent 强化学习训练框架，附带经过验证的训练配方"
  },
  "AlayaLab/AgentAssemble": {
@@ -10165,7 +10217,7 @@
    "2026-12-07/papers"
   ],
   "description": "",
-  "stars": 2,
+  "stars": 3,
   "zh": "围绕因果关系做修复的代码项目（推断）"
  },
  "namespace-ERI/FrontierSD": {
@@ -10184,7 +10236,7 @@
    "2026-12-07/papers"
   ],
   "description": "ORGWorld: Benchmarking AI agents as collaborative coworkers in realistic company environments",
-  "stars": 11,
+  "stars": 13,
   "zh": "在真实公司环境中评测 AI Agent 作为协作同事表现的基准"
  },
  "yagobski/EvoPrivacy": {
@@ -10232,7 +10284,7 @@
    "2026-12-08/github"
   ],
   "description": "Blender MCP, in Rust. 20x faster tool calls.",
-  "stars": 1123,
+  "stars": 1198,
   "zh": "用 Rust 编写的 Blender MCP 服务，让 AI 智能体更快地调用 Blender 工具建模渲染"
  },
  "liebridunin1973/meshmuse": {
@@ -10242,29 +10294,31 @@
    "2026-12-08/github"
   ],
   "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-  "stars": 1240,
+  "stars": 1425,
   "zh": "Blender 内的 AI 助手与 MCP 桥接，通过对话让模型生成物体、材质和灯光"
  },
  "NVlabs/nanolize": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/papers",
    "2026-12-09/github",
    "2026-12-08/github"
   ],
   "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-  "stars": 660,
+  "stars": 824,
   "zh": "把代码仓库精简为体量减半的版本，并保留所选的全部行为，节省 token"
  },
  "usemoss/moss": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-12-10/social",
    "2026-12-09/social",
    "2026-12-09/github",
    "2026-12-08/github"
   ],
   "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
-  "stars": 3352,
+  "stars": 4030,
   "zh": "内置检索能力的低延迟大模型推理服务，面向语音、网页和长时运行的智能体"
  },
  "jackwener/OpenCLI": {
@@ -10274,7 +10328,7 @@
    "2026-12-08/github"
   ],
   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-  "stars": 33009,
+  "stars": 33078,
   "zh": "把任意网站变成命令行工具，让 AI 智能体复用已登录的 Chrome 自动化操作"
  },
  "monid-ai/monid": {
@@ -10284,7 +10338,7 @@
    "2026-12-08/github"
   ],
   "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
-  "stars": 6847,
+  "stars": 6964,
   "zh": "面向智能体的工具路由平台，类似 OpenRouter，统一接入各类 Agent 工具（推断）"
  },
  "agentvivekkumar/dontbemichael": {
@@ -10293,7 +10347,7 @@
    "2026-12-08/github"
   ],
   "description": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
-  "stars": 1132,
+  "stars": 1348,
   "zh": "复用 Claude Code 订阅，在本地运行一整个办公室式的多智能体协作桌面应用"
  },
  "mttydev/miao": {
@@ -10302,7 +10356,7 @@
    "2026-12-08/github"
   ],
   "description": "An open-source AI agent that works with you in the terminal. Your models, durable sessions, visible cost. Works with mtty for an integrated workspace.",
-  "stars": 485,
+  "stars": 490,
   "zh": "在终端中协助编程的 AI 智能体，可自选模型、保存持久会话并显示费用"
  },
  "Gentleman-Programming/gentle-shell-gpui": {
@@ -10311,7 +10365,7 @@
    "2026-12-08/github"
   ],
   "description": "Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).",
-  "stars": 563,
+  "stars": 624,
   "zh": "用 Rust 和 GPUI 打造的 AI 编程智能体桌面工作区，含分屏终端、Git 和内置浏览器"
  },
  "miuuyy/Octopus-SI-OS": {
@@ -10320,35 +10374,39 @@
    "2026-12-08/github"
   ],
   "description": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
-  "stars": 1374,
+  "stars": 1383,
   "zh": "按操作系统原理设计的可自我进化智能体执行架构，用 Rust 实现的研究预览版"
  },
  "QwinkleTee/fastsh": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/social",
    "2026-12-09/github"
   ],
   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-  "stars": 1385,
+  "stars": 1824,
   "zh": "Rust 编写的 Windows 命令执行器，可提炼网页内容并作为 MCP 服务器使用"
  },
  "ethanplusai/sellbird": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/social",
+   "2026-12-10/github",
    "2026-12-09/github"
   ],
   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-  "stars": 9542,
+  "stars": 10234,
   "zh": "借助 Claude 或 ChatGPT 自动找客户、验证邮箱、撰写并发送开发信、处理回复"
  },
  "MassLab-SII/Harness2": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github"
   ],
   "description": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)",
-  "stars": 185,
+  "stars": 201,
   "zh": "用于跨 Harness 配置评测桌面 GUI 智能体的可组合框架，基于 OSWorld"
  },
  "Butter-Creatives/wrap-anything": {
@@ -10357,16 +10415,17 @@
    "2026-12-09/github"
   ],
   "description": "Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.",
-  "stars": 329,
+  "stars": 382,
   "zh": "把任意数据做成 Wrapped 风格年度回顾视频的智能体技能"
  },
  "erkamyaman/sleepytoken": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/github",
    "2026-12-09/github"
   ],
   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-  "stars": 445,
+  "stars": 678,
   "zh": "趁夜间用剩余 AI 额度，把笔记里的想法自动做成项目"
  },
  "givemotion/givemotion": {
@@ -10375,16 +10434,17 @@
    "2026-12-09/github"
   ],
   "description": "Make videos with AI, free and open source (MIT). A code-to-video engine for AI agents: the agent writes HTML/CSS, checks and previews its own video, and renders MP4.",
-  "stars": 369,
+  "stars": 450,
   "zh": "让 AI 智能体编写 HTML/CSS 并预览，最终渲染成 MP4 的代码转视频引擎"
  },
  "KD-TAO/ParaOmniAgent": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-09/papers"
   ],
   "description": "",
-  "stars": 17,
+  "stars": 18,
   "zh": "多模态全能智能体的并行化研究项目（推断）"
  },
  "CognitiveAISystems/GigaEvo-Robotics": {
@@ -10393,7 +10453,7 @@
    "2026-12-09/papers"
   ],
   "description": "",
-  "stars": 1,
+  "stars": 2,
   "zh": "基于进化方法优化机器人任务与策略的研究项目（推断）"
  },
  "actava-ai/verticalexploit": {
@@ -10411,25 +10471,27 @@
    "2026-12-09/papers"
   ],
   "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-  "stars": 1086,
+  "stars": 1202,
   "zh": "Vidu S3 视频模型，支持实时交互、编辑与代码驱动的游戏生成"
  },
  "aiming-lab/RSI-Exam": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-09/papers"
   ],
   "description": "RSI-Exam: Measuring Recursive Self-Improvement on Long-Horizon, Executable Research Tasks · Discord https://discord.gg/EfZHARpT7Z",
-  "stars": 240,
+  "stars": 260,
   "zh": "在长周期可执行研究任务上衡量智能体递归自我改进能力的评测基准"
  },
  "AmphionTeam/AmphionLive": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-12-10/papers",
    "2026-12-09/papers"
   ],
   "description": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness.",
-  "stars": 106,
+  "stars": 202,
   "zh": "支持全双工实时对话的语音交互智能体，含开放模型、数据与框架"
  },
  "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
@@ -10440,5 +10502,149 @@
   "description": "",
   "stars": null,
   "zh": "融合多种编码智能体以更低成本提供代码辅助的工具（推断）"
+ },
+ "jub0t/Concat": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "The open-source CapCut alternative (with MCP).",
+  "stars": 26130,
+  "zh": "开源视频剪辑软件，可替代剪映，并支持通过 MCP 让 AI 自动剪辑"
+ },
+ "aicodedecode/awesome-muse-skills": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use. You can use for any agents. ",
+  "stars": 303,
+  "zh": "收录两千多个适用于 Meta Muse 助手及各类 Agent 的技能目录，经安全审查"
+ },
+ "ThinkFlowLab/OpenDirector": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "Build an easy-to-use workflow for the next generation of video creation with agent",
+  "stars": 756,
+  "zh": "为 Agent 搭建视频创作工作流，可在 Claude Code 等工具中生成视频"
+ },
+ "komako-workshop/stringers": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+  "stars": 797,
+  "zh": "为 AI Agent 提供独立开发者移动应用素材库，含 iOS 界面样式、动效、付费墙与 ASO 数据"
+ },
+ "traccia-ai/traccia-py": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "Stop an AI agent's bad LLM or tool call before it runs. OpenTelemetry-native Python SDK for tracing, evals and runtime policies like spend caps, loop limits and tool blocks. Works with OpenAI Agents SDK, LangChain and CrewAI.",
+  "stars": 515,
+  "zh": "为 AI Agent 提供追踪、评测与策略管控，可在执行前拦截超支、循环和危险工具调用"
+ },
+ "MiniMax-AI/minimax-code": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "stars": 2877,
+  "zh": "MiniMax 推出的编程 Agent 工具，在成本与注意力受限下辅助写代码"
+ },
+ "QuarkLocksmithDetect/AI-Engineering-Lab": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+  "stars": 121,
+  "zh": "汇集大模型、RAG 与 AI Agent 的入门教程和示例项目，供动手学习"
+ },
+ "raingracklegive/AI-Engineering-Workshop": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/github"
+  ],
+  "description": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+  "stars": 116,
+  "zh": "汇集大模型、RAG、MCP 与 AI Agent 的动手教程和实战项目"
+ },
+ "HarnessTax/harnesstax": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "An accountant for your coding agent's tokens",
+  "stars": 19,
+  "zh": "统计并核算编程 Agent 的 token 消耗，像记账员一样追踪开销"
+ },
+ "RunyuChen/Dynamics-Claw": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "",
+  "stars": 1,
+  "zh": "疑似与动力学相关的 Claw 类 Agent 项目（推断）"
+ },
+ "Robo-Harness/KnowinAgent-for-RoboDojo": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "KnowinAgent-for-RoboDojo harness",
+  "stars": 11,
+  "zh": "为 RoboDojo 机器人环境提供 KnowinAgent 智能体运行框架"
+ },
+ "agentos-openlab/researchclaweval-arena": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "",
+  "stars": null,
+  "zh": "疑似用于评测科研类 Claw Agent 的对战评估平台（推断）"
+ },
+ "zyy182/OSCP": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "Official implementation of OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+  "stars": 14,
+  "zh": "OSCP 论文的官方实现，通过有序状态变化预测来做 Agent 强化学习"
+ },
+ "LegoX/ProgramGen": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/papers"
+  ],
+  "description": "Code repositories to Long-horizon tasks with RL environments.",
+  "stars": 12,
+  "zh": "提供带强化学习环境的代码仓库，用于训练长程任务 Agent"
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/social"
+  ],
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "stars": 7022,
+  "zh": "桌面端本地 AI 工作室，集聊天、图像视频生成和编程 Agent 于一体"
+ },
+ "Misakago/langcore-live2d-studio": {
+  "first_seen": "2026-12-10",
+  "mentions": [
+   "2026-12-10/social"
+  ],
+  "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+  "stars": 1391,
+  "zh": "基于 WebGL2 的 Live2D 工作室，支持物理模拟与本地面部捕捉驱动虚拟形象"
  }
 }

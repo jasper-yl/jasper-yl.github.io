@@ -1,47 +1,47 @@
 {
- "date": "2026-12-09",
- "issue": 48,
+ "date": "2026-12-10",
+ "issue": 49,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "同一个模型，换 harness\n成功率持平，成本差一倍多",
-  "dek": "HarnessTax 固定模型比较 harness，Claude Code 成本是 Pi 的 2.1 倍，成功率没有统计显著差异。多花的钱主要是每次重发的 system prompt、工具定义和累积上下文。",
-  "big": "2.1",
-  "unit": "倍成本（对比 Pi）",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "Same model, different harness\nSame success rate, over twice the cost",
-  "dek_en": "HarnessTax holds the model fixed and compares harnesses. Claude Code costs 2.1x what Pi does, with no statistically significant difference in success rate. The extra spend comes from resending the system prompt, tool definitions and accumulated context on every call.",
-  "unit_en": "x the cost of Pi"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "orca 单日涨 3,243 颗星\n已连续 151 天每天上涨",
+  "dek": "多 Agent 并行管理类应用今天成片上榜，orca 是唯一日增过 3,000 的项目。它近 7 天日均 2,619，比近 28 天的 1,744 还高，热度还在往上走。",
+  "big": "+3,243",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "orca gains 3,243 stars in a day\nand has risen 151 days running",
+  "dek_en": "Apps that manage several agents in parallel flooded the chart today, and orca was the only one to clear 3,000 stars a day. Its 7-day average of 2,619 is well above its 28-day average of 1,744, so the climb is still speeding up.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "增速榜首",
-   "text": "orca 日增 +2968，连续 150 天高增长，⭐168,906",
-   "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "github",
-   "title_en": "Still climbing",
-   "text_en": "orca gained +2968 stars today, its 150th straight day of high growth, now at ⭐168,906."
-  },
-  {
-   "title": "自然传播",
-   "text": "FreeHand 在 HN 拿到 441 分、200 评论，作者没在 X 自推。",
-   "face": "(⊙ˍ⊙)",
-   "kind": "social",
-   "title_en": "Organic buzz",
-   "text_en": "FreeHand hit 441 points and 200 comments on HN, with no self-promotion on X from its authors."
-  },
-  {
    "title": "论文角",
-   "text": "DejaVuBench 测到长任务流上的外部记忆不稳定",
-   "face": "┐(￣ヘ￣)┌",
+   "text": "同一模型换 harness，Claude Code 的 token 成本是 Pi 的 2.1 倍。",
+   "face": "(⊙ˍ⊙)",
    "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "DejaVuBench finds external memory unstable on long task streams of 6–35M tokens."
+   "title_en": "Papers",
+   "text_en": "Same model, different harness: Claude Code costs 2.1× what Pi does in tokens."
+  },
+  {
+   "title": "记忆层",
+   "text": "长期记忆项目 hindsight 日增从约 100–350 涨到 +1,453。",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "github",
+   "title_en": "Memory",
+   "text_en": "Long-term memory project hindsight went from about 100–350 stars a day to +1,453."
+  },
+  {
+   "title": "高曝光",
+   "text": "rea 的 YouTube 视频合计约 112 万播放，真实使用讨论却很少。",
+   "face": "┐(￣ヘ￣)┌",
+   "kind": "social",
+   "title_en": "Big reach",
+   "text_en": "rea's YouTube videos add up to about 1.12M views, yet real usage talk is thin."
   }
  ],
  "reports": {
-  "github": "2026-12-09-github.md",
-  "papers": "2026-12-09-papers.md",
-  "social": "2026-12-09-social.md"
+  "github": "2026-12-10-github.md",
+  "papers": "2026-12-10-papers.md",
+  "social": "2026-12-10-social.md"
  }
 }
