@@ -1,47 +1,47 @@
 {
- "date": "2026-12-10",
- "issue": 49,
+ "date": "2026-12-11",
+ "issue": 50,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 单日涨 3,243 颗星\n已连续 151 天每天上涨",
-  "dek": "多 Agent 并行管理类应用今天成片上榜，orca 是唯一日增过 3,000 的项目。它近 7 天日均 2,619，比近 28 天的 1,744 还高，热度还在往上走。",
-  "big": "+3,243",
+  "title": "orca 连涨 152 天\n近 7 天日均 2,752 星",
+  "dek": "orca 单日涨了 3,140 颗星，总星 175,289。近 7 天日均 2,752，高于 28 天日均 1,824，到第 152 天还在提速。",
+  "big": "+3,140",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "orca gains 3,243 stars in a day\nand has risen 151 days running",
-  "dek_en": "Apps that manage several agents in parallel flooded the chart today, and orca was the only one to clear 3,000 stars a day. Its 7-day average of 2,619 is well above its 28-day average of 1,744, so the climb is still speeding up.",
+  "title_en": "orca, day 152 of high growth\nand still speeding up",
+  "dek_en": "orca gained 3,140 stars in a day and now sits at 175,289. Its 7-day average of 2,752 beats the 28-day average of 1,824, so the climb is still steepening.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
+   "title": "新秀",
+   "text": "sculta 12-02 创建，已累计 18,236 星，日增 +1,236，方向是 3D。",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+   "kind": "github",
+   "title_en": "Newcomer",
+   "text_en": "sculta, created 12-02, already has 18,236 stars and gained 1,236 yesterday. It does 3D."
+  },
+  {
    "title": "论文角",
-   "text": "同一模型换 harness，Claude Code 的 token 成本是 Pi 的 2.1 倍。",
+   "text": "HarnessTax 发现同一模型换 harness，成功率几乎不变，成本差很多。",
    "face": "(⊙ˍ⊙)",
    "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "Same model, different harness: Claude Code costs 2.1× what Pi does in tokens."
+   "title_en": "Paper corner",
+   "text_en": "HarnessTax: swap the harness around the same model and success barely moves, but cost varies a lot."
   },
   {
-   "title": "记忆层",
-   "text": "长期记忆项目 hindsight 日增从约 100–350 涨到 +1,453。",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "github",
-   "title_en": "Memory",
-   "text_en": "Long-term memory project hindsight went from about 100–350 stars a day to +1,453."
-  },
-  {
-   "title": "高曝光",
-   "text": "rea 的 YouTube 视频合计约 112 万播放，真实使用讨论却很少。",
-   "face": "┐(￣ヘ￣)┌",
+   "title": "新热点",
+   "text": "FreeHand 只留一个 bash 工具，在 HN 拿到 444 分和 203 条评论。",
+   "face": "(๑•̀ㅂ•́)و✧",
    "kind": "social",
-   "title_en": "Big reach",
-   "text_en": "rea's YouTube videos add up to about 1.12M views, yet real usage talk is thin."
+   "title_en": "Hot topic",
+   "text_en": "FreeHand keeps just one bash tool and pulled 444 points and 203 comments on HN."
   }
  ],
  "reports": {
-  "github": "2026-12-10-github.md",
-  "papers": "2026-12-10-papers.md",
-  "social": "2026-12-10-social.md"
+  "github": "2026-12-11-github.md",
+  "papers": "2026-12-11-papers.md",
+  "social": "2026-12-11-social.md"
  }
 }
