@@ -1,47 +1,46 @@
 {
- "date": "2026-12-11",
- "issue": 50,
+ "date": "2026-12-12",
+ "issue": 51,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连涨 152 天\n近 7 天日均 2,752 星",
-  "dek": "orca 单日涨了 3,140 颗星，总星 175,289。近 7 天日均 2,752，高于 28 天日均 1,824，到第 152 天还在提速。",
-  "big": "+3,140",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "orca, day 152 of high growth\nand still speeding up",
-  "dek_en": "orca gained 3,140 stars in a day and now sits at 175,289. Its 7-day average of 2,752 beats the 28-day average of 1,824, so the climb is still steepening.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "同一个模型换 harness\n成功率没变，成本差 2.1 倍",
+  "dek": "HarnessTax 固定模型后比较各家 harness，Claude Code 的成本是 Pi 的 2.1 倍，成功率却没有可检出的差距。多花的钱主要是每轮重发的上下文。",
+  "big": "2.1×",
+  "unit": "Claude Code 对 Pi 的成本",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "Same model, different harness:\nno gap in success, 2.1× in cost",
+  "dek_en": "HarnessTax held the model fixed and compared harnesses. Claude Code costs 2.1× what Pi does, with no detectable difference in success rate. Most of the extra spend is context resent on every turn.",
+  "unit_en": "Claude Code cost vs. Pi"
  },
  "stickers": [
   {
-   "title": "新秀",
-   "text": "sculta 12-02 创建，已累计 18,236 星，日增 +1,236，方向是 3D。",
+   "title": "新技能",
+   "text": "cloudflare/security-audit-skill 日增 +1,263 颗星",
    "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "github",
-   "title_en": "Newcomer",
-   "text_en": "sculta, created 12-02, already has 18,236 stars and gained 1,236 yesterday. It does 3D."
+   "kind": "social",
+   "title_en": "New skill",
+   "text_en": "cloudflare/security-audit-skill gained 1,263 stars in a day, riding on the brand."
   },
   {
    "title": "论文角",
-   "text": "HarnessTax 发现同一模型换 harness，成功率几乎不变，成本差很多。",
-   "face": "(⊙ˍ⊙)",
+   "text": "Robot Daily Exam 报告跨天记忆带来 +13.2%",
+   "face": "φ(゜▽゜*)♪",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "HarnessTax: swap the harness around the same model and success barely moves, but cost varies a lot."
+   "text_en": "Robot Daily Exam reports a +13.2% gain from memory that carries across days."
   },
   {
-   "title": "新热点",
-   "text": "FreeHand 只留一个 bash 工具，在 HN 拿到 444 分和 203 条评论。",
-   "face": "(๑•̀ㅂ•́)و✧",
+   "title": "供应链",
+   "text": "HN 上 Convex skill 一帖拿到 379 分，skill 供应链与隐私被议论",
+   "face": "(⊙ˍ⊙)",
    "kind": "social",
-   "title_en": "Hot topic",
-   "text_en": "FreeHand keeps just one bash tool and pulled 444 points and 203 comments on HN."
+   "title_en": "Supply chain",
+   "text_en": "A Convex skill thread hit 379 points on HN, with skill supply chain and privacy at the center."
   }
  ],
  "reports": {
-  "github": "2026-12-11-github.md",
-  "papers": "2026-12-11-papers.md",
-  "social": "2026-12-11-social.md"
+  "papers": "2026-12-12-papers.md",
+  "social": "2026-12-12-social.md"
  }
 }
