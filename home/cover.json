@@ -1,46 +1,47 @@
 {
- "date": "2026-12-12",
- "issue": 51,
+ "date": "2026-12-13",
+ "issue": 52,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "同一个模型换 harness\n成功率没变，成本差 2.1 倍",
-  "dek": "HarnessTax 固定模型后比较各家 harness，Claude Code 的成本是 Pi 的 2.1 倍，成功率却没有可检出的差距。多花的钱主要是每轮重发的上下文。",
-  "big": "2.1×",
-  "unit": "Claude Code 对 Pi 的成本",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "Same model, different harness:\nno gap in success, 2.1× in cost",
-  "dek_en": "HarnessTax held the model fixed and compared harnesses. Claude Code costs 2.1× what Pi does, with no detectable difference in success rate. Most of the extra spend is context resent on every turn.",
-  "unit_en": "Claude Code cost vs. Pi"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "context-mode 日增\n从几十涨到上千",
+  "dek": "前 10 天它每天只涨 32 到 119 颗星，12-10 起变成 375、471、1129、1062。主打工具输出不进上下文窗口，推广主要靠作者持续发帖。",
+  "big": "+1,069",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "context-mode goes from\ntens of stars a day to over a thousand",
+  "dek_en": "For its first 10 days it gained 32 to 119 stars a day. From 12-10 the numbers read 375, 471, 1,129 and 1,062. It keeps tool output out of the context window, and the author's steady posting is the main push.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "新技能",
-   "text": "cloudflare/security-audit-skill 日增 +1,263 颗星",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "social",
-   "title_en": "New skill",
-   "text_en": "cloudflare/security-audit-skill gained 1,263 stars in a day, riding on the brand."
+   "title": "编排之王",
+   "text": "orca 日增 +1898，多 Agent 编排仍是最大的星流入口",
+   "face": "(๑•̀ㅂ•́)و✧",
+   "kind": "github",
+   "title_en": "Orchestration",
+   "text_en": "orca adds +1898 stars a day, and multi-agent orchestration still draws the most stars"
   },
   {
    "title": "论文角",
-   "text": "Robot Daily Exam 报告跨天记忆带来 +13.2%",
-   "face": "φ(゜▽゜*)♪",
+   "text": "PyRUA-Coder 两天点赞从 47 涨到 95，是今天唯一持续升温的论文",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "Robot Daily Exam reports a +13.2% gain from memory that carries across days."
+   "text_en": "PyRUA-Coder doubled its likes from 47 to 95 in two days, the only paper still heating up today"
   },
   {
-   "title": "供应链",
-   "text": "HN 上 Convex skill 一帖拿到 379 分，skill 供应链与隐私被议论",
-   "face": "(⊙ˍ⊙)",
+   "title": "反面声音",
+   "text": "HN 帖称 Opus 和 Sonnet 常违反 skills 里的规则，37 分 29 评论",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "social",
-   "title_en": "Supply chain",
-   "text_en": "A Convex skill thread hit 379 points on HN, with skill supply chain and privacy at the center."
+   "title_en": "Counterpoint",
+   "text_en": "An HN post says Opus and Sonnet keep breaking written rules in skills: 37 points, 29 comments"
   }
  ],
  "reports": {
-  "papers": "2026-12-12-papers.md",
-  "social": "2026-12-12-social.md"
+  "github": "2026-12-13-github.md",
+  "papers": "2026-12-13-papers.md",
+  "social": "2026-12-13-social.md"
  }
 }
