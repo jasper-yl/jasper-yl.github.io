@@ -576,6 +576,11 @@
  ],
  "weeks": [
   {
+   "week": "2026-W50",
+   "file": "2026-W50-weekly.md",
+   "en": "en/2026-W50-weekly.md"
+  },
+  {
    "week": "2026-W49",
    "file": "2026-W49-weekly.md",
    "en": "en/2026-W49-weekly.md"

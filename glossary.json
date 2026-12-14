@@ -15,6 +15,7 @@
   "stars": 40072,
   "zh": "沙箱化处理编码Agent的工具输出并持久化会话记忆，优化上下文窗口",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W43/weekly",
    "2026-12-14/social",
    "2026-12-14/github",
@@ -91,6 +92,7 @@
   "stars": 212990,
   "zh": "给编码Agent加上“偷懒资深开发”思路，倾向少写代码、避免过度实现",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -185,6 +187,7 @@
   "stars": 160861,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -260,6 +263,7 @@
   "stars": 27254,
   "zh": "本地优先的Rust搜索引擎，为Agent索引代码文档并支持全文与向量混合检索",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W44/weekly",
@@ -533,6 +537,7 @@
   "stars": 87542,
   "zh": "让编码Agent执行多阶段安全审计并输出可验证的结构化结果",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -605,6 +610,7 @@
   "stars": 182377,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -751,6 +757,7 @@
   "stars": 499232,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -850,6 +857,7 @@
   "stars": 220294,
   "zh": "抓取和搜索网页并转成Markdown等结构化数据，供AI Agent使用",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -1020,6 +1028,7 @@
   "stars": 48692,
   "zh": "在菜单栏里为各编程智能体切换底层模型，如让 Codex 用 DeepSeek",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
@@ -1308,6 +1317,7 @@
   "stars": 322776,
   "zh": "为 Claude Code、Codex 等智能体提供技能、记忆与安全的性能优化套件",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W44/weekly",
@@ -1353,6 +1363,7 @@
   "stars": 110143,
   "zh": "把想法、方案或代码库生成可交互架构图的智能体技能",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-13/social",
    "2026-12-12/social",
    "2026-12-08/social",
@@ -1372,6 +1383,7 @@
   "stars": 337720,
   "zh": "为编程智能体提供技能库和子智能体驱动的软件开发方法论",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -1420,6 +1432,7 @@
   "stars": 129221,
   "zh": "让编程智能体借助参考图和浏览器检查做出有设计感的页面，避免千篇一律",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -1555,6 +1568,7 @@
   "stars": 140471,
   "zh": "收集知名品牌设计系统的 DESIGN.md，供编程智能体生成风格一致的界面",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-13/github",
    "2026-12-11/github",
@@ -1945,6 +1959,7 @@
   "stars": 103403,
   "zh": "用 HTML 编写画面并渲染成视频，专为智能体设计的视频框架",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W44/weekly",
@@ -2072,6 +2087,7 @@
   "stars": 65491,
   "zh": "把数十家免费大模型接口聚合成统一 /v1 端点，支持自动路由与故障切换",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W45/weekly",
    "2026-W43/weekly",
@@ -2106,6 +2122,7 @@
   "stars": 347008,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -2254,6 +2271,7 @@
   "stars": 70236,
   "zh": "帮 Claude Code 等工具避免千篇一律 AI 风格的设计技能",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -3099,6 +3117,7 @@
  "nightly-labs/openbot": {
   "first_seen": "2026-10-27",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W48/weekly",
    "2026-12-10/github",
    "2026-12-09/github",
@@ -3400,6 +3419,7 @@
  "pbakaus/impeccable": {
   "first_seen": "2026-10-28",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -6186,6 +6206,7 @@
  "PeepSick/usbplus": {
   "first_seen": "2026-11-10",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W47/weekly",
    "2026-W46/weekly",
@@ -6431,6 +6452,7 @@
  "pingdotgg/t3code": {
   "first_seen": "2026-11-12",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -6939,6 +6961,7 @@
  "ChromeDevTools/chrome-devtools-mcp": {
   "first_seen": "2026-11-15",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W47/weekly",
    "2026-12-10/github",
    "2026-12-09/social",
@@ -7932,6 +7955,7 @@
  "BaaRai/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-W47/weekly",
@@ -8121,6 +8145,7 @@
  "Autumn-27/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W50/weekly",
    "2026-11-26/github",
    "2026-11-22/social",
    "2026-11-21/social"
@@ -8794,6 +8819,7 @@
  "StockGorilla/skill-scan": {
   "first_seen": "2026-11-26",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/social",
    "2026-12-12/social",
    "2026-12-11/social",
@@ -9042,6 +9068,7 @@
  "convex/convex-backend-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
    "2026-12-14/social",
@@ -9079,6 +9106,7 @@
  "cognivore/millenium-nutcracker": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/social",
    "2026-12-13/social",
    "2026-12-12/social",
@@ -9297,6 +9325,7 @@
  "KettuAI/Kettu": {
   "first_seen": "2026-12-01",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/github",
    "2026-12-13/github",
    "2026-12-11/github",
@@ -9496,6 +9525,7 @@
  "hindsightai/hindsight": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/github",
    "2026-12-13/social",
    "2026-12-13/github",
@@ -9579,6 +9609,7 @@
  "microsoft/FreeHand": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-14/github",
    "2026-12-13/github",
@@ -9669,6 +9700,7 @@
  "thesysdev/openui": {
   "first_seen": "2026-12-03",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-10/github",
    "2026-12-09/github",
@@ -9983,6 +10015,7 @@
  "Shadow-Weave/PMM": {
   "first_seen": "2026-12-04",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-10/papers",
    "2026-12-09/papers",
    "2026-12-08/papers",
@@ -10161,6 +10194,7 @@
  "openai/mcpfs": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-09/github",
    "2026-12-08/github",
@@ -10175,6 +10209,7 @@
  "RinDig/icm-architect": {
   "first_seen": "2026-12-06",
   "mentions": [
+   "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-09/social",
    "2026-12-09/github",
@@ -10251,6 +10286,7 @@
  "wrong-nebula/sculta": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/social",
    "2026-12-14/github",
    "2026-12-13/social",
@@ -10274,6 +10310,7 @@
  "HKUDS/Game-Anything": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/github",
    "2026-12-13/github",
    "2026-12-11/github",
@@ -10318,6 +10355,7 @@
  "langbot-app/LangBot": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-13/social",
    "2026-12-13/github",
    "2026-12-12/social",
@@ -10443,6 +10481,7 @@
  "EL4CTEO/rust-blender-mcp": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-13/github",
    "2026-12-11/github",
    "2026-12-09/github",
@@ -10455,6 +10494,7 @@
  "liebridunin1973/meshmuse": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-09/github",
    "2026-12-08/github"
   ],
@@ -10465,6 +10505,7 @@
  "NVlabs/nanolize": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/github",
    "2026-12-13/github",
    "2026-12-10/github",
@@ -10479,6 +10520,7 @@
  "usemoss/moss": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-12/social",
    "2026-12-11/github",
    "2026-12-10/social",
@@ -10667,6 +10709,7 @@
  "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
   "first_seen": "2026-12-09",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-09/social"
   ],
   "description": "",
@@ -10856,6 +10899,7 @@
  "koala73/worldmonitor": {
   "first_seen": "2026-12-11",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/github",
    "2026-12-13/social",
    "2026-12-13/github",
@@ -11012,6 +11056,7 @@
  "andypitcher/ponytail-sec": {
   "first_seen": "2026-12-11",
   "mentions": [
+   "2026-W50/weekly",
    "2026-12-14/social",
    "2026-12-13/social",
    "2026-12-12/social",
