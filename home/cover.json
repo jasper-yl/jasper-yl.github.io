@@ -1,47 +1,47 @@
 {
- "date": "2026-12-13",
- "issue": 52,
+ "date": "2026-12-14",
+ "issue": 53,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "context-mode 日增\n从几十涨到上千",
-  "dek": "前 10 天它每天只涨 32 到 119 颗星，12-10 起变成 375、471、1129、1062。主打工具输出不进上下文窗口，推广主要靠作者持续发帖。",
-  "big": "+1,069",
+  "title": "orca 连续 120 天\n每天至少涨 456 星",
+  "dek": "orca 能用你自己的订阅同时调度一批 Claude Code、Codex。近 7 天日均涨 2,846 颗星，总星数 18.2 万，数据里看不到推广。",
+  "big": "+3,175",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "context-mode goes from\ntens of stars a day to over a thousand",
-  "dek_en": "For its first 10 days it gained 32 to 119 stars a day. From 12-10 the numbers read 375, 471, 1,129 and 1,062. It keeps tool output out of the context window, and the author's steady posting is the main push.",
+  "title_en": "orca has gained at least 456 stars\nevery day for 120 days",
+  "dek_en": "orca runs a whole batch of Claude Code and Codex agents on your own subscription. It averaged 2,846 stars a day over the past week and sits at 182K total, with no sign of promotion in the data.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "编排之王",
-   "text": "orca 日增 +1898，多 Agent 编排仍是最大的星流入口",
+   "title": "上下文瘦身",
+   "text": "context-mode 近 7 天日均 672 星，近 28 天均值只有 200。",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Orchestration",
-   "text_en": "orca adds +1898 stars a day, and multi-agent orchestration still draws the most stars"
+   "title_en": "Leaner context",
+   "text_en": "context-mode averaged 672 stars a day this past week, against 200 over 28 days."
   },
   {
    "title": "论文角",
-   "text": "PyRUA-Coder 两天点赞从 47 涨到 95，是今天唯一持续升温的论文",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+   "text": "Beyond Recall 基准里，证据获取完整率 70.0%，答对只有 40.7%。",
+   "face": "(⊙ˍ⊙)",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "PyRUA-Coder doubled its likes from 47 to 95 in two days, the only paper still heating up today"
+   "text_en": "In the Beyond Recall benchmark, agents retrieve complete evidence 70.0% of the time but answer correctly only 40.7%."
   },
   {
-   "title": "反面声音",
-   "text": "HN 帖称 Opus 和 Sonnet 常违反 skills 里的规则，37 分 29 评论",
-   "face": "┐(￣ヘ￣)┌",
+   "title": "安全热帖",
+   "text": "ARTEX 的 HN 帖拿到 214 分，背后有 FBI 通告、原作者删库和蜜罐反制。",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "social",
-   "title_en": "Counterpoint",
-   "text_en": "An HN post says Opus and Sonnet keep breaking written rules in skills: 37 points, 29 comments"
+   "title_en": "Security buzz",
+   "text_en": "ARTEX scored 214 on Hacker News, with an FBI notice, the original author deleting the repo, and counter-honeypots in the backstory."
   }
  ],
  "reports": {
-  "github": "2026-12-13-github.md",
-  "papers": "2026-12-13-papers.md",
-  "social": "2026-12-13-social.md"
+  "github": "2026-12-14-github.md",
+  "papers": "2026-12-14-papers.md",
+  "social": "2026-12-14-social.md"
  }
 }
