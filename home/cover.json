@@ -1,47 +1,47 @@
 {
- "date": "2026-12-16",
- "issue": 55,
+ "date": "2026-12-17",
+ "issue": 56,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连续 122 天上榜\n日均涨星还在加速",
-  "dek": "多 coding agent 控制面是今天最稳的需求。orca 近 7 天日均涨 2,832 颗星，高于近 28 天日均的 2,136，t3code 也连续 52 天在榜。",
-  "big": "+2,862",
+  "title": "openai/plugins 日增破千\n此前每天最多 38 颗",
+  "dek": "12 月 14 日之前，openai/plugins 每天只涨 9 到 38 颗星，今天是 +1,211。google-gemini/gemini-skills 也从每天约 20 涨到 +383，官方技能目录开始有人看了。",
+  "big": "+1,211",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "orca, 122 days on the chart,\nand still picking up speed",
-  "dek_en": "Tools that run several coding agents at once are the steadiest demand today. orca averaged 2,832 stars a day over the past week, up from 2,136 over 28 days, and t3code has now charted 52 days straight.",
+  "title_en": "openai/plugins jumps past 1,000 a day\nafter never topping 38",
+  "dek_en": "Before Dec 14, openai/plugins gained 9 to 38 stars a day. Today it added 1,211. google-gemini/gemini-skills went from about 20 a day to +383, so official skill catalogs are finally getting looked at.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "红队升温",
-   "text": "Decepticon 近 7 天日均 1,065 星，是近 28 天日均 365 的近三倍。",
-   "face": "Σ(っ °Д °;)っ",
+   "title": "平替冒头",
+   "text": "DeskDive 做 Skydive 平替，日增 +1,369，Show HN 拿了 34 分 8 评",
+   "face": "ヾ(≧▽≦*)o",
    "kind": "github",
-   "title_en": "Red team heat",
-   "text_en": "Decepticon averaged 1,065 stars a day this week, nearly 3x its 28-day average of 365."
+   "title_en": "Clone season",
+   "text_en": "DeskDive, a Skydive alternative, added +1,369 stars and drew 34 points and 8 comments on Show HN."
   },
   {
    "title": "论文角",
-   "text": "PyRUA-Coder 用带注释的代码承载动作和记忆，点赞从 47 涨到 99。",
+   "text": "CertMem 在偏序证据下可以返回「未确定」，专门处理记忆里的冲突",
    "face": "φ(゜▽゜*)♪",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "PyRUA-Coder keeps actions and memory in annotated code, and its likes went from 47 to 99."
+   "text_en": "CertMem returns \"undetermined\" when evidence is only partially ordered, a way to handle memory conflicts."
   },
   {
-   "title": "HN 吐槽",
-   "text": "Opus 和 Sonnet 老破 skill 规则，HN 帖 309 分 237 评。",
+   "title": "社区热帖",
+   "text": "HN 上「Opus 和 Sonnet 总违反技能里写的规则」，309 分 240 评",
    "face": "┐(￣ヘ￣)┌",
    "kind": "social",
-   "title_en": "HN gripes",
-   "text_en": "A Hacker News post on Opus and Sonnet breaking rules written in skills hit 309 points and 237 comments."
+   "title_en": "HN thread",
+   "text_en": "\"Opus and Sonnet keep breaking written rules in skills\" hit 309 points and 240 comments on HN."
   }
  ],
  "reports": {
-  "github": "2026-12-16-github.md",
-  "papers": "2026-12-16-papers.md",
-  "social": "2026-12-16-social.md"
+  "github": "2026-12-17-github.md",
+  "papers": "2026-12-17-papers.md",
+  "social": "2026-12-17-social.md"
  }
 }
