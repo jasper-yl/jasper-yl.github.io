@@ -1,47 +1,46 @@
 {
- "date": "2026-12-17",
- "issue": 56,
+ "date": "2026-12-18",
+ "issue": 57,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "openai/plugins 日增破千\n此前每天最多 38 颗",
-  "dek": "12 月 14 日之前，openai/plugins 每天只涨 9 到 38 颗星，今天是 +1,211。google-gemini/gemini-skills 也从每天约 20 涨到 +383，官方技能目录开始有人看了。",
-  "big": "+1,211",
+  "title": "Skydive 发布四天\nfreefall 仍居榜首",
+  "dek": "freefall 累计 29,550 星，今天日增 +5,281，仍是全表第一。但 12-16 的峰值是 +10,470，热度已经降了一半左右。",
+  "big": "+5,281",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "openai/plugins jumps past 1,000 a day\nafter never topping 38",
-  "dek_en": "Before Dec 14, openai/plugins gained 9 to 38 stars a day. Today it added 1,211. google-gemini/gemini-skills went from about 20 a day to +383, so official skill catalogs are finally getting looked at.",
+  "title_en": "Four days after Skydive,\nfreefall still tops the chart",
+  "dek_en": "freefall now has 29,550 stars and gained +5,281 today, still first overall. But its 12-16 peak was +10,470, so the daily pace has roughly halved.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "平替冒头",
-   "text": "DeskDive 做 Skydive 平替，日增 +1,369，Show HN 拿了 34 分 8 评",
-   "face": "ヾ(≧▽≦*)o",
+   "title": "稳定派",
+   "text": "orca 连续 96 天达标，近 7 天日均涨 2,755 星。",
+   "face": "(￣▽￣)ノ",
    "kind": "github",
-   "title_en": "Clone season",
-   "text_en": "DeskDive, a Skydive alternative, added +1,369 stars and drew 34 points and 8 comments on Show HN."
+   "title_en": "Steady one",
+   "text_en": "orca has hit its target 96 days running, averaging 2,755 stars a day this week."
+  },
+  {
+   "title": "遗忘测试",
+   "text": "两篇论文测了 agent 的遗忘与撤销，现有系统都不可靠。",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "papers",
+   "title_en": "Forget me",
+   "text_en": "Two papers test whether agents can forget or revoke data. Current systems fail both."
   },
   {
    "title": "论文角",
-   "text": "CertMem 在偏序证据下可以返回「未确定」，专门处理记忆里的冲突",
-   "face": "φ(゜▽゜*)♪",
+   "text": "PyRUA-Coder 用代码注释当上下文，token 省 18–45 倍。",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "CertMem returns \"undetermined\" when evidence is only partially ordered, a way to handle memory conflicts."
-  },
-  {
-   "title": "社区热帖",
-   "text": "HN 上「Opus 和 Sonnet 总违反技能里写的规则」，309 分 240 评",
-   "face": "┐(￣ヘ￣)┌",
-   "kind": "social",
-   "title_en": "HN thread",
-   "text_en": "\"Opus and Sonnet keep breaking written rules in skills\" hit 309 points and 240 comments on HN."
+   "text_en": "PyRUA-Coder treats code comments as context and uses 18–45x fewer tokens."
   }
  ],
  "reports": {
-  "github": "2026-12-17-github.md",
-  "papers": "2026-12-17-papers.md",
-  "social": "2026-12-17-social.md"
+  "github": "2026-12-18-github.md",
+  "papers": "2026-12-18-papers.md"
  }
 }
