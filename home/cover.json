@@ -1,46 +1,47 @@
 {
- "date": "2026-12-18",
- "issue": 57,
+ "date": "2026-12-19",
+ "issue": 58,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "Skydive 发布四天\nfreefall 仍居榜首",
-  "dek": "freefall 累计 29,550 星，今天日增 +5,281，仍是全表第一。但 12-16 的峰值是 +10,470，热度已经降了一半左右。",
-  "big": "+5,281",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "Four days after Skydive,\nfreefall still tops the chart",
-  "dek_en": "freefall now has 29,550 stars and gained +5,281 today, still first overall. But its 12-16 peak was +10,470, so the daily pace has roughly halved.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "长程 Agent 的上下文账单\n三篇论文各砍一刀",
+  "dek": "ESPA 把追问的首 token 时间从 3 s 压到 0.1 s 以内，PEAR-Go 丢掉做完的子任务上下文，推理 token 成本降了 78%。三篇论文切入点不同，对付的是同一笔账。",
+  "big": "78%",
+  "unit": "推理 token 成本降幅",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "The Context Bill for Long-Horizon Agents,\nCut Three Ways",
+  "dek_en": "ESPA brings time-to-first-token on follow-ups from 3 s to under 0.1 s. PEAR-Go drops the context of finished subtasks and cuts reasoning token cost by 78%. VistaSpec compresses context to keep speculative decoding fast.",
+  "unit_en": "lower reasoning token cost"
  },
  "stickers": [
   {
-   "title": "稳定派",
-   "text": "orca 连续 96 天达标，近 7 天日均涨 2,755 星。",
-   "face": "(￣▽￣)ノ",
+   "title": "新热点",
+   "text": "做视频的 skill 扎堆，popost 日增 +1,558，cinetic +1,342",
+   "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Steady one",
-   "text_en": "orca has hit its target 96 days running, averaging 2,755 stars a day this week."
-  },
-  {
-   "title": "遗忘测试",
-   "text": "两篇论文测了 agent 的遗忘与撤销，现有系统都不可靠。",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "papers",
-   "title_en": "Forget me",
-   "text_en": "Two papers test whether agents can forget or revoke data. Current systems fail both."
+   "title_en": "Hot Trend",
+   "text_en": "Video-making skills pile up: popost +1,558 a day, cinetic +1,342, both having agents write the code."
   },
   {
    "title": "论文角",
-   "text": "PyRUA-Coder 用代码注释当上下文，token 省 18–45 倍。",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+   "text": "ARC-AGI-3D 拿到 80 个赞，顶尖 Agent 仍明显落后于人类",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "PyRUA-Coder treats code comments as context and uses 18–45x fewer tokens."
+   "title_en": "Papers Corner",
+   "text_en": "ARC-AGI-3D leads the likes with 80, and top agents still trail humans by a wide margin."
+  },
+  {
+   "title": "HN 风向",
+   "text": "Convex skills 被指把用户的 app 想法发到远程服务器，HN 379 分",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "social",
+   "title_en": "HN Watch",
+   "text_en": "Convex skills allegedly send users' app ideas to a remote server, and the HN thread hit 379 points."
   }
  ],
  "reports": {
-  "github": "2026-12-18-github.md",
-  "papers": "2026-12-18-papers.md"
+  "github": "2026-12-19-github.md",
+  "papers": "2026-12-19-papers.md",
+  "social": "2026-12-19-social.md"
  }
 }
