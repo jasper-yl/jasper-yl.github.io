@@ -1,47 +1,47 @@
 {
- "date": "2026-12-20",
- "issue": 59,
+ "date": "2026-12-21",
+ "issue": 60,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "Cinetic 日增 +1,417\n让 Agent 用代码做视频",
-  "dek": "Cinetic 在 12-16 前每天只涨 8 到 32 颗星，3.0 发布后连续 4 天达标，今天日增 +1,417。它让 Agent 写代码做视频，不调用视频模型。",
-  "big": "+1,417",
+  "title": "NVIDIA 的 NOCA\n日增三天涨到 3,053",
+  "dek": "NOCA 上榜才 3 天，日增从 +288 涨到 +3,053，逼近日增第一的 orca。同类的 freefall 已从峰值 +10,449 降到 +2,458。",
+  "big": "+3,053",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "Cinetic adds +1,417 stars a day\nby letting agents make video with code",
-  "dek_en": "Before 12-16, Cinetic gained 8 to 32 stars a day. Since 3.0 shipped it has made the daily list four days running, and today it added 1,417. Its agents write code to render video instead of calling a video model.",
+  "title_en": "NVIDIA's NOCA goes from\n288 to 3,053 stars a day in 3 days",
+  "dek_en": "NOCA has been on the charts for just three days and is already closing in on orca, the daily leader. Freefall, the Skydive clone, has slid from a peak of +10,449 to +2,458.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "官方技能",
-   "text": "gemini-skills 近 4 天日增从约 20 涨到 500 上下，官方 Skills 库开始起量。",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "github",
-   "title_en": "Official skills",
-   "text_en": "gemini-skills went from about 20 stars a day to around 500 in four days."
-  },
-  {
    "title": "论文角",
-   "text": "ageval 把交互历史和环境快照一起存下，中断恢复完成率 75.6%，对照组是 33.3% 和 37.8%。",
-   "face": "(๑•̀ㅂ•́)و✧",
+   "text": "TwinEnv-Bench 通过率从 99.0% 掉到 48.3%，分数高估了能力",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "ageval saves interaction history with environment snapshots. Recovery after interruption completes 75.6% of tasks, against 33.3% and 37.8% for baselines."
+   "title_en": "Papers",
+   "text_en": "On TwinEnv-Bench, pass rates fall from 99.0% to 48.3%. Headline scores overstate ability."
   },
   {
-   "title": "HN 风向",
-   "text": "HN 上的 Agent 话题集中在 Claude 的价格，「Don't pay Claude API rates」拿到 917 分。",
-   "face": "┐(￣ヘ￣)┌",
+   "title": "供应链",
+   "text": "JFrog 披露 skills.sh 上有 4k 个恶意 agent skill，HN 56 分",
+   "face": "(⊙ˍ⊙)",
    "kind": "social",
-   "title_en": "On HN",
-   "text_en": "Agent talk on HN centers on Claude pricing. \"Don't pay Claude API rates\" scored 917 points."
+   "title_en": "Supply chain",
+   "text_en": "JFrog says skills.sh hosts 4k malicious agent skills. The HN thread has 56 points."
+  },
+  {
+   "title": "红队热",
+   "text": "OpenHack、ARTEX、Decepticon 同日在榜，ARTEX 已连续 42 天",
+   "face": "(๑•̀ㅂ•́)و✧",
+   "kind": "github",
+   "title_en": "Red team",
+   "text_en": "OpenHack, ARTEX and Decepticon all charted today. ARTEX is on a 42-day streak."
   }
  ],
  "reports": {
-  "github": "2026-12-20-github.md",
-  "papers": "2026-12-20-papers.md",
-  "social": "2026-12-20-social.md"
+  "github": "2026-12-21-github.md",
+  "papers": "2026-12-21-papers.md",
+  "social": "2026-12-21-social.md"
  }
 }
