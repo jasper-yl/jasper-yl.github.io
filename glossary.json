@@ -15,6 +15,7 @@
   "stars": 43604,
   "zh": "沙箱化处理编码Agent的工具输出并持久化会话记忆，优化上下文窗口",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W43/weekly",
    "2026-12-21/github",
@@ -103,6 +104,7 @@
   "stars": 217644,
   "zh": "给编码Agent加上“偷懒资深开发”思路，倾向少写代码、避免过度实现",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -202,6 +204,7 @@
   "stars": 163496,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -645,6 +648,7 @@
   "stars": 201564,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -809,6 +813,7 @@
   "stars": 506504,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -1445,6 +1450,7 @@
   "stars": 341681,
   "zh": "为编程智能体提供技能库和子智能体驱动的软件开发方法论",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -2040,6 +2046,7 @@
   "stars": 111451,
   "zh": "用 HTML 编写画面并渲染成视频，专为智能体设计的视频框架",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -2218,6 +2225,7 @@
   "stars": 354450,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -6586,6 +6594,7 @@
  "pingdotgg/t3code": {
   "first_seen": "2026-11-12",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -8115,6 +8124,7 @@
  "BaaRai/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -9000,6 +9010,7 @@
  "StockGorilla/skill-scan": {
   "first_seen": "2026-11-26",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-20/social",
    "2026-12-19/social",
@@ -9073,6 +9084,7 @@
  "gary23w/f-ck_data_brokers": {
   "first_seen": "2026-11-27",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-16/social",
    "2026-11-30/github",
    "2026-11-28/github",
@@ -9255,6 +9267,7 @@
  "convex/convex-backend-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W48/weekly",
@@ -9299,6 +9312,7 @@
  "cognivore/millenium-nutcracker": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-20/social",
    "2026-12-19/social",
@@ -9730,6 +9744,7 @@
  "hindsightai/hindsight": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-21/github",
    "2026-12-20/github",
@@ -9821,6 +9836,7 @@
  "microsoft/FreeHand": {
   "first_seen": "2026-12-02",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-12-20/github",
@@ -10295,6 +10311,7 @@
  "BitterSecurity/Decepticon": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/github",
    "2026-12-20/github",
    "2026-12-19/social",
@@ -10515,6 +10532,7 @@
  "wrong-nebula/sculta": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-21/social",
    "2026-12-21/github",
@@ -11323,6 +11341,7 @@
  "andypitcher/ponytail-sec": {
   "first_seen": "2026-12-11",
   "mentions": [
+   "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-20/social",
    "2026-12-19/social",
@@ -11413,6 +11432,7 @@
  "Hithink-Tech-Org/Financial-API": {
   "first_seen": "2026-12-13",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-18/github",
    "2026-12-16/github",
    "2026-12-13/github"
@@ -11750,6 +11770,7 @@
  "skillland-io/skill-validator": {
   "first_seen": "2026-12-14",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-14/social"
   ],
   "description": "Lint SKILL.md agent skills for Claude Code, Codex and Cursor. Every rule quotes the official source it relies on.",
@@ -11759,6 +11780,7 @@
  "PopostAI/popost": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/social",
    "2026-12-20/social",
    "2026-12-20/github",
@@ -11797,6 +11819,7 @@
  "openai/plugins": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-19/github",
    "2026-12-18/github",
    "2026-12-17/social",
@@ -11852,6 +11875,7 @@
  "walidboulanouar/freefall": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/social",
    "2026-12-21/github",
    "2026-12-20/social",
@@ -11872,6 +11896,7 @@
  "camel-ai/camel": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-16/papers",
    "2026-12-15/papers"
   ],
@@ -11948,6 +11973,7 @@
  "shanraisshan/claude-code-best-practice": {
   "first_seen": "2026-12-16",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-19/social",
    "2026-12-18/github",
    "2026-12-17/social",
@@ -12038,6 +12064,7 @@
  "lymvista/DeskDive": {
   "first_seen": "2026-12-17",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/github",
    "2026-12-20/github",
    "2026-12-19/social",
@@ -12053,6 +12080,7 @@
  "google-gemini/gemini-skills": {
   "first_seen": "2026-12-17",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-20/github",
    "2026-12-19/github",
    "2026-12-18/github",
@@ -12210,6 +12238,7 @@
  "Leonxlnx/cinetic": {
   "first_seen": "2026-12-18",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/social",
    "2026-12-21/github",
    "2026-12-20/social",
@@ -12377,6 +12406,7 @@
  "openhackai/OpenHack": {
   "first_seen": "2026-12-19",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/social",
    "2026-12-21/github",
    "2026-12-20/github",
@@ -12535,6 +12565,7 @@
  "Bndrwe/bob": {
   "first_seen": "2026-12-20",
   "mentions": [
+   "2026-W51/weekly",
    "2026-12-21/github",
    "2026-12-20/social",
    "2026-12-20/github"
