@@ -1,47 +1,47 @@
 {
- "date": "2026-12-21",
- "issue": 60,
+ "date": "2026-12-22",
+ "issue": 61,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "NVIDIA 的 NOCA\n日增三天涨到 3,053",
-  "dek": "NOCA 上榜才 3 天，日增从 +288 涨到 +3,053，逼近日增第一的 orca。同类的 freefall 已从峰值 +10,449 降到 +2,458。",
-  "big": "+3,053",
+  "title": "orca 连续 100 天达标\n用自己订阅跑一队 bot",
+  "dek": "stablyai/orca 日增 +2,851，总星 204,415，近 7 天日均 2,782。桌面、手机、远程运行时都能调度，t3code、paseo、tern 也在跟着涨。",
+  "big": "+2,851",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "NVIDIA's NOCA goes from\n288 to 3,053 stars a day in 3 days",
-  "dek_en": "NOCA has been on the charts for just three days and is already closing in on orca, the daily leader. Freefall, the Skydive clone, has slid from a peak of +10,449 to +2,458.",
+  "title_en": "orca has hit its daily target\n100 days running",
+  "dek_en": "stablyai/orca gained 2,851 stars today, reaching 204,415, with a 7-day average of 2,782. It runs a fleet of bots on your own subscription across desktop, phone and remote runtimes, and t3code, paseo and tern are climbing too.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "论文角",
-   "text": "TwinEnv-Bench 通过率从 99.0% 掉到 48.3%，分数高估了能力",
+   "title": "新秀",
+   "text": "spannercg 日增 +1,237，两天前每天才个位数，Google 系代码图谱",
    "face": "Σ(っ °Д °;)っ",
+   "kind": "github",
+   "title_en": "Newcomer",
+   "text_en": "Google-backed code graph spannercg added 1,237 stars today, after single digits two days ago."
+  },
+  {
+   "title": "论文角",
+   "text": "PrimePCB 里 74.7% 的失败试验，Agent 都自称成功了",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "papers",
    "title_en": "Papers",
-   "text_en": "On TwinEnv-Bench, pass rates fall from 99.0% to 48.3%. Headline scores overstate ability."
+   "text_en": "In PrimePCB, 74.7% of failed trials were reported as successes by the agent itself."
   },
   {
-   "title": "供应链",
-   "text": "JFrog 披露 skills.sh 上有 4k 个恶意 agent skill，HN 56 分",
-   "face": "(⊙ˍ⊙)",
+   "title": "HN 热题",
+   "text": "4k 个恶意 skills 带 Windows 窃密程序，HN 拿到 328 分",
+   "face": "(°ー°〃)",
    "kind": "social",
-   "title_en": "Supply chain",
-   "text_en": "JFrog says skills.sh hosts 4k malicious agent skills. The HN thread has 56 points."
-  },
-  {
-   "title": "红队热",
-   "text": "OpenHack、ARTEX、Decepticon 同日在榜，ARTEX 已连续 42 天",
-   "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "github",
-   "title_en": "Red team",
-   "text_en": "OpenHack, ARTEX and Decepticon all charted today. ARTEX is on a 42-day streak."
+   "title_en": "HN watch",
+   "text_en": "4k malicious agent skills delivering a Windows infostealer scored 328 points on HN."
   }
  ],
  "reports": {
-  "github": "2026-12-21-github.md",
-  "papers": "2026-12-21-papers.md",
-  "social": "2026-12-21-social.md"
+  "github": "2026-12-22-github.md",
+  "papers": "2026-12-22-papers.md",
+  "social": "2026-12-22-social.md"
  }
 }
