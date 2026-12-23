@@ -1,47 +1,47 @@
 {
- "date": "2026-12-22",
- "issue": 61,
+ "date": "2026-12-23",
+ "issue": 62,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连续 100 天达标\n用自己订阅跑一队 bot",
-  "dek": "stablyai/orca 日增 +2,851，总星 204,415，近 7 天日均 2,782。桌面、手机、远程运行时都能调度，t3code、paseo、tern 也在跟着涨。",
-  "big": "+2,851",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "orca has hit its daily target\n100 days running",
-  "dek_en": "stablyai/orca gained 2,851 stars today, reaching 204,415, with a 7-day average of 2,782. It runs a fleet of bots on your own subscription across desktop, phone and remote runtimes, and t3code, paseo and tern are climbing too.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 社区热议",
+  "title": "freefall 播放 20 万\nHN 只拿到 9 分",
+  "dek": "freefall 日增 +1,541 颗星，7 个 YouTube 视频合计播放约 20 万。HN 上只有 9 分，X 上很少看到真实使用反馈。",
+  "big": "≈200,782",
+  "unit": "次 YouTube 播放",
+  "kind": "social",
+  "kicker_en": "Cover story · Community",
+  "title_en": "freefall: 200K video views\nand 9 points on HN",
+  "dek_en": "The open-source Skydive clone gained 1,541 stars in a day, and seven YouTube videos add up to roughly 200,000 views. On HN it scored 9 points, and real hands-on reports on X are scarce.",
+  "unit_en": "YouTube views"
  },
  "stickers": [
   {
-   "title": "新秀",
-   "text": "spannercg 日增 +1,237，两天前每天才个位数，Google 系代码图谱",
-   "face": "Σ(っ °Д °;)っ",
+   "title": "长跑选手",
+   "text": "orca 日增 +2,903，已连续 101 天每天新增达标，⭐207,318。",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "github",
-   "title_en": "Newcomer",
-   "text_en": "Google-backed code graph spannercg added 1,237 stars today, after single digits two days ago."
+   "title_en": "Long haul",
+   "text_en": "orca added 2,903 stars today, its 101st straight day on target, now at 207,318."
   },
   {
    "title": "论文角",
-   "text": "PrimePCB 里 74.7% 的失败试验，Agent 都自称成功了",
-   "face": "┐(￣ヘ￣)┌",
+   "text": "SMAT 让团队自己增减成员，HF 👍200，同成本下胜过固定团队。",
+   "face": "φ(゜▽゜*)♪",
    "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "In PrimePCB, 74.7% of failed trials were reported as successes by the agent itself."
+   "title_en": "Paper pick",
+   "text_en": "SMAT lets agent teams add or drop members on their own, and beats fixed-size teams at equal cost. HF 👍200."
   },
   {
-   "title": "HN 热题",
-   "text": "4k 个恶意 skills 带 Windows 窃密程序，HN 拿到 328 分",
-   "face": "(°ー°〃)",
+   "title": "HN 热帖",
+   "text": "HN 最热帖都在谈 Claude，最高 1227 分，数据保留一帖 655 分。",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "social",
-   "title_en": "HN watch",
-   "text_en": "4k malicious agent skills delivering a Windows infostealer scored 328 points on HN."
+   "title_en": "On HN",
+   "text_en": "Claude dominates today's HN front page: the top thread has 1,227 points, and the data retention one has 655."
   }
  ],
  "reports": {
-  "github": "2026-12-22-github.md",
-  "papers": "2026-12-22-papers.md",
-  "social": "2026-12-22-social.md"
+  "github": "2026-12-23-github.md",
+  "papers": "2026-12-23-papers.md",
+  "social": "2026-12-23-social.md"
  }
 }
