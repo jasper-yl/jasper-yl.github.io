@@ -1,47 +1,47 @@
 {
- "date": "2026-12-23",
- "issue": 62,
+ "date": "2026-12-24",
+ "issue": 63,
  "cover": {
-  "kicker": "封面故事 · 社区热议",
-  "title": "freefall 播放 20 万\nHN 只拿到 9 分",
-  "dek": "freefall 日增 +1,541 颗星，7 个 YouTube 视频合计播放约 20 万。HN 上只有 9 分，X 上很少看到真实使用反馈。",
-  "big": "≈200,782",
-  "unit": "次 YouTube 播放",
-  "kind": "social",
-  "kicker_en": "Cover story · Community",
-  "title_en": "freefall: 200K video views\nand 9 points on HN",
-  "dek_en": "The open-source Skydive clone gained 1,541 stars in a day, and seven YouTube videos add up to roughly 200,000 views. On HN it scored 9 points, and real hands-on reports on X are scarce.",
-  "unit_en": "YouTube views"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "orca 连续 102 天\n每天新增达标",
+  "dek": "多 Agent 调度器 orca 日增 +2,936 颗星，近 7 天日均 2,767，仍是全场第一。它能同时管理多个现成的编码 Agent，这类控制台已经成了稳定品类。",
+  "big": "+2,936",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "orca has gained stars\nevery day for 102 days",
+  "dek_en": "The multi-agent orchestrator orca added 2,936 stars yesterday and has averaged 2,767 a day over the past week, still first on the board. It runs several off-the-shelf coding agents at once, and that kind of console is now an established category.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "长跑选手",
-   "text": "orca 日增 +2,903，已连续 101 天每天新增达标，⭐207,318。",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "github",
-   "title_en": "Long haul",
-   "text_en": "orca added 2,903 stars today, its 101st straight day on target, now at 207,318."
-  },
-  {
    "title": "论文角",
-   "text": "SMAT 让团队自己增减成员，HF 👍200，同成本下胜过固定团队。",
-   "face": "φ(゜▽゜*)♪",
+   "text": "WebsiteBench 上，Opus 5.5 通过率仅 26.1%",
+   "face": "(⊙ˍ⊙)",
    "kind": "papers",
-   "title_en": "Paper pick",
-   "text_en": "SMAT lets agent teams add or drop members on their own, and beats fixed-size teams at equal cost. HF 👍200."
+   "title_en": "Papers",
+   "text_en": "On WebsiteBench, even the best model, Opus 5.5, passes only 26.1% of tests."
   },
   {
-   "title": "HN 热帖",
-   "text": "HN 最热帖都在谈 Claude，最高 1227 分，数据保留一帖 655 分。",
-   "face": "Σ(っ °Д °;)っ",
+   "title": "新方向",
+   "text": "Context 新项目 spannercg 日增 +510，nanolize 日增 +368",
+   "face": "φ(゜▽゜*)♪",
+   "kind": "github",
+   "title_en": "New angle",
+   "text_en": "Two December newcomers on context: spannercg at +510 a day, nanolize at +368."
+  },
+  {
+   "title": "HN 焦点",
+   "text": "AI Agent 沙箱 Firecracker 与 gVisor 的对比拿到 199 分",
+   "face": "( •̀ ω •́ )✧",
    "kind": "social",
    "title_en": "On HN",
-   "text_en": "Claude dominates today's HN front page: the top thread has 1,227 points, and the data retention one has 655."
+   "text_en": "A comparison of Firecracker and gVisor for AI agent sandboxes scored 199 points."
   }
  ],
  "reports": {
-  "github": "2026-12-23-github.md",
-  "papers": "2026-12-23-papers.md",
-  "social": "2026-12-23-social.md"
+  "github": "2026-12-24-github.md",
+  "papers": "2026-12-24-papers.md",
+  "social": "2026-12-24-social.md"
  }
 }
