@@ -1,47 +1,46 @@
 {
- "date": "2026-12-24",
- "issue": 63,
+ "date": "2026-12-25",
+ "issue": 64,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "orca 连续 102 天\n每天新增达标",
-  "dek": "多 Agent 调度器 orca 日增 +2,936 颗星，近 7 天日均 2,767，仍是全场第一。它能同时管理多个现成的编码 Agent，这类控制台已经成了稳定品类。",
-  "big": "+2,936",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "orca has gained stars\nevery day for 102 days",
-  "dek_en": "The multi-agent orchestrator orca added 2,936 stars yesterday and has averaged 2,767 a day over the past week, still first on the board. It runs several off-the-shelf coding agents at once, and that kind of console is now an established category.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "浏览器里逛一圈再重建网站\n最强模型通过率 26.1%",
+  "dek": "WebsiteBench 让 agent 先在浏览器里探索一个网站，再把它重建出来。单页、单步能做对，碰上有状态和交互的流程就大幅掉点，论文 HF 👍224，GitHub 1216★。",
+  "big": "26.1%",
+  "unit": "最强模型总通过率",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "Explore a site in the browser, then rebuild it\nThe best model passes 26.1%",
+  "dek_en": "WebsiteBench has agents browse a website first, then recreate it. Single pages and single steps are fine, but stateful, interactive flows drop sharply. The paper has 224 HF upvotes and the repo 1216 stars.",
+  "unit_en": "best model's overall pass rate"
  },
  "stickers": [
   {
-   "title": "论文角",
-   "text": "WebsiteBench 上，Opus 5.5 通过率仅 26.1%",
-   "face": "(⊙ˍ⊙)",
-   "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "On WebsiteBench, even the best model, Opus 5.5, passes only 26.1% of tests."
-  },
-  {
-   "title": "新方向",
-   "text": "Context 新项目 spannercg 日增 +510，nanolize 日增 +368",
-   "face": "φ(゜▽゜*)♪",
-   "kind": "github",
-   "title_en": "New angle",
-   "text_en": "Two December newcomers on context: spannercg at +510 a day, nanolize at +368."
-  },
-  {
-   "title": "HN 焦点",
-   "text": "AI Agent 沙箱 Firecracker 与 gVisor 的对比拿到 199 分",
-   "face": "( •̀ ω •́ )✧",
+   "title": "手机遥控",
+   "text": "alma 日增 +2,895，orca +2,725，四个手机遥控项目同日上榜",
+   "face": "(๑•̀ㅂ•́)و✧",
    "kind": "social",
-   "title_en": "On HN",
-   "text_en": "A comparison of Firecracker and gVisor for AI agent sandboxes scored 199 points."
+   "title_en": "Remote control",
+   "text_en": "alma gained +2,895 stars a day and orca +2,725; four phone-remote projects charted together."
+  },
+  {
+   "title": "Codex 争议",
+   "text": "HN 上 Codex 拒绝用 MIDI 和代码写原创音乐，501 分 228 评",
+   "face": "(°ー°〃)",
+   "kind": "social",
+   "title_en": "Codex row",
+   "text_en": "On HN, Codex refusing to compose original music via MIDI and code hit 501 points and 228 comments."
+  },
+  {
+   "title": "论文角",
+   "text": "RSIBench 上 Opus 5 涨 8.33 pp，GPT-5.5 只涨 0.55 pp",
+   "face": "┐(￣ヘ￣)┌",
+   "kind": "papers",
+   "title_en": "Paper corner",
+   "text_en": "On RSIBench, self-improving harnesses lift Opus 5 by 8.33 pp but GPT-5.5 by only 0.55 pp."
   }
  ],
  "reports": {
-  "github": "2026-12-24-github.md",
-  "papers": "2026-12-24-papers.md",
-  "social": "2026-12-24-social.md"
+  "papers": "2026-12-25-papers.md",
+  "social": "2026-12-25-social.md"
  }
 }

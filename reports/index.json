@@ -1,6 +1,15 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "papers": "2026-12-25-papers.md",
+   "en": {
+    "papers": "en/2026-12-25-papers.md",
+    "social": "en/2026-12-25-social.md"
+   },
+   "social": "2026-12-25-social.md"
+  },
+  {
    "date": "2026-12-24",
    "social": "2026-12-24-social.md",
    "en": {
