@@ -1,46 +1,47 @@
 {
- "date": "2026-12-25",
- "issue": 64,
+ "date": "2026-12-26",
+ "issue": 65,
  "cover": {
   "kicker": "封面故事 · 论文",
-  "title": "浏览器里逛一圈再重建网站\n最强模型通过率 26.1%",
-  "dek": "WebsiteBench 让 agent 先在浏览器里探索一个网站，再把它重建出来。单页、单步能做对，碰上有状态和交互的流程就大幅掉点，论文 HF 👍224，GitHub 1216★。",
-  "big": "26.1%",
-  "unit": "最强模型总通过率",
+  "title": "Agent 自改 harness\n换个模型收益差 15 倍",
+  "dek": "RSIBench 一天涨了 155 个赞，位居今日热度第一。同一套自改进，Opus 5 在留出任务上提升 8.33 pp，GPT-5.5 总体只有 +0.55 pp，Science 任务还掉了 8.33 pp。",
+  "big": "+8.33",
+  "unit": "pp / Opus 5 留出任务提升",
   "kind": "papers",
   "kicker_en": "Cover story · Papers",
-  "title_en": "Explore a site in the browser, then rebuild it\nThe best model passes 26.1%",
-  "dek_en": "WebsiteBench has agents browse a website first, then recreate it. Single pages and single steps are fine, but stateful, interactive flows drop sharply. The paper has 224 HF upvotes and the repo 1216 stars.",
-  "unit_en": "best model's overall pass rate"
+  "title_en": "Agents rewriting their own harness\nGain varies 15x by model",
+  "dek_en": "RSIBench added 155 upvotes in a day and tops today's paper heat. Self-improvement lifted Claude Opus 5 by 8.33 pp on held-out tasks, while GPT-5.5 gained only 0.55 pp overall and lost 8.33 pp on Science.",
+  "unit_en": "pp / Opus 5 held-out gain"
  },
  "stickers": [
   {
-   "title": "手机遥控",
-   "text": "alma 日增 +2,895，orca +2,725，四个手机遥控项目同日上榜",
+   "title": "新热点",
+   "text": "stablyai/orca 日增 +1,918，已连续 104 天，手机遥控编码 Agent 还在涨。",
    "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "social",
-   "title_en": "Remote control",
-   "text_en": "alma gained +2,895 stars a day and orca +2,725; four phone-remote projects charted together."
-  },
-  {
-   "title": "Codex 争议",
-   "text": "HN 上 Codex 拒绝用 MIDI 和代码写原创音乐，501 分 228 评",
-   "face": "(°ー°〃)",
-   "kind": "social",
-   "title_en": "Codex row",
-   "text_en": "On HN, Codex refusing to compose original music via MIDI and code hit 501 points and 228 comments."
+   "kind": "github",
+   "title_en": "Still rising",
+   "text_en": "stablyai/orca gained +1,918 stars in a day, its 104th straight day of growth in remote control for coding agents."
   },
   {
    "title": "论文角",
-   "text": "RSIBench 上 Opus 5 涨 8.33 pp，GPT-5.5 只涨 0.55 pp",
-   "face": "┐(￣ヘ￣)┌",
+   "text": "用自然语言交接工作状态，16.8% 的单步交接出现无依据的状态偏移。",
+   "face": "Σ(っ °Д °;)っ",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "On RSIBench, self-improving harnesses lift Opus 5 by 8.33 pp but GPT-5.5 by only 0.55 pp."
+   "text_en": "In State in Plain Words, 16.8% of single-step natural-language handoffs introduced unsupported state drift."
+  },
+  {
+   "title": "大频道",
+   "text": "pingdotgg/t3code 靠 ArjanCodes 一条评测视频拿到 ▶88,914 播放。",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+   "kind": "social",
+   "title_en": "Big channel",
+   "text_en": "pingdotgg/t3code drew ▶88,914 views from a single ArjanCodes review video."
   }
  ],
  "reports": {
-  "papers": "2026-12-25-papers.md",
-  "social": "2026-12-25-social.md"
+  "github": "2026-12-26-github.md",
+  "papers": "2026-12-26-papers.md",
+  "social": "2026-12-26-social.md"
  }
 }
