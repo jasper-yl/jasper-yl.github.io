@@ -1,47 +1,47 @@
 {
- "date": "2026-12-26",
- "issue": 65,
+ "date": "2026-12-27",
+ "issue": 66,
  "cover": {
   "kicker": "封面故事 · 论文",
-  "title": "Agent 自改 harness\n换个模型收益差 15 倍",
-  "dek": "RSIBench 一天涨了 155 个赞，位居今日热度第一。同一套自改进，Opus 5 在留出任务上提升 8.33 pp，GPT-5.5 总体只有 +0.55 pp，Science 任务还掉了 8.33 pp。",
-  "big": "+8.33",
-  "unit": "pp / Opus 5 留出任务提升",
+  "title": "全部末轮测试都过了\n近一半却没过早期测试",
+  "dek": "3DGameAgentBench 在 25 个配置里加入早期需求的回归测试后，前两名互换了位置。53 个通过全部末轮测试的构建里，有 25 个没过早期测试，热度涨到 👍227。",
+  "big": "25/53",
+  "unit": "个构建没过早期测试",
   "kind": "papers",
   "kicker_en": "Cover story · Papers",
-  "title_en": "Agents rewriting their own harness\nGain varies 15x by model",
-  "dek_en": "RSIBench added 155 upvotes in a day and tops today's paper heat. Self-improvement lifted Claude Opus 5 by 8.33 pp on held-out tasks, while GPT-5.5 gained only 0.55 pp overall and lost 8.33 pp on Science.",
-  "unit_en": "pp / Opus 5 held-out gain"
+  "title_en": "All final-round tests passed.\nNearly half failed the early ones.",
+  "dek_en": "3DGameAgentBench added regression tests for early requirements across 25 configurations, and the top two swapped places. Of 53 builds that passed every final-round test, 25 failed the early ones. The paper is up to 👍227.",
+  "unit_en": "builds failed early tests"
  },
  "stickers": [
   {
-   "title": "新热点",
-   "text": "stablyai/orca 日增 +1,918，已连续 104 天，手机遥控编码 Agent 还在涨。",
+   "title": "老将",
+   "text": "dsh-Go 日增 +1,927 居榜首，已连续 59 天每天新增超过 2%。",
    "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Still rising",
-   "text_en": "stablyai/orca gained +1,918 stars in a day, its 104th straight day of growth in remote control for coding agents."
+   "title_en": "Veteran",
+   "text_en": "dsh-Go leads at +1,927 a day, and has grown over 2% daily for 59 days straight."
+  },
+  {
+   "title": "新面孔",
+   "text": "blood-browser 创建才两天，日增 +1,425",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "social",
+   "title_en": "New face",
+   "text_en": "blood-browser was created two days ago and already adds +1,425 stars a day."
   },
   {
    "title": "论文角",
-   "text": "用自然语言交接工作状态，16.8% 的单步交接出现无依据的状态偏移。",
-   "face": "Σ(っ °Д °;)っ",
+   "text": "单步交接里 16.8% 出现状态误判，「要求」会变成「建议」。",
+   "face": "(⊙ˍ⊙)",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "In State in Plain Words, 16.8% of single-step natural-language handoffs introduced unsupported state drift."
-  },
-  {
-   "title": "大频道",
-   "text": "pingdotgg/t3code 靠 ArjanCodes 一条评测视频拿到 ▶88,914 播放。",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "social",
-   "title_en": "Big channel",
-   "text_en": "pingdotgg/t3code drew ▶88,914 views from a single ArjanCodes review video."
+   "text_en": "In single-step handoffs, 16.8% misjudge state, and a \"requirement\" turns into a \"suggestion\"."
   }
  ],
  "reports": {
-  "github": "2026-12-26-github.md",
-  "papers": "2026-12-26-papers.md",
-  "social": "2026-12-26-social.md"
+  "github": "2026-12-27-github.md",
+  "papers": "2026-12-27-papers.md",
+  "social": "2026-12-27-social.md"
  }
 }
