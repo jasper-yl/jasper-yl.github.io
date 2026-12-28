@@ -206,6 +206,7 @@
   "stars": 165876,
   "zh": "把代码库、文档和配置解析成可查询的知识图谱，供编码Agent检索",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -665,6 +666,7 @@
   "stars": 219495,
   "zh": "同时管理和运行多个编码Agent的桌面与移动端工作环境",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -832,6 +834,7 @@
   "stars": 140410,
   "zh": "在终端中运行的轻量级编码Agent",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-25/social",
    "2026-12-14/github",
    "2026-11-10/github",
@@ -848,6 +851,7 @@
   "stars": 513741,
   "zh": "借助Agent对应用行为乃至原生二进制进行逆向工程",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -1015,6 +1019,7 @@
   "stars": 62210,
   "zh": "结合确定性流程与大模型Agent，按规则给出行级评论的代码审查工具",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/github",
    "2026-12-26/github",
    "2026-12-01/github",
@@ -1437,6 +1442,7 @@
   "stars": 330851,
   "zh": "为 Claude Code、Codex 等智能体提供技能、记忆与安全的性能优化套件",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
    "2026-W47/weekly",
@@ -1746,6 +1752,7 @@
   "stars": 301630,
   "zh": "DeepSeek 推出的以插件为核心的智能体运行框架",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W46/weekly",
    "2026-W45/weekly",
    "2026-W44/weekly",
@@ -2304,6 +2311,7 @@
   "stars": 359199,
   "zh": "面向工程师的智能体技能合集，取自作者的 .agents 目录",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -4575,6 +4583,7 @@
  "nextlevelbuilder/ui-ux-pro-max-skill": {
   "first_seen": "2026-10-30",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/github",
    "2026-12-27/social",
    "2026-12-27/github",
@@ -6714,6 +6723,7 @@
  "pingdotgg/t3code": {
   "first_seen": "2026-11-12",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -8261,6 +8271,7 @@
  "BaaRai/ARTEX": {
   "first_seen": "2026-11-21",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -9423,6 +9434,7 @@
  "convex/convex-backend-skill": {
   "first_seen": "2026-11-28",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-W49/weekly",
@@ -10479,6 +10491,7 @@
  "BitterSecurity/Decepticon": {
   "first_seen": "2026-12-05",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-28/social",
    "2026-12-28/github",
@@ -10709,6 +10722,7 @@
  "wrong-nebula/sculta": {
   "first_seen": "2026-12-07",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-W50/weekly",
    "2026-12-28/github",
@@ -10955,6 +10969,7 @@
  "NVlabs/nanolize": {
   "first_seen": "2026-12-08",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W50/weekly",
    "2026-12-27/github",
    "2026-12-24/github",
@@ -11996,6 +12011,7 @@
  "PopostAI/popost": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-23/github",
    "2026-12-21/social",
@@ -12093,6 +12109,7 @@
  "walidboulanouar/freefall": {
   "first_seen": "2026-12-15",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-28/github",
    "2026-12-27/social",
@@ -12294,6 +12311,7 @@
  "lymvista/DeskDive": {
   "first_seen": "2026-12-17",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-27/github",
    "2026-12-24/github",
@@ -12477,6 +12495,7 @@
  "Leonxlnx/cinetic": {
   "first_seen": "2026-12-18",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-28/github",
    "2026-12-26/social",
@@ -12827,6 +12846,7 @@
  "Bndrwe/bob": {
   "first_seen": "2026-12-20",
   "mentions": [
+   "2026-W52/weekly",
    "2026-W51/weekly",
    "2026-12-26/github",
    "2026-12-24/github",
@@ -12852,6 +12872,7 @@
  "kalil0321/reverse-api-engineer": {
   "first_seen": "2026-12-20",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/social",
    "2026-12-27/github",
    "2026-12-26/social",
@@ -12915,6 +12936,7 @@
  "stencil-hq/tern": {
   "first_seen": "2026-12-20",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-22/github",
    "2026-12-21/social",
    "2026-12-21/github",
@@ -12965,6 +12987,7 @@
  "NVIDIA/NOCA": {
   "first_seen": "2026-12-21",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/github",
    "2026-12-27/github",
    "2026-12-26/github",
@@ -12985,6 +13008,7 @@
  "cloudspannerecosystem/spannercg": {
   "first_seen": "2026-12-21",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/github",
    "2026-12-27/github",
    "2026-12-26/github",
@@ -13204,6 +13228,7 @@
  "AQ-MedAI/Ichnia": {
   "first_seen": "2026-12-22",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-23/papers",
    "2026-12-22/papers"
   ],
@@ -13235,6 +13260,7 @@
  "day50-dev/unrefuse": {
   "first_seen": "2026-12-22",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-22/social"
   ],
   "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
@@ -13294,6 +13320,7 @@
  "MiG-NJU/MiniSkydive": {
   "first_seen": "2026-12-23",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-24/papers",
    "2026-12-23/papers"
   ],
@@ -13313,6 +13340,7 @@
  "asmath472/RepeatMem": {
   "first_seen": "2026-12-23",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/papers",
    "2026-12-27/papers",
    "2026-12-26/papers",
@@ -13356,6 +13384,7 @@
  "AMAP-ML/WorkX": {
   "first_seen": "2026-12-23",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-24/papers",
    "2026-12-23/papers"
   ],
@@ -13379,6 +13408,7 @@
  "voyager67/freefall-windows": {
   "first_seen": "2026-12-23",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/social",
    "2026-12-25/social",
    "2026-12-24/social",
@@ -13498,6 +13528,7 @@
  "MemoryAsProgram/MemAP-code": {
   "first_seen": "2026-12-25",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/papers",
    "2026-12-26/papers",
    "2026-12-25/papers"
@@ -13588,6 +13619,7 @@
  "yetone/alma": {
   "first_seen": "2026-12-25",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/social",
    "2026-12-28/github",
    "2026-12-27/github",
@@ -13602,6 +13634,7 @@
  "ccch1mneyyy/dsh-Go": {
   "first_seen": "2026-12-25",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/social",
    "2026-12-28/github",
    "2026-12-27/social",
@@ -13617,6 +13650,7 @@
  "pingdotgg/t3os": {
   "first_seen": "2026-12-26",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/github",
    "2026-12-26/social",
    "2026-12-26/github"
@@ -13628,6 +13662,7 @@
  "huggingface/funes": {
   "first_seen": "2026-12-26",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/github",
    "2026-12-26/github"
   ],
@@ -13638,6 +13673,7 @@
  "GoogleCloudPlatform/knowledge-compiler": {
   "first_seen": "2026-12-26",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-26/github"
   ],
   "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
@@ -13659,6 +13695,7 @@
  "context-dot-dev/blood-browser": {
   "first_seen": "2026-12-26",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-28/social",
    "2026-12-28/github",
    "2026-12-27/social",
@@ -13848,6 +13885,7 @@
  "MuhammadSadiyev/zllm": {
   "first_seen": "2026-12-27",
   "mentions": [
+   "2026-W52/weekly",
    "2026-12-27/social"
   ],
   "description": "Fast local LLM inference & SSD document memory in C",
