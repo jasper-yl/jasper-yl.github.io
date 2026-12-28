@@ -1,47 +1,47 @@
 {
- "date": "2026-12-27",
- "issue": 66,
+ "date": "2026-12-28",
+ "issue": 67,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "全部末轮测试都过了\n近一半却没过早期测试",
-  "dek": "3DGameAgentBench 在 25 个配置里加入早期需求的回归测试后，前两名互换了位置。53 个通过全部末轮测试的构建里，有 25 个没过早期测试，热度涨到 👍227。",
-  "big": "25/53",
-  "unit": "个构建没过早期测试",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "All final-round tests passed.\nNearly half failed the early ones.",
-  "dek_en": "3DGameAgentBench added regression tests for early requirements across 25 configurations, and the top two swapped places. Of 53 builds that passed every final-round test, 25 failed the early ones. The paper is up to 👍227.",
-  "unit_en": "builds failed early tests"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "Orca 连续 106 天\n日增星标不低于 549",
+  "dek": "orca 今天日增 +2,844，总星数 219,495。同赛道的 paseo 连续 147 天、t3code 连续 64 天保持日增，多 Agent 编排工具是眼下最稳的一条线。",
+  "big": "+2,844",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "Orca has added 549+ stars\nevery day for 106 days",
+  "dek_en": "orca gained +2,844 stars today and now stands at 219,495. Its neighbors paseo and t3code are on streaks of 147 and 64 days, which makes multi-agent orchestration the steadiest category on the board.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "老将",
-   "text": "dsh-Go 日增 +1,927 居榜首，已连续 59 天每天新增超过 2%。",
-   "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "github",
-   "title_en": "Veteran",
-   "text_en": "dsh-Go leads at +1,927 a day, and has grown over 2% daily for 59 days straight."
-  },
-  {
-   "title": "新面孔",
-   "text": "blood-browser 创建才两天，日增 +1,425",
-   "face": "Σ(っ °Д °;)っ",
-   "kind": "social",
-   "title_en": "New face",
-   "text_en": "blood-browser was created two days ago and already adds +1,425 stars a day."
-  },
-  {
    "title": "论文角",
-   "text": "单步交接里 16.8% 出现状态误判，「要求」会变成「建议」。",
+   "text": "Clicking the Past：带上屏幕历史反而点偏，改成当前帧定位置",
    "face": "(⊙ˍ⊙)",
    "kind": "papers",
-   "title_en": "Paper corner",
-   "text_en": "In single-step handoffs, 16.8% misjudge state, and a \"requirement\" turns into a \"suggestion\"."
+   "title_en": "Papers",
+   "text_en": "Clicking the Past finds that screen history pulls clicks toward old positions. The fix uses the current frame to decide where."
+  },
+  {
+   "title": "曝光落差",
+   "text": "Decepticon 靠 ▶772,535 的视频日增 +1,781，X 上少有使用反馈",
+   "face": "┐(￣ヘ￣)┌",
+   "kind": "social",
+   "title_en": "Hype gap",
+   "text_en": "Decepticon gained +1,781 stars a day off a 772,535-view video, with little real usage feedback on X."
+  },
+  {
+   "title": "克隆潮",
+   "text": "至少 7 个「Skydive 开源替代」两周内冒出，freefall 已 46,079 星",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "github",
+   "title_en": "Clone wave",
+   "text_en": "At least 7 open-source Skydive alternatives appeared in two weeks, and freefall already has 46,079 stars."
   }
  ],
  "reports": {
-  "github": "2026-12-27-github.md",
-  "papers": "2026-12-27-papers.md",
-  "social": "2026-12-27-social.md"
+  "github": "2026-12-28-github.md",
+  "papers": "2026-12-28-papers.md",
+  "social": "2026-12-28-social.md"
  }
 }
