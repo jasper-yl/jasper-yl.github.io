@@ -1,47 +1,47 @@
 {
- "date": "2026-12-28",
- "issue": 67,
+ "date": "2026-12-29",
+ "issue": 68,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "Orca 连续 106 天\n日增星标不低于 549",
-  "dek": "orca 今天日增 +2,844，总星数 219,495。同赛道的 paseo 连续 147 天、t3code 连续 64 天保持日增，多 Agent 编排工具是眼下最稳的一条线。",
-  "big": "+2,844",
+  "title": "一条 HN 帖子\n带火黏土动画 skill",
+  "dek": "claymation 之前只有约 69 颗星，一条 HN 帖子拿到 940 分、155 条评论后，星数涨到 1,769。这是今天唯一明确由 HN 驱动的增长，靠的是定格黏土动画的 demo。",
+  "big": "+1,700",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "Orca has added 549+ stars\nevery day for 106 days",
-  "dek_en": "orca gained +2,844 stars today and now stands at 219,495. Its neighbors paseo and t3code are on streaks of 147 and 64 days, which makes multi-agent orchestration the steadiest category on the board.",
+  "title_en": "One HN post\nputs a claymation skill on the map",
+  "dek_en": "claymation had about 69 stars before a Hacker News post hit 940 points and 155 comments, taking it to 1,769. It is the only clearly HN-driven surge today, powered by a stop-motion clay demo.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
    "title": "论文角",
-   "text": "Clicking the Past：带上屏幕历史反而点偏，改成当前帧定位置",
+   "text": "ProvGauge 审计 Mem0：把构建记忆花的 token 也算给普通检索，后者反超 6 到 7 分。",
    "face": "(⊙ˍ⊙)",
    "kind": "papers",
    "title_en": "Papers",
-   "text_en": "Clicking the Past finds that screen history pulls clicks toward old positions. The fix uses the current frame to decide where."
+   "text_en": "ProvGauge audits Mem0: once plain retrieval gets the tokens spent building memory, it comes out 6 to 7 points ahead."
   },
   {
-   "title": "曝光落差",
-   "text": "Decepticon 靠 ▶772,535 的视频日增 +1,781，X 上少有使用反馈",
-   "face": "┐(￣ヘ￣)┌",
-   "kind": "social",
-   "title_en": "Hype gap",
-   "text_en": "Decepticon gained +1,781 stars a day off a 772,535-view video, with little real usage feedback on X."
-  },
-  {
-   "title": "克隆潮",
-   "text": "至少 7 个「Skydive 开源替代」两周内冒出，freefall 已 46,079 星",
-   "face": "Σ(っ °Д °;)っ",
+   "title": "稳坐榜首",
+   "text": "orca 日增 +3,005，已连续 107 天达标，是多 Agent 并行加手机控制方向的头部。",
+   "face": "(๑•̀ㅂ•́)و✧",
    "kind": "github",
-   "title_en": "Clone wave",
-   "text_en": "At least 7 open-source Skydive alternatives appeared in two weeks, and freefall already has 46,079 stars."
+   "title_en": "Still on top",
+   "text_en": "orca gained 3,005 stars today, its 107th straight qualifying day, leading the multi-agent and mobile control niche."
+  },
+  {
+   "title": "信任风波",
+   "text": "HN 被 Claude Desktop 隐藏设备检查事件占满，「Time to DeClaude」拿到 1,963 分。",
+   "face": "Σ(っ °Д °;)っ",
+   "kind": "social",
+   "title_en": "Trust row",
+   "text_en": "HN was taken over by the Claude Desktop hidden device check story, with \"Time to DeClaude\" reaching 1,963 points."
   }
  ],
  "reports": {
-  "github": "2026-12-28-github.md",
-  "papers": "2026-12-28-papers.md",
-  "social": "2026-12-28-social.md"
+  "github": "2026-12-29-github.md",
+  "papers": "2026-12-29-papers.md",
+  "social": "2026-12-29-social.md"
  }
 }
