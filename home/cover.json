@@ -1,47 +1,47 @@
 {
- "date": "2026-12-29",
- "issue": 68,
+ "date": "2026-12-30",
+ "issue": 69,
  "cover": {
-  "kicker": "封面故事 · GitHub 项目",
-  "title": "一条 HN 帖子\n带火黏土动画 skill",
-  "dek": "claymation 之前只有约 69 颗星，一条 HN 帖子拿到 940 分、155 条评论后，星数涨到 1,769。这是今天唯一明确由 HN 驱动的增长，靠的是定格黏土动画的 demo。",
-  "big": "+1,700",
-  "unit": "颗星 / 日",
-  "kind": "github",
-  "kicker_en": "Cover story · GitHub",
-  "title_en": "One HN post\nputs a claymation skill on the map",
-  "dek_en": "claymation had about 69 stars before a Hacker News post hit 940 points and 155 comments, taking it to 1,769. It is the only clearly HN-driven surge today, powered by a stop-motion clay demo.",
-  "unit_en": "stars / day"
+  "kicker": "封面故事 · 论文",
+  "title": "末轮测试全过的构建\n近一半丢了早期需求",
+  "dek": "53 个构建都通过了全部末轮测试，其中 25 个没过早期需求的测试。评测开始看多轮变更之后还对不对，这篇 3DGameAgentBench 👍258，是今天论文里热度最高的。",
+  "big": "25 / 53",
+  "unit": "个构建漏过早期需求",
+  "kind": "papers",
+  "kicker_en": "Cover story · Papers",
+  "title_en": "All final-round tests passed,\nyet 25 of 53 builds broke early requirements",
+  "dek_en": "Of 53 builds that passed every final-round test, 25 failed tests for earlier requirements. 3DGameAgentBench asks whether an agent stays correct across rounds of change, and at 👍258 it is today's most-liked paper.",
+  "unit_en": "builds missed early requirements"
  },
  "stickers": [
   {
-   "title": "论文角",
-   "text": "ProvGauge 审计 Mem0：把构建记忆花的 token 也算给普通检索，后者反超 6 到 7 分。",
-   "face": "(⊙ˍ⊙)",
-   "kind": "papers",
-   "title_en": "Papers",
-   "text_en": "ProvGauge audits Mem0: once plain retrieval gets the tokens spent building memory, it comes out 6 to 7 points ahead."
-  },
-  {
-   "title": "稳坐榜首",
-   "text": "orca 日增 +3,005，已连续 107 天达标，是多 Agent 并行加手机控制方向的头部。",
-   "face": "(๑•̀ㅂ•́)و✧",
-   "kind": "github",
-   "title_en": "Still on top",
-   "text_en": "orca gained 3,005 stars today, its 107th straight qualifying day, leading the multi-agent and mobile control niche."
-  },
-  {
-   "title": "信任风波",
-   "text": "HN 被 Claude Desktop 隐藏设备检查事件占满，「Time to DeClaude」拿到 1,963 分。",
+   "title": "插件热",
+   "text": "cursor/plugins 日增 +2,331，此前每天 172 到 360",
    "face": "Σ(っ °Д °;)っ",
+   "kind": "github",
+   "title_en": "Plugin surge",
+   "text_en": "cursor/plugins gained +2,331 stars in a day, after 172 to 360 a day before."
+  },
+  {
+   "title": "论文角",
+   "text": "AttuneKV、Cast、LiveOPD 都在处理多 Agent 的 KV 复用",
+   "face": "φ(゜▽゜*)♪",
+   "kind": "papers",
+   "title_en": "Paper corner",
+   "text_en": "AttuneKV, Cast and LiveOPD all work on KV reuse across multiple agents."
+  },
+  {
+   "title": "安全圈",
+   "text": "ARTEX 登上 HN 拿 220 分，蜜罐 Trapman 也有 169 分",
+   "face": "(⊙ˍ⊙)",
    "kind": "social",
-   "title_en": "Trust row",
-   "text_en": "HN was taken over by the Claude Desktop hidden device check story, with \"Time to DeClaude\" reaching 1,963 points."
+   "title_en": "Security circle",
+   "text_en": "ARTEX scored 220 on HN, and Trapman, a honeypot aimed at such agents, got 169."
   }
  ],
  "reports": {
-  "github": "2026-12-29-github.md",
-  "papers": "2026-12-29-papers.md",
-  "social": "2026-12-29-social.md"
+  "github": "2026-12-30-github.md",
+  "papers": "2026-12-30-papers.md",
+  "social": "2026-12-30-social.md"
  }
 }
