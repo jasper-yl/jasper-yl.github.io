@@ -1,47 +1,47 @@
 {
- "date": "2026-12-30",
- "issue": 69,
+ "date": "2026-12-31",
+ "issue": 70,
  "cover": {
-  "kicker": "封面故事 · 论文",
-  "title": "末轮测试全过的构建\n近一半丢了早期需求",
-  "dek": "53 个构建都通过了全部末轮测试，其中 25 个没过早期需求的测试。评测开始看多轮变更之后还对不对，这篇 3DGameAgentBench 👍258，是今天论文里热度最高的。",
-  "big": "25 / 53",
-  "unit": "个构建漏过早期需求",
-  "kind": "papers",
-  "kicker_en": "Cover story · Papers",
-  "title_en": "All final-round tests passed,\nyet 25 of 53 builds broke early requirements",
-  "dek_en": "Of 53 builds that passed every final-round test, 25 failed tests for earlier requirements. 3DGameAgentBench asks whether an agent stays correct across rounds of change, and at 👍258 it is today's most-liked paper.",
-  "unit_en": "builds missed early requirements"
+  "kicker": "封面故事 · GitHub 项目",
+  "title": "cursor/plugins\n日增跳到 1,646 颗星",
+  "dek": "这个官方插件仓库此前每天只涨 170 到 360 颗星，12 月 29 日单日跳到 +2,689，30 日又是 +2,160。是今天最明显的官方插件和技能入口信号。",
+  "big": "+1,646",
+  "unit": "颗星 / 日",
+  "kind": "github",
+  "kicker_en": "Cover story · GitHub",
+  "title_en": "cursor/plugins\nJumps to +1,646 stars a day",
+  "dek_en": "The official plugin repo used to add 170 to 360 stars a day. On Dec 29 it gained 2,689 in one day, then 2,160 on the 30th. It is the clearest sign today that official plugin and skill entry points are picking up.",
+  "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "插件热",
-   "text": "cursor/plugins 日增 +2,331，此前每天 172 到 360",
-   "face": "Σ(っ °Д °;)っ",
+   "title": "退潮",
+   "text": "freefall 日增从 +6,046 降到 +698，Skydive 复刻潮已过峰",
+   "face": "┐(￣ヘ￣)┌",
    "kind": "github",
-   "title_en": "Plugin surge",
-   "text_en": "cursor/plugins gained +2,331 stars in a day, after 172 to 360 a day before."
+   "title_en": "Ebb tide",
+   "text_en": "freefall fell from +6,046 to +698 a day as the Skydive clone wave passes its peak."
   },
   {
    "title": "论文角",
-   "text": "AttuneKV、Cast、LiveOPD 都在处理多 Agent 的 KV 复用",
+   "text": "session-master-kit 把平均上下文从约 380k 降到约 185k token",
    "face": "φ(゜▽゜*)♪",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "AttuneKV, Cast and LiveOPD all work on KV reuse across multiple agents."
+   "text_en": "session-master-kit cuts average context from about 380k to about 185k tokens."
   },
   {
-   "title": "安全圈",
-   "text": "ARTEX 登上 HN 拿 220 分，蜜罐 Trapman 也有 169 分",
-   "face": "(⊙ˍ⊙)",
+   "title": "防守方",
+   "text": "针对 ARTEX 的蜜罐 Trapman 在 HN 拿到 197 分、54 评论",
+   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
    "kind": "social",
-   "title_en": "Security circle",
-   "text_en": "ARTEX scored 220 on HN, and Trapman, a honeypot aimed at such agents, got 169."
+   "title_en": "Defense side",
+   "text_en": "Trapman, a honeypot aimed at ARTEX, drew 197 points and 54 comments on HN."
   }
  ],
  "reports": {
-  "github": "2026-12-30-github.md",
-  "papers": "2026-12-30-papers.md",
-  "social": "2026-12-30-social.md"
+  "github": "2026-12-31-github.md",
+  "papers": "2026-12-31-papers.md",
+  "social": "2026-12-31-social.md"
  }
 }
