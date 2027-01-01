@@ -1,47 +1,46 @@
 {
- "date": "2026-12-31",
- "issue": 70,
+ "date": "2027-01-01",
+ "issue": 71,
  "cover": {
   "kicker": "封面故事 · GitHub 项目",
-  "title": "cursor/plugins\n日增跳到 1,646 颗星",
-  "dek": "这个官方插件仓库此前每天只涨 170 到 360 颗星，12 月 29 日单日跳到 +2,689，30 日又是 +2,160。是今天最明显的官方插件和技能入口信号。",
-  "big": "+1,646",
+  "title": "编排 coding agent 的赛道\norca 已连涨 82 天",
+  "dek": "stablyai/orca 日增 +1,518，已经连续 82 天高增长。t3code、dsh-Go 也涨了两个多月，远程控制和编排 coding agent 仍是最大的赛道。",
+  "big": "+1,518",
   "unit": "颗星 / 日",
   "kind": "github",
   "kicker_en": "Cover story · GitHub",
-  "title_en": "cursor/plugins\nJumps to +1,646 stars a day",
-  "dek_en": "The official plugin repo used to add 170 to 360 stars a day. On Dec 29 it gained 2,689 in one day, then 2,160 on the 30th. It is the clearest sign today that official plugin and skill entry points are picking up.",
+  "title_en": "Orchestrating coding agents\nOrca is 82 days into a growth streak",
+  "dek_en": "stablyai/orca added +1,518 stars in a day, its 82nd straight day of high growth. t3code and dsh-Go have also climbed for over two months, so remote control and orchestration of coding agents remains the biggest category.",
   "unit_en": "stars / day"
  },
  "stickers": [
   {
-   "title": "退潮",
-   "text": "freefall 日增从 +6,046 降到 +698，Skydive 复刻潮已过峰",
-   "face": "┐(￣ヘ￣)┌",
+   "title": "新秀",
+   "text": "wet-pixels 是像素美术 skill，建仓第 3 天日增 +1,391",
+   "face": "ヾ(≧▽≦*)o",
    "kind": "github",
-   "title_en": "Ebb tide",
-   "text_en": "freefall fell from +6,046 to +698 a day as the Skydive clone wave passes its peak."
+   "title_en": "Newcomer",
+   "text_en": "wet-pixels, a pixel-art skill, gained +1,391 stars on day 3 of its repo."
   },
   {
    "title": "论文角",
-   "text": "session-master-kit 把平均上下文从约 380k 降到约 185k token",
-   "face": "φ(゜▽゜*)♪",
+   "text": "3DGameAgentBench 点赞 88 涨到 259，只测最新一轮会漏掉旧需求",
+   "face": "(⊙ˍ⊙)",
    "kind": "papers",
    "title_en": "Paper corner",
-   "text_en": "session-master-kit cuts average context from about 380k to about 185k tokens."
+   "text_en": "3DGameAgentBench went from 88 to 259 likes; testing only the latest round misses regressions on earlier requirements."
   },
   {
-   "title": "防守方",
-   "text": "针对 ARTEX 的蜜罐 Trapman 在 HN 拿到 197 分、54 评论",
-   "face": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-   "kind": "social",
-   "title_en": "Defense side",
-   "text_en": "Trapman, a honeypot aimed at ARTEX, drew 197 points and 54 comments on HN."
+   "title": "记忆评测",
+   "text": "MM-MemAudit 用干预实验，查记忆错在存储、检索还是推理",
+   "face": "( •̀ ω •́ )✧",
+   "kind": "papers",
+   "title_en": "Memory audit",
+   "text_en": "MM-MemAudit uses interventions to find whether a memory error comes from storage, retrieval or reasoning."
   }
  ],
  "reports": {
-  "github": "2026-12-31-github.md",
-  "papers": "2026-12-31-papers.md",
-  "social": "2026-12-31-social.md"
+  "github": "2027-01-01-github.md",
+  "papers": "2027-01-01-papers.md"
  }
 }
